@@ -5,7 +5,7 @@ const mocks = vi.hoisted(() => ({ query: vi.fn(), execute: vi.fn(), transaction:
   read: vi.fn(), preview: vi.fn(), write: vi.fn(), mkdir: vi.fn(), unlink: vi.fn(), deleteTemplate: vi.fn() }));
 vi.mock('@/lib/prisma', () => ({ prisma: { $queryRaw: mocks.query, $executeRaw: mocks.execute,
   $transaction: mocks.transaction, etsyListing: { findMany: mocks.listings } } }));
-vi.mock('@/lib/s3-listing-storage', () => ({ readFile: mocks.read, readImagePreview: mocks.preview, writeFile: mocks.write, mkdir: mocks.mkdir, unlink: mocks.unlink }));
+vi.mock('@/lib/s3-listing-storage', () => ({ readCachedFile: mocks.read, readFile: mocks.read, readImagePreview: mocks.preview, writeFile: mocks.write, mkdir: mocks.mkdir, unlink: mocks.unlink }));
 vi.mock('@/lib/our-categories', () => ({ deleteOurCategoryImageTemplate: mocks.deleteTemplate }));
 
 import { createOurTemplateImage, deleteOurTemplateImage, dependentSceneReferences, getOurTemplateImage, getOurTemplateImageDeletionImpact,

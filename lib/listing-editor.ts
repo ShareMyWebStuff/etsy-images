@@ -58,7 +58,7 @@ import { DEFAULT_PERSONALISATION_FONT_ID, getPersonalisationFont } from '@/lib/p
 import { createHowToPrintGuide, createPrintableDownload } from '@/lib/printable-download-generator';
 import { getPrintableDownloadRole, hasRequiredPrintableDownloads, PRINTABLE_DOWNLOAD_SPECS, type PrintableDownloadRatio, type PrintableDownloadRole } from '@/lib/printable-download-specs';
 import { validateOurCategoryTemplatePersonalisation } from '@/lib/our-category-template-personalisation';
-import { copyFile, listGeneratedListingImageFiles, mkdir, readFile, readImagePreview, readdir, rename, rm, stat, unlink, writeFile } from '@/lib/s3-listing-storage';
+import { copyFile, listGeneratedListingImageFiles, mkdir, readCachedFile, readFile, readImagePreview, readdir, rename, rm, stat, unlink, verifyFile, writeFile } from '@/lib/s3-listing-storage';
 import { PRICE_OPTIONS } from '@/lib/set-prices-core';
 import { getTemplateDownloadSectionId, hasRequiredTemplateDownloadSection } from '@/lib/template-download-section';
 import { effectiveListingCustomisation } from '@/lib/listing-customisation';
@@ -644,7 +644,7 @@ export async function mapEditorData(
   let thumbnailHeightPixels = data.listing.thumbnailHeightPixels ?? printCropSettings?.source.height ?? null;
   if (data.listing.thumbnailFileName && (!thumbnailWidthPixels || !thumbnailHeightPixels)) {
     try {
-      const metadata = await sharp(await readFile(path.join(
+      const metadata = await sharp(await readCachedFile(path.join(
         listingPath,
         'thumbnail',
         data.listing.thumbnailFileName,
@@ -1187,7 +1187,7 @@ export async function setListingColoursFromThumbnail(context: ListingEditorConte
     throw new Error('Create or upload the thumbnail before setting Etsy colours.');
   }
   const thumbnailPath = path.join(listingPath, 'thumbnail', data.listing.thumbnailFileName);
-  const thumbnail = await readFile(thumbnailPath).catch((error) => {
+  const thumbnail = await readCachedFile(thumbnailPath).catch((error) => {
     if (error instanceof Error && 'code' in error && error.code === 'ENOENT') {
       throw new Error('The saved thumbnail could not be found in S3. Upload or recreate it first.');
     }
@@ -1362,7 +1362,7 @@ async function readSourceListingThumbnail(shopId: string, listingId: number, pre
     : [];
   const contents = preview
     ? await readImagePreview(path.join(listingPath, 'thumbnail', source.thumbnailFileName))
-    : await readFile(path.join(listingPath, 'thumbnail', source.thumbnailFileName));
+    : await readCachedFile(path.join(listingPath, 'thumbnail', source.thumbnailFileName));
   const metadata = await sharp(contents, { failOn: 'error' }).metadata();
   let sourceRatio: PrintableDownloadRatio = '2x3';
   if (metadata.width && metadata.height) {
@@ -1406,7 +1406,7 @@ export async function getGroupedListingThumbnail(
 
 type PreparedArtworkSource = Awaited<ReturnType<typeof readSourceListingThumbnail>>;
 
-async function prepareListingImageGeneration(context: ListingEditorContext, data: Awaited<ReturnType<typeof getListingForContext>>, listingPath: string) {
+async function prepareListingImageGeneration(context: ListingEditorContext, data: Awaited<ReturnType<typeof getListingForContext>>, listingPath: string, imageTemplateId?: number) {
   const template = data.listing.ourCategory;
   if (!template) throw new Error('Choose a template for this listing before generating images.');
   if (!template.imageTemplates.length) throw new Error('The selected template has no image templates.');
@@ -1415,19 +1415,21 @@ async function prepareListingImageGeneration(context: ListingEditorContext, data
   const hasSceneRoles = orientationPlan?.rows.some((role) => role.orientationSpecific || role.error || role.portrait.sceneId || role.landscape.sceneId);
   const artworkPlan = hasSceneRoles ? await getListingTemplateArtworkPlan(context, { includeCandidates: false }) : null;
   if (artworkPlan && !artworkPlan.valid) throw new Error('Resolve the template artwork errors in ToDo before generating: ' + artworkPlan.errors.join(' '));
+  const requestedRoles = imageTemplateId === undefined ? artworkPlan?.roles
+    : artworkPlan?.roles.filter((role) => role.id === imageTemplateId);
   const selectedSources = new Map<string, PreparedArtworkSource>();
-  for (const id of new Set(artworkPlan?.roles.flatMap((role) => role.items.flatMap((item) => item.sourceListingId ? [item.sourceListingId] : [])) ?? [])) {
+  for (const id of new Set(requestedRoles?.flatMap((role) => role.items.flatMap((item) => item.sourceListingId ? [item.sourceListingId] : [])) ?? [])) {
     const source = await readSourceListingThumbnail(data.shop.etsyShopId.toString(), Number(id));
     if (!source.printCropSettings) throw new Error('Complete Set Size for listing ' + id + ' before generating images.');
     selectedSources.set(id, source);
   }
-  for (const role of artworkPlan?.roles ?? []) for (const item of role.items) {
+  for (const role of requestedRoles ?? []) for (const item of role.items) {
     const source = selectedSources.get(item.sourceListingId!);
     if (!source || source.artworkOrientation !== item.orientation) {
       throw new Error(`${role.name}: Artwork item ${item.itemNumber} needs ${item.orientation} artwork. The source changed; reload this listing.`);
     }
   }
-  const hasAdaptiveRoles = !artworkPlan || artworkPlan.roles.some((role) => role.mode === 'legacy' && !role.sceneId);
+  const hasAdaptiveRoles = !artworkPlan || requestedRoles?.some((role) => role.mode === 'legacy' && !role.sceneId);
   if (hasAdaptiveRoles && template.templateType !== 'multiple') {
     const crops = parseCurrentListingPrintCropSettings(data.listing.printCropSettings, {
       fileName: data.listing.thumbnailFileName, updatedAt: data.listing.thumbnailUpdatedAt?.toISOString() ?? null, orientation,
@@ -1449,7 +1451,8 @@ async function prepareListingImageGeneration(context: ListingEditorContext, data
       throw new Error(`Select and save exactly ${template.itemCount} grouped listings before generating images.`);
     }
     for (const item of data.listing.groupItems) {
-      const source = await readSourceListingThumbnail(data.shop.etsyShopId.toString(), item.sourceListingId);
+      const source = selectedSources.get(String(item.sourceListingId))
+        ?? await readSourceListingThumbnail(data.shop.etsyShopId.toString(), item.sourceListingId);
       sourceImages.set(item.position, source.contents);
       sourceTextAreas.set(item.position, source.personalisationTextAreas);
       sourceTextRatios.set(item.position, source.sourceRatio);
@@ -1459,7 +1462,8 @@ async function prepareListingImageGeneration(context: ListingEditorContext, data
     }
   } else if (hasAdaptiveRoles) {
     if (!data.listing.thumbnailFileName) throw new Error('Upload a thumbnail before generating images.');
-    sourceImages.set(1, await readFile(path.join(listingPath, 'thumbnail', data.listing.thumbnailFileName)));
+    sourceImages.set(1, selectedSources.get(String(data.listing.id))?.contents
+      ?? await readCachedFile(path.join(listingPath, 'thumbnail', data.listing.thumbnailFileName)));
     sourceTextAreas.set(1, parseListingPersonalisationTextAreas(data.listing.personalisationTextAreas));
     const currentCrops = parseCurrentListingPrintCropSettings(data.listing.printCropSettings, {
       fileName: data.listing.thumbnailFileName,
@@ -1495,7 +1499,7 @@ export async function generateListingTemplateImages(
   if (!template) throw new Error('Choose a template for this listing before generating images.');
   if (template.imageTemplates.length === 0) throw new Error('The selected template has no image templates.');
   const backgroundColour = normalizeArtworkBackgroundColour(data.listing.backgroundColour ?? template.backgroundColour);
-  const prepared = await prepareListingImageGeneration(context, data, listingPath);
+  const prepared = await prepareListingImageGeneration(context, data, listingPath, imageTemplateId);
   const { sourceImages, sourceTextAreas, sourceTextRatios, sourcePrintCrops, sourceOrientations, sourceCustomisation, orientation } = prepared;
   const imageTemplates = imageTemplateId === undefined ? template.imageTemplates
     : template.imageTemplates.filter((imageTemplate) => imageTemplate.id === imageTemplateId);
@@ -2090,6 +2094,66 @@ export async function saveGeneratedListingDetails(
   return refreshed;
 }
 
+/** Save only the components requested from Bedrock, preserving all other copy. */
+export async function saveGeneratedListingComponents(
+  context: ListingEditorContext,
+  generated: Partial<GeneratedListingDetails>,
+  options?: {
+    afterSave?: (transaction: Prisma.TransactionClient) => Promise<unknown>;
+    expectedUpdatedAt?: Date;
+  },
+) {
+  const hasPrint = generated.printTitle !== undefined || generated.printDescription !== undefined;
+  const hasDigital = generated.digitalTitle !== undefined || generated.digitalDescription !== undefined;
+  const hasTags = generated.tags !== undefined;
+  if (!hasPrint && !hasDigital && !hasTags) throw new Error('No generated listing components were supplied.');
+
+  const update: Prisma.EtsyListingUpdateManyMutationInput = { lastLocalChangeAt: new Date() };
+  for (const [included, title, description, titleKey, descriptionKey] of [
+    [hasPrint, generated.printTitle, generated.printDescription, 'title', 'description'],
+    [hasDigital, generated.digitalTitle, generated.digitalDescription, 'digitalTitle', 'digitalDescription'],
+  ] as const) {
+    if (!included) continue;
+    const normalizedTitle = normalizeEtsyListingTitle(normalize(title));
+    const normalizedDescription = normalize(description);
+    if (!normalizedTitle || !normalizedDescription) {
+      throw new Error('A generated listing format must include both its title and description.');
+    }
+    if (Array.from(normalizedTitle).length > 140) throw new Error('The generated Etsy title is longer than 140 characters.');
+    validateEtsyDescription(normalizedDescription);
+    update[titleKey] = normalizedTitle;
+    update[descriptionKey] = normalizedDescription;
+    update.detailsChanged = true;
+  }
+  const tags = generated.tags?.map((tag) => normalize(tag)).filter(Boolean)
+    .filter((tag, index, values) => values.findIndex((candidate) => candidate.toLocaleLowerCase() === tag.toLocaleLowerCase()) === index);
+  if (hasTags) {
+    if (tags?.length !== 13) throw new Error('Bedrock must return exactly 13 distinct Etsy tags.');
+    const longTag = tags.find((tag) => Array.from(tag).length > 20);
+    if (longTag) throw new Error(`Bedrock returned an Etsy tag longer than 20 characters: ${longTag}`);
+    update.tagsChanged = true;
+  }
+
+  const data = await getListingForContext(context);
+  await prisma.$transaction(async (transaction) => {
+    if (options?.expectedUpdatedAt) {
+      const result = await transaction.etsyListing.updateMany({
+        where: { id: data.listing.id, updatedAt: options.expectedUpdatedAt }, data: update,
+      });
+      if (result.count !== 1) throw new Error('The listing changed during copy generation. No generated copy was saved. Please Generate again.');
+    } else {
+      await transaction.etsyListing.update({ where: { id: data.listing.id }, data: update });
+    }
+    if (tags) {
+      await transaction.etsyListingTag.deleteMany({ where: { listingId: data.listing.id } });
+      await transaction.etsyListingTag.createMany({
+        data: tags.map((tag, position) => ({ listingId: data.listing.id, tag, position })),
+      });
+    }
+    await options?.afterSave?.(transaction);
+  });
+}
+
 async function getListingAssetDirectory(context: ListingEditorContext) {
   const data = await getListingForContext(context);
   const shopName = data.shop.shopName ?? data.shop.title ?? `Shop ${data.shop.etsyShopId}`;
@@ -2339,7 +2403,7 @@ export async function generateListingPrintableDownload(
   }
 
   const sourcePath = path.join(listingPath, 'thumbnail', data.listing.thumbnailFileName);
-  const source = await readFile(sourcePath).catch((error) => {
+  const source = await readCachedFile(sourcePath).catch((error) => {
     if (error instanceof Error && 'code' in error && error.code === 'ENOENT') {
       throw new Error('The saved thumbnail file could not be found. Upload the thumbnail again.');
     }
@@ -2378,11 +2442,8 @@ export async function generateListingPrintableDownload(
   const ratioLocalFileName = `${listingToken}_${ratioToken}.jpg`;
 
   await writeFile(path.join(downloadsDirectory, ratioLocalFileName), generated.buffer);
-  const storedImage = await readFile(path.join(downloadsDirectory, ratioLocalFileName));
-  if (!storedImage.equals(generated.buffer)) {
-    throw new Error('The generated digital download could not be verified after saving.');
-  }
-  const storedMetadata = await sharp(storedImage, { failOn: 'error' }).metadata();
+  await verifyFile(path.join(downloadsDirectory, ratioLocalFileName), generated.buffer);
+  const storedMetadata = await sharp(generated.buffer, { failOn: 'error' }).metadata();
   if (
     storedMetadata.width !== generated.width
     || storedMetadata.height !== generated.height
@@ -2456,10 +2517,7 @@ export async function generateListingPrintableDownload(
   if (!persistedRatio) {
     throw new Error('The generated digital download was saved to S3 but could not be verified in the database.');
   }
-  const verifiedImage = await readFile(path.join(downloadsDirectory, ratioLocalFileName));
-  if (!verifiedImage.equals(generated.buffer)) {
-    throw new Error('The generated digital download is recorded in the database but could not be verified in S3.');
-  }
+  await verifyFile(path.join(downloadsDirectory, ratioLocalFileName), generated.buffer);
   return refreshed;
 }
 
@@ -2470,7 +2528,7 @@ export async function generateListingHowToPrintGuide(context: ListingEditorConte
   }
 
   const sourcePath = path.join(listingPath, 'thumbnail', data.listing.thumbnailFileName);
-  const source = await readFile(sourcePath).catch((error) => {
+  const source = await readCachedFile(sourcePath).catch((error) => {
     if (error instanceof Error && 'code' in error && error.code === 'ENOENT') {
       throw new Error('The saved thumbnail file could not be found. Upload the thumbnail again.');
     }
@@ -2499,10 +2557,7 @@ export async function generateListingHowToPrintGuide(context: ListingEditorConte
   const guidePath = path.join(downloadsDirectory, guideLocalFileName);
 
   await writeFile(guidePath, guide.buffer);
-  const storedGuide = await readFile(guidePath);
-  if (!storedGuide.equals(guide.buffer)) {
-    throw new Error('The generated How to Print guide could not be verified after saving.');
-  }
+  await verifyFile(guidePath, guide.buffer);
 
   const duplicateFiles = guideMatches.slice(1);
   const obsoleteFiles = [
@@ -2564,10 +2619,7 @@ export async function generateListingHowToPrintGuide(context: ListingEditorConte
   if (!persistedGuide) {
     throw new Error('The How to Print guide was saved to S3 but could not be verified in the database.');
   }
-  const verifiedGuide = await readFile(guidePath);
-  if (!verifiedGuide.equals(guide.buffer)) {
-    throw new Error('The How to Print guide is recorded in the database but could not be verified in S3.');
-  }
+  await verifyFile(guidePath, guide.buffer);
   return refreshed;
 }
 

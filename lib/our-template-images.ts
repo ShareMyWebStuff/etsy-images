@@ -5,7 +5,7 @@ import sharp from 'sharp';
 
 import { ETSY_LISTINGS_DIRECTORY } from '@/lib/config';
 import { prisma } from '@/lib/prisma';
-import { mkdir, readFile, readImagePreview, unlink, writeFile } from '@/lib/s3-listing-storage';
+import { mkdir, readCachedFile, readFile, readImagePreview, unlink, writeFile } from '@/lib/s3-listing-storage';
 import { getListingDirectoryPath } from '@/lib/local-shop-directory';
 import { parseCurrentListingPrintCropSettings, type ListingPrintCropSettings } from '@/lib/listing-print-crops';
 import { invalidateListingImageGeneration } from '@/lib/listing-image-generation-state';
@@ -298,14 +298,14 @@ export async function renderSavedOurTemplateImage(id: string,
   if (!configured.openings.length) {
     const contexts = await getSceneDefinitionContexts([id]);
     if (!contexts.get(id)?.some((context) => context.mode === 'no-areas')) throw new Error('The saved scene has no artwork openings.');
-    return readFile(row.imagePath);
+    return readCachedFile(row.imagePath);
   }
   const effective = mapItem ? { ...configured, openings: configured.openings.map((opening) => ({
     ...opening, imageItemNumber: mapItem(opening.id, opening.imageItemNumber),
   })) } : configured;
-  return renderOurTemplateImage({ scene: await readFile(row.imagePath), definition: effective, artworks,
-    whiteScene: row.whiteImagePath ? await readFile(row.whiteImagePath) : undefined,
-    blackScene: row.blackImagePath ? await readFile(row.blackImagePath) : undefined });
+  return renderOurTemplateImage({ scene: await readCachedFile(row.imagePath), definition: effective, artworks,
+    whiteScene: row.whiteImagePath ? await readCachedFile(row.whiteImagePath) : undefined,
+    blackScene: row.blackImagePath ? await readCachedFile(row.blackImagePath) : undefined });
 }
 
 export async function getOurTemplateArtworkOptions() {

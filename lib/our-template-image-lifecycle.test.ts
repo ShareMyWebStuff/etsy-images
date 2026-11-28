@@ -12,7 +12,7 @@ vi.mock('@/lib/prisma', () => ({ prisma: {
   etsyListingImage: { findMany: db.listingImages, deleteMany: db.removeListingImages },
   etsyListing: { findMany: db.listings, updateMany: db.updateListings },
 } }));
-vi.mock('@/lib/s3-listing-storage', () => ({ readFile: db.read, writeFile: db.write, unlink: db.unlink, listGeneratedListingImageFiles: db.discover }));
+vi.mock('@/lib/s3-listing-storage', () => ({ readCachedFile: db.read, readFile: db.read, writeFile: db.write, unlink: db.unlink, listGeneratedListingImageFiles: db.discover }));
 
 import { deleteOurTemplateImage, getOurTemplateImageDeletionImpact, updateOurTemplateImage } from '@/lib/our-template-images';
 import { renderOurCategoryImageTemplate } from '@/lib/our-categories';

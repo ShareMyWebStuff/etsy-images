@@ -112,10 +112,10 @@ function completeListingGenerationTasks(template: NonNullable<ListingEditorData[
       ? digitalDownloads ? [{ key: 'download-grouped-pdf', label: 'Grouped download instructions', status: 'pending' as const }] : []
       : [
         ...PRINTABLE_DOWNLOAD_SPECS.map((spec) => ({ key: `download-${spec.key}`, label: spec.label, status: 'pending' as const })),
-        { key: 'download-guide', label: 'How to print guide', status: 'pending' as const },
         ...(digitalDownloads ? [
-          { key: 'dropbox', label: 'Dropbox upload', status: 'pending' as const },
-          { key: 'download-instructions', label: 'Download Instructions', status: 'pending' as const },
+        { key: 'download-guide', label: 'How to print guide', status: 'pending' as const },
+        { key: 'dropbox', label: 'Dropbox upload', status: 'pending' as const },
+        { key: 'download-instructions', label: 'Download Instructions', status: 'pending' as const },
         ] : []),
       ]),
     { key: 'mark-current', label: 'Saving generation status', status: 'pending' },
@@ -129,11 +129,11 @@ const OVERVIEW_GENERATION_STAGES: Array<Pick<OverviewGenerationStage, 'key' | 'l
   { key: 'dropbox', label: 'Dropbox' },
 ];
 
-function initialOverviewGenerationStages(includeDropbox: boolean, includeDownloads = true): OverviewGenerationStage[] {
+function initialOverviewGenerationStages(includeDropbox: boolean, includeDownloads = true, digitalDownloads = true): OverviewGenerationStage[] {
   return OVERVIEW_GENERATION_STAGES
     .filter((stage) => includeDropbox || stage.key !== 'dropbox')
     .filter((stage) => includeDownloads || stage.key !== 'downloads')
-    .map((stage) => ({ ...stage, status: 'pending', message: 'Waiting' }));
+    .map((stage) => ({ ...stage, ...(stage.key === 'downloads' && !digitalDownloads ? { label: 'Create Print Artwork Files' } : {}), status: 'pending', message: 'Waiting' }));
 }
 
 type SortableListingImageProps = {
@@ -441,6 +441,8 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
   const listingDescriptionChanged = listingDescription.trim() !== data.listing.listingDescription;
   const listingItemChanged = listingItem.trim() !== data.listing.listingItem;
   const roomThemeChanged = roomTheme.trim() !== data.listing.roomTheme;
+  const copyGenerationHasUnsavedChanges = detailsChanged || tagsChanged || listingDescriptionChanged || listingItemChanged || roomThemeChanged;
+  const copyGenerationBusy = busyKey === 'generate-overview-details' || busyKey === 'regenerate-tags' || busyKey === 'generate-overview-all';
   const normalizedBackgroundColour = backgroundColour.trim().toUpperCase();
   const backgroundColourIsValid = /^#[0-9A-F]{6}$/.test(normalizedBackgroundColour);
   const backgroundColourChanged = normalizedBackgroundColour !== data.listing.backgroundColour;
@@ -1130,6 +1132,10 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
   }
 
   function requestOverviewGeneration(action: 'images' | 'all') {
+    if (action === 'all' && copyGenerationHasUnsavedChanges) {
+      setError('Save or undo your unsaved listing details, tags and artwork description before generating copy.');
+      return;
+    }
     const latest = currentEditorData.current;
     if (busyKey !== null || saving || preparationSaving.current || overviewActionRunning.current || queuedGeneration.current
       || artworkSelectionsDirtyRef.current || !latest?.template || !(action === 'images' ? overviewImageSourceReady(latest) : overviewSourceReady(latest))) return;
@@ -1232,18 +1238,26 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
     return refreshed;
   }
 
-  async function generateOverviewDetails() {
+  async function generateOverviewDetails(options?: { force?: boolean; components?: Array<'physical' | 'digital' | 'tags'> }) {
     if (overviewActionRunning.current) return;
+    if (copyGenerationHasUnsavedChanges) {
+      setError('Save or undo your unsaved listing details, tags and artwork description before generating copy.');
+      return;
+    }
+    const tagsOnly = options?.components?.length === 1 && options.components[0] === 'tags';
     overviewActionRunning.current = true;
     setError(null);
-    startOverviewGenerationTasks([{ key: 'details', label: 'Listing details and tags', status: 'pending' }]);
-    setBusyKey('generate-overview-details');
+    startOverviewGenerationTasks([{ key: 'details', label: tagsOnly ? 'Regenerating tags' : 'Listing details and tags', status: 'pending' }]);
+    setBusyKey(tagsOnly ? 'regenerate-tags' : 'generate-overview-details');
     try {
       const nextData = await runOverviewGenerationTask('details', () => postOverviewAction(
-        { action: 'details' }, 'Unable to generate listing details with AWS Bedrock.',
+        { action: 'details',
+          ...(options?.force !== undefined ? { force: options.force } : {}),
+          ...(options?.components ? { components: options.components } : {}),
+        }, 'Unable to generate listing details with AWS Bedrock.',
       ));
       if (nextData) {
-        setForm(createDetailsForm(nextData.listing));
+        if (!tagsOnly) setForm(createDetailsForm(nextData.listing));
         setTagDraft(nextData.tags.map((tag) => tag.value));
       }
     } catch (caughtError) {
@@ -1316,7 +1330,7 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
     setOverviewGenerationError(null);
     const initiallyDigital = listingHasDigitalDownloads(currentData);
     startOverviewGenerationTasks(completeListingGenerationTasks(currentData.template, initiallyDigital));
-    setOverviewGenerationStages(initialOverviewGenerationStages(initiallyDigital && currentData.template.templateType !== 'multiple', initiallyDigital || currentData.template.templateType !== 'multiple'));
+    setOverviewGenerationStages(initialOverviewGenerationStages(initiallyDigital && currentData.template.templateType !== 'multiple', initiallyDigital || currentData.template.templateType !== 'multiple', initiallyDigital));
     setOverviewGenerationItem(null);
     setBusyKey('generate-overview-all');
     let activeStage: OverviewGenerationStageKey | 'finalize' = 'images';
@@ -1344,8 +1358,8 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
       const isMultipleTemplate = cleared.template.templateType === 'multiple';
       let digitalDownloads = listingHasDigitalDownloads(cleared);
       reconcileOverviewGenerationTasks(completeListingGenerationTasks(cleared.template, digitalDownloads));
-      setOverviewGenerationStages((current) => initialOverviewGenerationStages(digitalDownloads && !isMultipleTemplate, digitalDownloads || !isMultipleTemplate).map((stage) => (
-        current?.find((previous) => previous.key === stage.key) ?? stage
+      setOverviewGenerationStages((current) => initialOverviewGenerationStages(digitalDownloads && !isMultipleTemplate, digitalDownloads || !isMultipleTemplate, digitalDownloads).map((stage) => (
+        { ...current?.find((previous) => previous.key === stage.key) ?? stage, label: stage.label }
       )));
       for (const [index, imageTemplate] of imageTemplates.entries()) {
         updateStage('images', 'running', `Creating ${imageTemplate.name} (${index + 1} of ${imageTemplates.length})`);
@@ -1359,7 +1373,7 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
       updateStage('images', 'complete', `${imageTemplates.length} ${imageTemplates.length === 1 ? 'image' : 'images'} created`);
 
       activeStage = 'details';
-      updateStage('details', 'running', 'Creating listing details and tags with AWS Bedrock');
+      updateStage('details', 'running', 'Checking listing details and tags');
       const detailsData = await runOverviewGenerationTask('details', () => postOverviewAction(
         { action: 'details' },
         'Unable to generate listing details and tags with AWS Bedrock.',
@@ -1369,19 +1383,19 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
         setTagDraft(detailsData.tags.map((tag) => tag.value));
       }
       setOverviewGenerationItem(null);
-      updateStage('details', 'complete', 'Listing details and tags created');
+      updateStage('details', 'complete', 'Listing details and tags ready');
 
       digitalDownloads = listingHasDigitalDownloads(detailsData ?? currentEditorData.current ?? cleared);
       reconcileOverviewGenerationTasks(completeListingGenerationTasks(cleared.template, digitalDownloads));
-      setOverviewGenerationStages((current) => initialOverviewGenerationStages(digitalDownloads && !isMultipleTemplate, digitalDownloads || !isMultipleTemplate).map((stage) => (
-        current?.find((previous) => previous.key === stage.key) ?? stage
+      setOverviewGenerationStages((current) => initialOverviewGenerationStages(digitalDownloads && !isMultipleTemplate, digitalDownloads || !isMultipleTemplate, digitalDownloads).map((stage) => (
+        { ...current?.find((previous) => previous.key === stage.key) ?? stage, label: stage.label }
       )));
 
       if (digitalDownloads || !isMultipleTemplate) {
         activeStage = 'downloads';
         updateStage('downloads', 'running', isMultipleTemplate
           ? 'Preparing source Dropbox links and the grouped instruction PDF'
-          : 'Preparing digital downloads');
+          : digitalDownloads ? 'Preparing digital downloads' : 'Preparing print artwork files');
       }
       if (isMultipleTemplate && digitalDownloads) {
         await runOverviewGenerationTask('download-grouped-pdf', () => postOverviewAction(
@@ -1391,7 +1405,7 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
         updateStage('downloads', 'complete', 'Grouped instruction PDF created with all source Dropbox links');
       } else if (!isMultipleTemplate) {
         for (const [index, spec] of PRINTABLE_DOWNLOAD_SPECS.entries()) {
-          updateStage('downloads', 'running', `Creating ${spec.label} (${index + 1} of ${PRINTABLE_DOWNLOAD_SPECS.length + 1})`);
+          updateStage('downloads', 'running', `Creating ${spec.label} (${index + 1} of ${PRINTABLE_DOWNLOAD_SPECS.length + (digitalDownloads ? 1 : 0)})`);
           await runOverviewGenerationTask(`download-${spec.key}`, async () => {
             const response = await fetch('/api/shops/listings/editor/downloads/generate', {
               method: 'POST',
@@ -1401,23 +1415,27 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
             return parseResponse(response, `Unable to generate ${spec.label}.`);
           });
         }
-        updateStage('downloads', 'running', `Creating the How to Print guide (${PRINTABLE_DOWNLOAD_SPECS.length + 1} of ${PRINTABLE_DOWNLOAD_SPECS.length + 1})`);
-        await runOverviewGenerationTask('download-guide', async () => {
+        if (digitalDownloads) {
+          updateStage('downloads', 'running', `Creating the How to Print guide (${PRINTABLE_DOWNLOAD_SPECS.length + 1} of ${PRINTABLE_DOWNLOAD_SPECS.length + 1})`);
+          await runOverviewGenerationTask('download-guide', async () => {
           const guideResponse = await fetch('/api/shops/listings/editor/downloads/generate', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ ...context, ratio: 'guide' }),
           });
           return parseResponse(guideResponse, 'Unable to generate the How to Print guide.');
-        });
-        updateStage('downloads', 'complete', `${PRINTABLE_DOWNLOAD_SPECS.length} artwork files and the How to Print guide created`);
+          });
+        }
+        updateStage('downloads', 'complete', digitalDownloads
+          ? `${PRINTABLE_DOWNLOAD_SPECS.length} artwork files and the How to Print guide created`
+          : `${PRINTABLE_DOWNLOAD_SPECS.length} print artwork files created`);
       }
       setOverviewGenerationItem(null);
 
       digitalDownloads = listingHasDigitalDownloads(currentEditorData.current ?? cleared);
       reconcileOverviewGenerationTasks(completeListingGenerationTasks(cleared.template, digitalDownloads));
-      setOverviewGenerationStages((current) => initialOverviewGenerationStages(digitalDownloads && !isMultipleTemplate, digitalDownloads || !isMultipleTemplate).map((stage) => (
-        current?.find((previous) => previous.key === stage.key) ?? stage
+      setOverviewGenerationStages((current) => initialOverviewGenerationStages(digitalDownloads && !isMultipleTemplate, digitalDownloads || !isMultipleTemplate, digitalDownloads).map((stage) => (
+        { ...current?.find((previous) => previous.key === stage.key) ?? stage, label: stage.label }
       )));
       if (!isMultipleTemplate && digitalDownloads) {
         activeStage = 'dropbox';
@@ -2427,6 +2445,8 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
     if (!data) return null;
     const multiple = data.template?.templateType === 'multiple';
     const digitalDownloads = listingHasDigitalDownloads(data);
+    const productSettings = effectiveListingTemplateSettings(data.template, data.etsyProducts.config);
+    const physicalPrints = productSettings.printsFrames || productSettings.customisePrints;
     const requiredItems = data.template?.itemCount ?? 1;
     const selectedCandidates = groupSelection.flatMap((id) => {
       const candidate = data.groupCandidates.find((item) => item.id === id)
@@ -2435,18 +2455,23 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
     });
     const groupedChanged = JSON.stringify(groupSelection) !== JSON.stringify(data.groupItems.map((item) => item.id));
     const printableStatus = getPrintableDownloadStatus(data.files);
-    const detailsRows = [
-      ['Create details', Boolean(data.listing.title.trim() && data.listing.description.trim())],
+    const detailsRows: ReadonlyArray<readonly [string, boolean]> = [
+      ['Create details', (!physicalPrints || Boolean(data.listing.title.trim() && data.listing.description.trim()))
+        && (!digitalDownloads || Boolean(data.listing.digitalTitle.trim() && data.listing.digitalDescription.trim()))],
+      ...(physicalPrints ? [
       ['Print Title', Boolean(data.listing.title.trim())],
       ['Print Description', Boolean(data.listing.description.trim())],
       ['Print Quantity', (data.listing.quantity ?? 0) > 0],
+      ] as const : []),
+      ...(digitalDownloads ? [
       ['Digital Download Title', Boolean(data.listing.digitalTitle.trim())],
       ['Digital Download Description', Boolean(data.listing.digitalDescription.trim())],
       ['Digital Download Quantity', (data.listing.digitalQuantity ?? 0) > 0],
+      ] as const : []),
       ['Etsy SKU', Boolean(data.listing.etsySku.trim())],
       ['Primary Colour', Boolean(data.listing.primaryColour.trim())],
       ['Secondary Colour', Boolean(data.listing.secondaryColour.trim())],
-    ] as const;
+    ];
     const taskStatus = (key: string) => overviewGenerationTasks?.find((task) => task.key === key)?.status;
     const failedTask = overviewGenerationTasks?.find((task) => task.status === 'failed');
     const runningTask = overviewGenerationTasks?.find((task) => task.status === 'running');
@@ -2765,7 +2790,7 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
                   : <ImageIcon className="h-4 w-4" aria-hidden="true" />}
                 {busyKey === 'generate-overview-images' ? 'Generating Images...' : 'Generate Images'}
               </Button>
-              <Button type="button" onClick={() => requestOverviewGeneration('all')} disabled={busyKey !== null || saving || !sourceReady || !data.template}>
+              <Button type="button" onClick={() => requestOverviewGeneration('all')} disabled={busyKey !== null || saving || copyGenerationHasUnsavedChanges || !sourceReady || !data.template}>
                 {busyKey === 'generate-overview-all'
                   ? <RefreshCw className="h-4 w-4 animate-spin" aria-hidden="true" />
                   : <Sparkles className="h-4 w-4" aria-hidden="true" />}
@@ -2810,15 +2835,22 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
                 </TableRow>)}
                 {(data.template?.imageTemplates.length ?? 0) === 0 ? <TableRow><TableCell colSpan={3} className="text-muted-foreground">No image templates configured.</TableCell></TableRow> : null}
 
-                <TableRow className="bg-muted/50"><TableCell colSpan={3} className="font-semibold">Create Details</TableCell></TableRow>
-                {detailsRows.map(([label, created], index) => <TableRow key={label} {...generationRowProps('details')}><TableCell>{label}</TableCell><TableCell>{status(created, 'details')}</TableCell><TableCell className="text-right">{index === 0 ? <Button type="button" size="sm" variant="outline" onClick={generateOverviewDetails} disabled={busyKey !== null || (multiple ? data.groupItems.length !== requiredItems : !data.thumbnail)}>{busyKey === 'generate-overview-details' ? 'Running...' : 'Run'}</Button> : null}</TableCell></TableRow>)}
+                <TableRow className="bg-muted/50"><TableCell colSpan={3}>
+                  <div className="flex flex-wrap items-center justify-between gap-3"><span className="font-semibold">Create Details</span>
+                    <Button type="button" size="sm" variant="outline" onClick={() => void generateOverviewDetails({ force: true })}
+                      disabled={busyKey !== null || saving || copyGenerationHasUnsavedChanges || !data.template || (multiple ? data.groupItems.length !== requiredItems : !data.thumbnail)}>Rewrite details and tags</Button>
+                  </div>
+                  <p className="mt-1 text-xs text-muted-foreground">Run checks for changed content. Rewrite replaces saved titles, descriptions and tags for enabled product formats.</p>
+                  {copyGenerationHasUnsavedChanges ? <p className="mt-1 text-xs text-amber-800">Save or undo unsaved details, tags and artwork description before generating copy.</p> : null}
+                </TableCell></TableRow>
+                {detailsRows.map(([label, created], index) => <TableRow key={label} {...generationRowProps('details')}><TableCell>{label}</TableCell><TableCell>{status(created, 'details')}</TableCell><TableCell className="text-right">{index === 0 ? <Button type="button" size="sm" variant="outline" onClick={() => void generateOverviewDetails()} disabled={busyKey !== null || saving || copyGenerationHasUnsavedChanges || (multiple ? data.groupItems.length !== requiredItems : !data.thumbnail)}>{busyKey === 'generate-overview-details' ? 'Running...' : 'Run'}</Button> : null}</TableCell></TableRow>)}
 
                 <TableRow className="bg-muted/50"><TableCell colSpan={3} className="font-semibold">Create Tags</TableCell></TableRow>
                 <TableRow {...generationRowProps('details')}><TableCell>Add tags</TableCell><TableCell>{status(data.tags.length > 0, 'details')}</TableCell><TableCell /></TableRow>
 
-                <TableRow className="bg-muted/50"><TableCell colSpan={3} className="font-semibold">Create Digital Downloads</TableCell></TableRow>
+                {!multiple || digitalDownloads ? <TableRow className="bg-muted/50"><TableCell colSpan={3} className="font-semibold">{digitalDownloads ? 'Create Digital Downloads' : 'Print artwork files'}</TableCell></TableRow> : null}
                 {!multiple ? <>{printableStatus.items.map((item) => <TableRow key={item.key} {...generationRowProps(`download-${item.key}`)}><TableCell>{item.label}</TableCell><TableCell>{status(item.created, `download-${item.key}`)}</TableCell><TableCell className="text-right"><Button type="button" size="sm" variant="outline" onClick={() => void generatePrintableDownload(item.key)} disabled={busyKey !== null || !data.thumbnail}>Run</Button></TableCell></TableRow>)}
-                  <TableRow {...generationRowProps('download-guide')}><TableCell>How to print guide</TableCell><TableCell>{status(printableStatus.guideCreated, 'download-guide')}</TableCell><TableCell className="text-right"><Button type="button" size="sm" variant="outline" onClick={() => void generatePrintableDownload('guide')} disabled={busyKey !== null}>Run</Button></TableCell></TableRow></> : null}
+                  {digitalDownloads ? <TableRow {...generationRowProps('download-guide')}><TableCell>How to print guide</TableCell><TableCell>{status(printableStatus.guideCreated, 'download-guide')}</TableCell><TableCell className="text-right"><Button type="button" size="sm" variant="outline" onClick={() => void generatePrintableDownload('guide')} disabled={busyKey !== null}>Run</Button></TableCell></TableRow> : null}</> : null}
                 {digitalDownloads ? <TableRow {...generationRowProps(multiple ? 'download-grouped-pdf' : 'download-instructions')}>
                   <TableCell>Download Instructions</TableCell>
                   <TableCell>{status(
@@ -3148,6 +3180,7 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
                   <span className="flex items-center gap-2">
                     <Input
                       maxLength={255}
+                      disabled={copyGenerationBusy}
                       value={activeDetailsVariant === 'print' ? form.title : form.digitalTitle}
                       onChange={(event) => updateForm(activeDetailsVariant === 'print' ? 'title' : 'digitalTitle', event.target.value)}
                     />
@@ -3167,6 +3200,7 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
                   <span>Etsy Description</span>
                   <span className="flex items-start gap-2">
                     <textarea
+                      disabled={copyGenerationBusy}
                       value={activeDetailsVariant === 'print' ? form.description : form.digitalDescription}
                       onChange={(event) => updateForm(activeDetailsVariant === 'print' ? 'description' : 'digitalDescription', event.target.value)}
                       className={textAreaClassName}
@@ -3188,6 +3222,7 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
                   <Input
                     type="number"
                     min="0"
+                    disabled={copyGenerationBusy}
                     value={activeDetailsVariant === 'print' ? form.quantity : form.digitalQuantity}
                     onChange={(event) => updateForm(activeDetailsVariant === 'print' ? 'quantity' : 'digitalQuantity', event.target.value)}
                   />
@@ -3206,35 +3241,44 @@ export function ListingEditorClient({ initialData, showAdminEditSection = false,
                 <div className="grid max-w-2xl gap-4 sm:grid-cols-2">
                   <label className="grid gap-2 text-sm font-medium">
                     Primary Colour
-                    <select className="h-10 rounded-md border border-input bg-background px-3 text-sm" value={form.primaryColour} onChange={(event) => updateForm('primaryColour', event.target.value)}>
+                    <select disabled={copyGenerationBusy} className="h-10 rounded-md border border-input bg-background px-3 text-sm" value={form.primaryColour} onChange={(event) => updateForm('primaryColour', event.target.value)}>
                       <option value="">Select colour</option>
                       {ETSY_PRIMARY_COLOURS.map((colour) => <option key={colour.value} value={colour.value}>{colour.label}</option>)}
                     </select>
                   </label>
                   <label className="grid gap-2 text-sm font-medium">
                     Secondary Colour
-                    <select className="h-10 rounded-md border border-input bg-background px-3 text-sm" value={form.secondaryColour} onChange={(event) => updateForm('secondaryColour', event.target.value)}>
+                    <select disabled={copyGenerationBusy} className="h-10 rounded-md border border-input bg-background px-3 text-sm" value={form.secondaryColour} onChange={(event) => updateForm('secondaryColour', event.target.value)}>
                       <option value="">Select colour</option>
                       {ETSY_PRIMARY_COLOURS.map((colour) => <option key={colour.value} value={colour.value}>{colour.label}</option>)}
                     </select>
                   </label>
                 </div>
                 <div className="flex justify-end gap-2">
-                  <Button type="button" variant="outline" onClick={undoDetails} disabled={saving || !detailsChanged}>Undo</Button>
-                  <Button type="submit" disabled={saving || !detailsChanged}>{saving ? 'Saving...' : 'Save'}</Button>
+                  <Button type="button" variant="outline" onClick={undoDetails} disabled={saving || copyGenerationBusy || !detailsChanged}>Undo</Button>
+                  <Button type="submit" disabled={saving || copyGenerationBusy || !detailsChanged}>{saving ? 'Saving...' : 'Save'}</Button>
                 </div>
                 {renderProductsTable()}
             </form>
           ) : null}
           {activeTab === 'tags' ? (
             <div className="grid gap-4">
-              <div>
+              <div className="flex flex-wrap items-start justify-between gap-3">
+                <div>
                 <h3 className="font-semibold">Tags</h3>
                 <p className="text-sm text-muted-foreground">Add up to 13 tags to help people search for your listings.</p>
+                <p className="text-xs text-muted-foreground">Regenerate replaces saved tags while preserving listing titles and descriptions.</p>
+                {copyGenerationHasUnsavedChanges ? <p className="mt-1 text-xs text-amber-800">Save or undo unsaved details, tags and artwork description before generating copy.</p> : null}
+                </div>
+                <Button type="button" variant="outline" onClick={() => void generateOverviewDetails({ force: true, components: ['tags'] })}
+                  disabled={busyKey !== null || saving || copyGenerationHasUnsavedChanges || !data.template}>
+                  {busyKey === 'regenerate-tags' ? 'Regenerating...' : 'Regenerate tags'}
+                </Button>
               </div>
               <div className="flex gap-2">
                 <Input
                   value={simpleInputs.tag}
+                  disabled={copyGenerationBusy}
                   onChange={(event) => setSimpleInputs((inputs) => ({ ...inputs, tag: event.target.value }))}
                   placeholder="Shape, colour, style, function, etc."
                 />

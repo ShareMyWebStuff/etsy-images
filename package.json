@@ -24,6 +24,7 @@
     "db:accounts": "node scripts/add-accounts.cjs",
     "db:printshrimp": "node scripts/add-printshrimp-sync.cjs",
     "db:listing-workflow-timestamps": "node scripts/add-listing-workflow-timestamps.cjs",
+    "db:bedrock": "node scripts/add-bedrock-generation-state.cjs",
     "db:listing-text-areas": "node scripts/add-listing-personalisation-text-areas.cjs",
     "db:listing-print-crops": "node scripts/add-listing-print-crop-settings.cjs",
     "db:listing-orientation": "node scripts/add-listing-artwork-orientation.cjs",

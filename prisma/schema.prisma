@@ -7,6 +7,48 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+model BedrockListingCopyState {
+  listingId     Int
+  component     String   @db.VarChar(16)
+  inputHash     String   @db.Char(64)
+  outputHash    String   @db.Char(64)
+  creativeJson  Json
+  modelId       String   @db.VarChar(255)
+  promptVersion Int
+  generatedAt   DateTime @default(now())
+
+  @@id([listingId, component])
+  @@map("bedrock_listing_copy_states")
+}
+
+model BedrockUsageEvent {
+  id                    BigInt   @id @default(autoincrement())
+  modelId               String   @db.VarChar(255)
+  purpose               String   @db.VarChar(64)
+  listingId             Int?
+  inputTokens           Int?
+  outputTokens          Int?
+  cacheReadInputTokens  Int?
+  cacheWriteInputTokens Int?
+  requestId             String?  @db.VarChar(128)
+  stopReason            String?  @db.VarChar(64)
+  outcome               String   @db.VarChar(16)
+  durationMs            Int
+  createdAt             DateTime @default(now())
+
+  @@index([listingId, createdAt], map: "bedrock_usage_listing_created")
+  @@index([purpose, createdAt], map: "bedrock_usage_purpose_created")
+  @@map("bedrock_usage_events")
+}
+
+model BedrockGenerationLock {
+  lockKey   String   @id @db.VarChar(191)
+  owner     String   @db.Char(36)
+  expiresAt DateTime
+
+  @@map("bedrock_generation_locks")
+}
+
 model Category {
   id        Int       @id @default(autoincrement())
   name      String    @unique

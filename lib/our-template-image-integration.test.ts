@@ -1,10 +1,10 @@
 import sharp from 'sharp';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
-const mocks = vi.hoisted(() => ({ query: vi.fn(), image: vi.fn(), listing: vi.fn(), read: vi.fn(), preview: vi.fn(), execute: vi.fn(), write: vi.fn() }));
+const mocks = vi.hoisted(() => ({ query: vi.fn(), image: vi.fn(), listing: vi.fn(), read: vi.fn(), cachedRead: vi.fn(), preview: vi.fn(), execute: vi.fn(), write: vi.fn() }));
 vi.mock('@/lib/prisma', () => ({ prisma: { $queryRaw: mocks.query, $executeRaw: mocks.execute,
   ourCategoryImageTemplate: { findUnique: mocks.image }, etsyListing: { findUnique: mocks.listing } } }));
-vi.mock('@/lib/s3-listing-storage', () => ({ readFile: mocks.read, readImagePreview: mocks.preview, writeFile: mocks.write }));
+vi.mock('@/lib/s3-listing-storage', () => ({ readCachedFile: mocks.cachedRead, readFile: mocks.read, readImagePreview: mocks.preview, writeFile: mocks.write }));
 
 import { getOurCategoryTemplateImage, renderOurCategoryImageTemplate, testOurCategoryImageTemplate } from '@/lib/our-categories';
 import { renderSavedOurTemplateImage, testOurTemplateImage } from '@/lib/our-template-images';
@@ -34,6 +34,7 @@ beforeEach(async () => {
   ] };
   scenePng = await sharp({ create: { width: 240, height: 140, channels: 4, background: '#ddddcc' } }).png().toBuffer();
   mocks.read.mockImplementation(async (filePath: string) => filePath.endsWith('markers.png') && savedSample ? savedSample.contents : scenePng);
+  mocks.cachedRead.mockImplementation((filePath:string)=>mocks.read(filePath));
   mocks.listing.mockResolvedValue(null);
   mocks.image.mockImplementation(async ({ where }) => where.id === 94 ? image : { ...image, id: 95, categoryId: 7 });
   mocks.query.mockImplementation(async (sql: TemplateStringsArray | { sql: string }) => {
@@ -87,6 +88,27 @@ function expectColour(actual: number[], expected: number[]) {
 }
 
 describe('Our Template Images through the existing listing renderer', () => {
+  it('reuses one cached full-resolution scene across listings while rendering distinct artwork',async()=>{
+    const cache=new Map<string,Buffer>();let transferredBytes=0;
+    mocks.cachedRead.mockImplementation(async(filePath:string)=>{
+      const cached=cache.get(filePath);if(cached)return Buffer.from(cached);
+      const contents=await mocks.read(filePath);cache.set(filePath,Buffer.from(contents));
+      transferredBytes+=contents.length;return contents;
+    });
+    const red=await solid('#ee2200'),blue=await solid('#0022ee');
+    const outputs:Buffer[]=[];
+    for(const artwork of [red,blue,red,blue]){
+      outputs.push(await renderOurCategoryImageTemplate(94,new Map([[1,artwork],[2,artwork]])));
+    }
+    expect(mocks.cachedRead).toHaveBeenCalledTimes(4);
+    expect(mocks.read).toHaveBeenCalledExactlyOnceWith('scene.png');
+    expect(transferredBytes).toBe(scenePng.length);
+    const uncachedTransferBytes=4*scenePng.length;
+    expect(transferredBytes/uncachedTransferBytes).toBe(0.25);
+    expect(outputs[0].equals(outputs[2])).toBe(true);
+    expect(outputs[0].equals(outputs[1])).toBe(false);
+    expect((await sharp(outputs[0]).metadata()).width).toBe(scene.width);
+  });
   it('renders explicitly selected artwork by its original scene number without applying the saved legacy mapping twice', async () => {
     mapping = { '1': 3, '2': 1 };
     const red = await solid('#ee2200'), blue = await solid('#0022ee');

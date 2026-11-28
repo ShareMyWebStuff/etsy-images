@@ -1,6 +1,7 @@
 import { BedrockRuntimeClient, ConverseCommand } from '@aws-sdk/client-bedrock-runtime';
 import { NodeHttpHandler } from '@smithy/node-http-handler';
 import { validatePinDescription } from './description';
+import { recordBedrockUsage } from '@/lib/bedrock-generation-state';
 
 export type PinterestDescriptionContext = {
   subject: string;
@@ -28,7 +29,8 @@ The creativeType and boardName provide marketing context, not additional product
 function bedrockSettings() {
   const region = process.env.AWS_REGION?.trim() || process.env.AWS_DEFAULT_REGION?.trim();
   if (!region) throw new Error('Set AWS_REGION before generating Pinterest descriptions with AWS Bedrock.');
-  const modelId = process.env.AWS_BEDROCK_MODEL_ID?.trim() || DEFAULT_MODEL_ID;
+  const modelId = process.env.AWS_BEDROCK_PINTEREST_MODEL_ID?.trim()
+    || process.env.AWS_BEDROCK_MODEL_ID?.trim() || DEFAULT_MODEL_ID;
   const client = new BedrockRuntimeClient({
     region,
     maxAttempts: 1,
@@ -111,6 +113,8 @@ export async function generatePinterestDescription(context: PinterestDescription
   try {
     for (let attempt = 0; attempt < 2; attempt += 1) {
       let response;
+      const startedAt = Date.now();
+      const purpose = attempt === 0 ? 'pinterest-description' : 'pinterest-description-correction';
       try {
         response = await client.send(new ConverseCommand({
           modelId,
@@ -119,12 +123,13 @@ export async function generatePinterestDescription(context: PinterestDescription
           inferenceConfig: { maxTokens: 1000, temperature: 0.2 },
         }), { abortSignal: controller.signal });
       } catch (error) {
+        await recordBedrockUsage({ modelId, purpose, outcome: 'error', durationMs: Date.now() - startedAt });
         const failure = error as { name?: string; code?: string; message?: string } | null;
         if (controller.signal.aborted || failure?.name === 'TimeoutError' || failure?.name === 'AbortError' || failure?.code === 'ETIMEDOUT') {
           throw new Error('AWS Bedrock did not finish the Pinterest description within 240 seconds. Please try again.', { cause: error });
         }
         if (failure?.name === 'ValidationException' && /model (?:identifier|id)|inference.profile/i.test(failure.message ?? '')) {
-          throw new Error(`AWS Bedrock model "${modelId}" is not available in region "${region}". Set AWS_BEDROCK_MODEL_ID to an active model or inference profile.`, { cause: error });
+          throw new Error(`AWS Bedrock model "${modelId}" is not available in region "${region}". Set AWS_BEDROCK_PINTEREST_MODEL_ID or AWS_BEDROCK_MODEL_ID to an active model or inference profile.`, { cause: error });
         }
         if (failure?.name === 'AccessDeniedException') {
           throw new Error('AWS Bedrock access was denied. Check model access and AWS permissions.', { cause: error });
@@ -134,6 +139,13 @@ export async function generatePinterestDescription(context: PinterestDescription
       const responseText = response.output?.message?.content
         ?.flatMap((block) => 'text' in block && typeof block.text === 'string' ? [block.text] : [])
         .join('\n').trim();
+      const truncated = response.stopReason === 'max_tokens';
+      await recordBedrockUsage({
+        modelId, purpose, ...response.usage, requestId: response.$metadata?.requestId,
+        stopReason: response.stopReason, outcome: truncated ? 'truncated' : responseText ? 'success' : 'empty',
+        durationMs: Date.now() - startedAt,
+      });
+      if (truncated) throw new Error('AWS Bedrock stopped before completing the Pinterest description. Please try again.');
       if (!responseText) throw new Error('AWS Bedrock returned an empty Pinterest-description response. Please try again.');
       try {
         return validateGeneratedDescription(responseText, context);

@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { pinDescriptionLength } from './description';
 
-const aws = vi.hoisted(() => ({ send: vi.fn(), client: vi.fn(), handler: vi.fn(), destroy: vi.fn() }));
+const aws = vi.hoisted(() => ({ send: vi.fn(), client: vi.fn(), handler: vi.fn(), destroy: vi.fn(), usage: vi.fn() }));
 vi.mock('@aws-sdk/client-bedrock-runtime', () => ({
   BedrockRuntimeClient: class {
     constructor(config: unknown) { aws.client(config); }
@@ -11,6 +11,7 @@ vi.mock('@aws-sdk/client-bedrock-runtime', () => ({
   ConverseCommand: class { constructor(readonly input: unknown) {} },
 }));
 vi.mock('@smithy/node-http-handler', () => ({ NodeHttpHandler: class { constructor(config: unknown) { aws.handler(config); } } }));
+vi.mock('@/lib/bedrock-generation-state', () => ({ recordBedrockUsage: aws.usage }));
 
 import { generatePinterestDescription, type PinterestDescriptionContext } from './bedrock-copy';
 
@@ -23,7 +24,7 @@ const physical = "Bring a playful woodland touch to your nursery with this fox w
 const digital = "Add a little woodland charm to a nursery or child's bedroom with this fox printable wall art. The gentle animal character suits a cosy reading corner and helps you plan a coordinated room. This is a digital download; no physical print or frame is included.";
 
 function response(text: string) {
-  return { output: { message: { content: [{ text }] } } };
+  return { output: { message: { content: [{ text }] } }, $metadata: {} };
 }
 function validResponse(description = physical) {
   return response(JSON.stringify({ description }));
@@ -34,6 +35,7 @@ beforeEach(() => {
   vi.stubEnv('AWS_REGION', 'eu-west-2');
   vi.stubEnv('AWS_DEFAULT_REGION', '');
   vi.stubEnv('AWS_BEDROCK_MODEL_ID', '');
+  vi.stubEnv('AWS_BEDROCK_PINTEREST_MODEL_ID', '');
   aws.send.mockResolvedValue(validResponse());
 });
 afterEach(() => { vi.useRealTimers(); vi.unstubAllEnvs(); });
@@ -57,6 +59,33 @@ describe('Bedrock Pinterest description generation', () => {
     await generatePinterestDescription(context);
     expect(aws.client).toHaveBeenCalledWith(expect.objectContaining({ region: 'eu-west-1' }));
     expect(aws.send.mock.calls[0][0].input.modelId).toBe('configured-profile');
+  });
+
+  it('can select a Pinterest model separately from listing generation', async () => {
+    vi.stubEnv('AWS_BEDROCK_MODEL_ID', 'listing-profile');
+    vi.stubEnv('AWS_BEDROCK_PINTEREST_MODEL_ID', ' pinterest-profile ');
+    await generatePinterestDescription(context);
+    expect(aws.send.mock.calls[0][0].input.modelId).toBe('pinterest-profile');
+  });
+
+  it('records provider token counts and request metadata without product copy', async () => {
+    aws.send.mockResolvedValue({
+      ...validResponse(), usage: { inputTokens: 600, outputTokens: 90, cacheReadInputTokens: 0, cacheWriteInputTokens: 0, totalTokens: 690 },
+      $metadata: { requestId: 'request-123' }, stopReason: 'end_turn',
+    });
+    await generatePinterestDescription(context);
+    expect(aws.usage).toHaveBeenCalledWith(expect.objectContaining({
+      modelId: 'anthropic.claude-sonnet-4-6', purpose: 'pinterest-description',
+      inputTokens: 600, outputTokens: 90, requestId: 'request-123', stopReason: 'end_turn', outcome: 'success', durationMs: expect.any(Number),
+    }));
+    expect(JSON.stringify(aws.usage.mock.calls)).not.toContain(context.productDescription);
+  });
+
+  it('records and rejects truncated output without making a correction request', async () => {
+    aws.send.mockResolvedValue({ ...validResponse(), stopReason: 'max_tokens', usage: { inputTokens: 600, outputTokens: 1000 } });
+    await expect(generatePinterestDescription(context)).rejects.toThrow('stopped before completing');
+    expect(aws.send).toHaveBeenCalledTimes(1);
+    expect(aws.usage).toHaveBeenCalledWith(expect.objectContaining({ outcome: 'truncated', outputTokens: 1000 }));
   });
 
   it('keeps product strings as JSON data and puts product-format rules in the system prompt', async () => {
@@ -108,6 +137,7 @@ describe('Bedrock Pinterest description generation', () => {
     const corrected = aws.send.mock.calls[1][0].input;
     expect(JSON.parse(corrected.messages[0].content[0].text)).toEqual({ product: context, previousResponse: invalid });
     expect(corrected.system[0].text).toContain('Correct the previous response:');
+    expect(aws.usage.mock.calls.map(([event]) => event.purpose)).toEqual(['pinterest-description', 'pinterest-description-correction']);
     expect(aws.send.mock.calls[1][1].abortSignal).toBe(aws.send.mock.calls[0][1].abortSignal);
   });
 
@@ -160,6 +190,7 @@ describe('Bedrock Pinterest description generation', () => {
     await expect(generatePinterestDescription(context)).rejects.toThrow(message);
     expect(aws.send).toHaveBeenCalledTimes(1);
     expect(aws.destroy).toHaveBeenCalledTimes(1);
+    expect(aws.usage).toHaveBeenCalledWith(expect.objectContaining({ outcome: 'error', purpose: 'pinterest-description' }));
   });
 
   it('shares one 240-second deadline across the first response and correction attempt', async () => {

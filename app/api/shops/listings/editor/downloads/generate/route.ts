@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { generateListingHowToPrintGuide, generateListingPrintableDownload } from '@/lib/listing-editor';
 import { PRINTABLE_DOWNLOAD_SPECS, type PrintableDownloadRatio } from '@/lib/printable-download-specs';
+import { withS3TransferMetrics } from '@/lib/s3-transfer-metrics';
 
 type GeneratePrintableDownloadRequest = {
   shopId?: string;
@@ -11,6 +12,10 @@ type GeneratePrintableDownloadRequest = {
 };
 
 export async function POST(request: Request) {
+  return withS3TransferMetrics('listing-download-generation', () => handlePost(request));
+}
+
+async function handlePost(request: Request) {
   try {
     const body = (await request.json()) as GeneratePrintableDownloadRequest;
     if (!body.shopId || !body.sectionId || !body.subSectionId || !body.listingId) {

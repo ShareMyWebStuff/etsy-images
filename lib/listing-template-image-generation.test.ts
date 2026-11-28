@@ -11,7 +11,7 @@ vi.mock('@/lib/prisma', () => ({ prisma: {
   adminProductPrice: { findMany: mocks.prices }, $queryRaw: mocks.query,
 } }));
 vi.mock('@/lib/our-categories', () => ({ renderOurCategoryImageTemplate: mocks.render }));
-vi.mock('@/lib/s3-listing-storage', () => ({ mkdir: mocks.mkdir, readFile: mocks.read }));
+vi.mock('@/lib/s3-listing-storage', () => ({ mkdir: mocks.mkdir, readCachedFile: mocks.read, readFile: mocks.read }));
 
 import { generateListingTemplateImages, getGroupedListingThumbnail } from '@/lib/listing-editor';
 import { createListingPrintCropSettings, defaultNativeListingPrintCropDraft, type ListingArtworkOrientation } from '@/lib/listing-print-crops';

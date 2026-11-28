@@ -15,6 +15,7 @@ import {
 } from '@/lib/bedrock-listing-details';
 import { createGroupedDropboxInstructionPdf } from '@/lib/dropbox-bundle';
 import { assertListingDigitalDownloadDelivery, ListingDigitalDownloadDeliveryError } from '@/lib/listing-digital-download-delivery';
+import { withS3TransferMetrics } from '@/lib/s3-transfer-metrics';
 import {
   generateListingOverview,
   recordCurrentListingOverviewFingerprint,
@@ -29,6 +30,8 @@ type OverviewRequest = Partial<ListingEditorContext> & {
   imageTemplateId?: number;
   sourceListingIds?: string[];
   preview?: string;
+  force?: boolean;
+  components?: Array<'physical' | 'digital' | 'tags'>;
 };
 
 function contextFrom(value: OverviewRequest): ListingEditorContext {
@@ -71,6 +74,10 @@ export async function PUT(request: Request) {
 }
 
 export async function POST(request: Request) {
+  return withS3TransferMetrics('listing-overview', () => handlePost(request));
+}
+
+async function handlePost(request: Request) {
   try {
     const body = await request.json() as OverviewRequest;
     const context = contextFrom(body);
@@ -84,13 +91,20 @@ export async function POST(request: Request) {
       return NextResponse.json({ data: await generateListingTemplateImages(context, body.imageTemplateId) });
     }
     if (body.action === 'details') {
+      if (body.force !== undefined && typeof body.force !== 'boolean') {
+        return NextResponse.json({ error: 'Choose a valid copy regeneration option.' }, { status: 400 });
+      }
+      if (body.components !== undefined && (!Array.isArray(body.components) || !body.components.length
+        || body.components.some((component) => !['physical', 'digital', 'tags'].includes(component)))) {
+        return NextResponse.json({ error: 'Choose valid listing-copy components.' }, { status: 400 });
+      }
       await preflightListingImageGeneration(context);
       const data = await getListingEditorData(context);
       if (!data) throw new Error('Listing not found.');
       return NextResponse.json({
         data: data.template?.templateType === 'multiple'
-          ? await generateMultipleListingDetailsWithBedrock(context)
-          : await generateListingDetailsWithBedrock(context),
+          ? await generateMultipleListingDetailsWithBedrock(context, { force: body.force, components: body.components })
+          : await generateListingDetailsWithBedrock(context, { force: body.force, components: body.components }),
       });
     }
     if (body.action === 'grouped-pdf') {

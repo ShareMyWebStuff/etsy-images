@@ -11,6 +11,7 @@ vi.mock('@/lib/bedrock-listing-details', () => ({ generateListingDetailsWithBedr
 vi.mock('@/lib/listing-overview-generation', () => ({ generateListingOverview: vi.fn(), recordCurrentListingOverviewFingerprint: vi.fn() }));
 
 import { POST } from './route';
+import { generateListingDetailsWithBedrock, generateMultipleListingDetailsWithBedrock } from '@/lib/bedrock-listing-details';
 
 const context = { shopId: '66615491', sectionId: '18', subSectionId: '30', listingId: '664' };
 function request() {
@@ -43,4 +44,32 @@ describe('overview grouped-PDF delivery policy', () => {
     expect(mocks.findListing.mock.invocationCallOrder[0]).toBeLessThan(mocks.groupedPdf.mock.invocationCallOrder[0]);
     expect(await response.json()).toEqual({ data: { context } });
   });
+});
+
+describe('selective listing copy requests', () => {
+  const detailsRequest = (options: Record<string, unknown>) => new Request('http://localhost/api/shops/listings/editor/overview', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ...context, action: 'details', ...options }),
+  });
+
+  it('passes an explicit tags-only rewrite to the listing generator', async () => {
+    const response = await POST(detailsRequest({ force: true, components: ['tags'] }));
+    expect(response.status).toBe(200);
+    expect(generateListingDetailsWithBedrock).toHaveBeenCalledExactlyOnceWith(context, { force: true, components: ['tags'] });
+    expect(generateMultipleListingDetailsWithBedrock).not.toHaveBeenCalled();
+  });
+
+  it('keeps normal details requests eligible for fingerprint reuse', async () => {
+    await POST(detailsRequest({}));
+    expect(generateListingDetailsWithBedrock).toHaveBeenCalledExactlyOnceWith(context, { force: undefined, components: undefined });
+  });
+
+  it.each([{ force: 'yes' }, { components: [] }, { components: ['images'] }, { components: null }, { components: 'tags' }])(
+    'rejects malformed generation options before invoking Bedrock: %j', async (options) => {
+      const response = await POST(detailsRequest(options));
+      expect(response.status).toBe(400);
+      expect(generateListingDetailsWithBedrock).not.toHaveBeenCalled();
+      expect(mocks.refresh).not.toHaveBeenCalled();
+    },
+  );
 });

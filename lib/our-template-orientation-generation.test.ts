@@ -10,7 +10,7 @@ vi.mock('@/lib/prisma', () => ({ prisma: {
   ourCategoryImageTemplate: { findUnique: mocks.findImage, findFirst: mocks.findDuplicate },
   $queryRaw: mocks.query, $transaction: mocks.transaction,
 } }));
-vi.mock('@/lib/s3-listing-storage', () => ({ readFile: mocks.read }));
+vi.mock('@/lib/s3-listing-storage', () => ({ readCachedFile: mocks.read, readFile: mocks.read }));
 vi.mock('@/lib/listing-personalisation-preview', () => ({ createListingPersonalisationPreview: mocks.preview }));
 vi.mock('@/lib/our-category-template-composite', async (importOriginal) => {
   const actual = await importOriginal<typeof import('@/lib/our-category-template-composite')>();

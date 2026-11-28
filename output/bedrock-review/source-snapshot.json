@@ -1,0 +1,1805 @@
+{
+  "capturedAt": "2026-11-28T12:43:12.915Z",
+  "selection": {
+    "id": 512,
+    "name": "Mr Scarecrow on a Red Tractor",
+    "context": {
+      "shopId": "66615491",
+      "sectionId": "14",
+      "subSectionId": "26",
+      "listingId": "512"
+    },
+    "effectiveProducts": {
+      "printsFrames": true,
+      "digitalDownload": false,
+      "customisePrints": true,
+      "customTop": true,
+      "customBottom": true
+    },
+    "templateName": "Farm Animals Kids",
+    "templateDigitalDownload": true,
+    "digitalDownloadOverride": false
+  },
+  "method": "getListingForContext + mapEditorData with all database write operations rejected; getListingEditorData initialization deliberately bypassed",
+  "editorData": {
+    "context": {
+      "shopId": "66615491",
+      "sectionId": "14",
+      "subSectionId": "26",
+      "listingId": "512"
+    },
+    "templateArtwork": null,
+    "shop": {
+      "id": "66615491",
+      "shopName": "CosyHousePrints"
+    },
+    "section": {
+      "id": "14",
+      "sectionName": "Scarecrows",
+      "hasEtsySection": false
+    },
+    "subSection": {
+      "id": "26",
+      "name": "Scarecrows",
+      "numberOfDownloads": 1,
+      "includeAllDownloads": false
+    },
+    "listing": {
+      "id": "512",
+      "etsyId": "4612843983",
+      "title": "Mr Scarecrow on a Red Tractor | Nursery Wall Art | Unframed & Framed Print",
+      "localDirectoryName": "Mr Scarecrow on a Red Tractor",
+      "description": "Mr Scarecrow on a Red Tractor trundles cheerfully through a field of wildflowers, bringing warmth and playful farmyard charm to a nursery or young child's room — available as an unframed print or a framed print ready to hang.\n\n✨ ABOUT THIS PRINT ✨\n\nThis lovable scarecrow character wears a floppy straw hat, patched dungarees, and a sweet stitched smile, seated aboard a rounded cherry-red tractor with chunky black tyres. The scene — full of grass and wildflowers — has a cosy, storybook quality that suits a nursery, toddler's bedroom or playroom beautifully, sitting naturally alongside soft farm-animal themes and countryside-inspired décor.\n\nThis print makes a lovely gift for a new baby, baby shower, or a young child's birthday. If you would like to add a personal touch, optional top and bottom text personalisation is available — perfect for adding a name or a short message.\n\n🖼️ PRINT OPTIONS AND SIZES 🖼️\n\nChoose an unframed print to display in your own frame, or select a framed print in one of three finishes: Black, White, or Natural Oak.\n\nAll measurements below are width × height and refer to the print size.\n\nA-SERIES SIZES\n• A5 — 14.8 × 21 cm\n• A4 — 21 × 29.7 cm\n• A3 — 29.7 × 42 cm\n• A2 — 42 × 59.4 cm\n• A1 — 59.4 × 84.1 cm\n\nSIZES IN INCHES\n• 5 × 7 in, 6 × 8 in, 8 × 10 in\n• 11 × 14 in, 12 × 16 in, 12 × 18 in\n• 16 × 20 in, 16 × 24 in, 18 × 24 in\n• 20 × 28 in, 20 × 30 in, 24 × 36 in\n\nSIZES IN CENTIMETRES\n• 30 × 40 cm\n• 50 × 70 cm\n\nSelect your preferred size and print option from the combinations shown in the listing. These measurements refer to the paper print itself; a framed print's overall outside dimensions will be slightly larger.\n\n🎨 PAPER, FINISH AND FRAMING 🎨\n\nBoth unframed and framed prints are professionally printed on premium heavyweight matte art paper of at least 200 gsm, giving the illustration a clean, smooth finish that lets the cherry-red tractor and the bright wildflower field read beautifully without glare.\n\nFramed prints come in a durable wooden frame with protective, shatter-resistant acrylic glazing. The artwork arrives already fitted inside the frame, and hanging hardware is included so it is ready to go straight on the wall.\n\n📦 WHAT YOU WILL RECEIVE 📦\n\n• Unframed option: one physical paper print of Mr Scarecrow on a Red Tractor in your selected size, without a frame.\n• Framed option: one physical print of Mr Scarecrow on a Red Tractor supplied already fitted in your selected frame and size.\n\nDecorative props and additional artwork shown in styling photographs are not included. This is a physical-product listing.\n\n🛒 HOW TO ORDER 🛒\n\n1. Choose your preferred size from the available listing options.\n2. Choose the unframed print or the framed print, and select your frame finish (Black, White, or Natural Oak) if ordering framed.\n3. If you would like personalisation, enter your chosen top text and bottom text in the listing's personalisation box — please double-check your spelling before submitting.\n4. Review your size, finish, personalisation wording and delivery address carefully before completing checkout.\n\n🚚 DELIVERY AND ORDER HELP 🚚\n\nPlease refer to the delivery information shown on the listing for the current estimated arrival date and any applicable charges, as these may vary by destination and order type.\n\nIf you need help with your order, or if an item arrives damaged, please get in touch through Etsy and we will be happy to assist.\n\n💡 GOOD TO KNOW 💡\n\nColours may vary slightly between screens and the finished printed piece, as monitor settings and print processes differ. If you have any questions before ordering, feel free to send a message through Etsy.\n\n✨ EXPLORE MORE DESIGNS ✨\n\nBrowse our full collection of soft farm-animal nursery prints, children's room wall art and coordinating farmyard designs to build a gallery wall your little one will love.\n\nBrowse CosyHousePrints:\nhttps://www.etsy.com/shop/CosyHousePrints",
+      "digitalTitle": "Mr Scarecrow on a Red Tractor | Printable Nursery Wall Art | Digital Download",
+      "digitalDescription": "📥 DIGITAL DOWNLOAD ONLY — NO PHYSICAL ITEM WILL BE SENT\n\nThis listing provides downloadable artwork files for you to print at home or through a printing service of your choice. Printing, frames, mounts, decorative props and physical delivery are not included.\n\n✨ ABOUT THIS ARTWORK ✨\n\nMr Scarecrow on a Red Tractor is a cheerful, friendly farmyard character wearing a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, he trundles through a field of grass and wildflowers with irresistible cosy charm. This portrait illustration is a natural fit for a nursery, toddler's bedroom, playroom or reading corner, and sits beautifully alongside other soft farm-animal and countryside-themed prints in a gallery wall arrangement.\n\n🎁 A THOUGHTFUL GIFT TO PRINT AND FRAME 🎁\n\nBecause you arrange the printing and choose the frame yourself, this download lets you create a truly personal gift at exactly the size and in exactly the presentation that suits the recipient best. Occasions where this design would make a lovely printed and framed gift include:\n\n• New baby celebration\n• Baby shower\n• Christening or naming day\n• Children's birthday\n• Christmas\n\nSimply download the files, print at your preferred size, and choose a frame to match the room.\n\n📦 WHAT YOU WILL RECEIVE 📦\n\nAfter purchase, Etsy delivers a PDF containing a download link to six high-resolution JPEG artwork files. Each file contains the same Mr Scarecrow on a Red Tractor artwork prepared in a different proportion to support a range of print sizes. You are receiving one artwork in six size formats — not six different designs.\n\n📐 PRINT SIZES AND FILE GUIDE 📐\n\nAll measurements are width × height. Choose the file whose ratio matches your intended print size.\n\nA-SERIES FILE\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\nFile dimensions: 7016 × 9933 px\nMaximum listed print size: A1\n\n2:3 RATIO FILE\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\nFile dimensions: 7200 × 10800 px\nMaximum listed print size: 24 × 36 in\n\n3:4 RATIO FILE\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\nCentimetres: 30 × 40 cm\nFile dimensions: 5400 × 7200 px\nMaximum listed print size: 18 × 24 in\n\n4:5 RATIO FILE\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\nFile dimensions: 4800 × 6000 px\nMaximum listed print size: 16 × 20 in\n\n11:14 RATIO FILE\nInches: 11 × 14 in\nFile dimensions: 3300 × 4200 px\nMaximum listed print size: 11 × 14 in\n\n5:7 RATIO FILE\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\nCentimetres: 50 × 70 cm\nFile dimensions: 6000 × 8400 px\nMaximum listed print size: 20 × 28 in\n\nEach file provides approximately 300 pixels per inch at its supplied maximum listed print size, and a higher pixel density when printed at smaller sizes. This is not a blanket 300-DPI guarantee for every possible print size beyond those listed above.\n\n📥 HOW TO DOWNLOAD AND PRINT 📥\n\n1. Once Etsy confirms your payment, go to your Etsy purchases and download the PDF. If you checked out as a guest, use the download link in your Etsy receipt email.\n2. Open the PDF and follow its link to download the JPEG files.\n3. Use the size guide above to select the correct file for your intended print size.\n4. Print at home, through a local print shop, or with an online printing service.\n5. Place the finished print in your chosen frame.\n\nPlease use a computer or mobile web browser to access your download — Etsy digital downloads are not available through the Etsy app.\n\n🖨️ PAPER AND PRINTING TIPS 🖨️\n\nFor best results, we recommend good-quality matte photo or art paper around 200–250 gsm. If you are printing at home, check that your printer supports your chosen paper type, weight and size before you begin. In your print settings, set the dimensions to match your intended size, check the print preview, and make sure stretch or crop settings are turned off. For larger print sizes, a professional printing service will generally give the sharpest results.\n\n🎨 COLOUR NOTE 🎨\n\nPrinted colours may vary slightly from what you see on screen, as monitors, printers, inks and papers all handle colour differently. Small differences between the digital preview and the finished print are normal.\n\n💬 NEED HELP? 💬\n\nIf you have any difficulty downloading the files or deciding which size to choose, please get in touch through Etsy and we will be happy to help.\n\n✨ EXPLORE MORE DESIGNS ✨\n\nBrowse our full range of soft farm-animal nursery prints and children's wall art to find coordinating designs for a gallery wall your little one will love.\n\nBrowse CosyHousePrints:\nhttps://www.etsy.com/shop/CosyHousePrints\n\n📄 PERSONAL USE LICENCE 📄\n\nThese files are licensed for personal use only. You may print the artwork for your own home décor or as one personal printed gift.\n\nThe following are not permitted: sharing or redistributing the files, reselling the digital files, any commercial reproduction, selling printed copies of the artwork, or modifying the artwork for resale.\n\nYou may provide the relevant file to a printing service solely for the purpose of producing your permitted personal print or gift.",
+      "digitalQuantity": 999,
+      "listingDescription": "Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.",
+      "artworkOrientation": "portrait",
+      "listingItem": "Mr Scarecrow on a Red Tractor",
+      "listingItemInherited": true,
+      "roomTheme": "Soft farm animals nursery / kid wall art",
+      "roomThemeInherited": false,
+      "backgroundColour": "#E8ECEB",
+      "backgroundColourInherited": false,
+      "personalisationHeaderText": "Rory's",
+      "personalisationFooterText": "Bedroom",
+      "personalisationFontId": "nunito",
+      "personalisationTextAreas": {
+        "version": 2,
+        "areasByRatio": {
+          "iso-a1": {
+            "showTop": true,
+            "showBottom": true,
+            "top": {
+              "x": 0,
+              "y": 0.023517241379310348,
+              "width": 1,
+              "height": 0.1
+            },
+            "bottom": {
+              "x": 0,
+              "y": 0.8626108374384236,
+              "width": 1,
+              "height": 0.1
+            }
+          },
+          "2x3": {
+            "showTop": true,
+            "showBottom": true,
+            "top": {
+              "x": 0,
+              "y": 0.026038936727817295,
+              "width": 1,
+              "height": 0.1
+            },
+            "bottom": {
+              "x": 0,
+              "y": 0.8689166288990916,
+              "width": 1,
+              "height": 0.1
+            }
+          },
+          "3x4": {
+            "showTop": true,
+            "showBottom": true,
+            "top": {
+              "x": 0,
+              "y": 0.03486699507389163,
+              "width": 1,
+              "height": 0.1
+            },
+            "bottom": {
+              "x": 0,
+              "y": 0.8626108374384236,
+              "width": 1,
+              "height": 0.1
+            }
+          },
+          "4x5": {
+            "showTop": true,
+            "showBottom": true,
+            "top": {
+              "x": 0,
+              "y": 0.031083743842364536,
+              "width": 1,
+              "height": 0.1
+            },
+            "bottom": {
+              "x": 0,
+              "y": 0.8575665024630542,
+              "width": 1,
+              "height": 0.1
+            }
+          },
+          "11x14": {
+            "showTop": true,
+            "showBottom": true,
+            "top": {
+              "x": 0,
+              "y": 0.031083743842364536,
+              "width": 1,
+              "height": 0.1
+            },
+            "bottom": {
+              "x": 0,
+              "y": 0.8563054187192118,
+              "width": 1,
+              "height": 0.1
+            }
+          },
+          "5x7": {
+            "showTop": true,
+            "showBottom": true,
+            "top": {
+              "x": 0,
+              "y": 0.02982266009852217,
+              "width": 1,
+              "height": 0.1
+            },
+            "bottom": {
+              "x": 0,
+              "y": 0.8651330049261083,
+              "width": 1,
+              "height": 0.1
+            }
+          }
+        }
+      },
+      "printCropSettings": {
+        "version": 3,
+        "sourceRatio": "4x5",
+        "source": {
+          "width": 1120,
+          "height": 1400,
+          "fileName": "thumbnail.png",
+          "updatedAt": "2026-10-29T13:40:14.309Z"
+        },
+        "orientation": "portrait",
+        "regions": {
+          "2x3": {
+            "x": 0.08333333333333337,
+            "y": 0,
+            "width": 0.8333333333333333,
+            "height": 1
+          },
+          "iso-a1": {
+            "x": 0.05805826175840784,
+            "y": 0,
+            "width": 0.8838834764831843,
+            "height": 1
+          },
+          "5x7": {
+            "x": 0.0535714285714286,
+            "y": 0,
+            "width": 0.8928571428571428,
+            "height": 1
+          },
+          "3x4": {
+            "x": 0.03125,
+            "y": 0,
+            "width": 0.9375,
+            "height": 1
+          },
+          "4x5": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "11x14": {
+            "x": 0.008928571428571452,
+            "y": 0,
+            "width": 0.9821428571428572,
+            "height": 1
+          }
+        },
+        "placements": {
+          "2x3": {
+            "x": 0.010000000000000007,
+            "y": 0.09166666666666667,
+            "width": 0.98,
+            "height": 0.8166666666666667
+          },
+          "iso-a1": {
+            "x": 0.034999999999999976,
+            "y": 0.08899418343531929,
+            "width": 0.93,
+            "height": 0.8220116331293614
+          },
+          "5x7": {
+            "x": 0.03999999999999998,
+            "y": 0.08928571428571425,
+            "width": 0.92,
+            "height": 0.8214285714285715
+          },
+          "3x4": {
+            "x": 0.07,
+            "y": 0.096875,
+            "width": 0.86,
+            "height": 0.80625
+          },
+          "4x5": {
+            "x": 0.09999999999999998,
+            "y": 0.09999999999999998,
+            "width": 0.8,
+            "height": 0.8
+          },
+          "11x14": {
+            "x": 0.09000000000000002,
+            "y": 0.09732142857142856,
+            "width": 0.82,
+            "height": 0.8053571428571429
+          }
+        }
+      },
+      "status": "active",
+      "quantity": 999,
+      "priceAmount": 1099,
+      "priceDivisor": 100,
+      "priceCurrencyCode": "GBP",
+      "taxonomyId": 121,
+      "shopSectionId": 60763197,
+      "whoMade": "i_did",
+      "whenMade": "2020_2026",
+      "isSupply": false,
+      "shouldAutoRenew": true,
+      "isPersonalizable": false,
+      "language": "en-US",
+      "primaryColour": "beige",
+      "secondaryColour": "red",
+      "listingType": "physical",
+      "etsySku": "SKU_000457",
+      "numberOfItems": 1,
+      "includeAllItems": false,
+      "thumbnailUpdatedAt": "2026-10-29T13:40:14.309Z",
+      "imagesNeedRegeneration": false,
+      "orientationWarning": null
+    },
+    "template": {
+      "id": 5,
+      "name": "Farm Animals Kids",
+      "templateType": "single",
+      "itemCount": 1,
+      "followedTemplateId": null,
+      "printsFrames": true,
+      "customisePrints": true,
+      "customTop": true,
+      "customBottom": true,
+      "digitalDownload": true,
+      "sharedPhysicalDelivery": true,
+      "backgroundColour": "#F5F0E8",
+      "portraitEnabled": true,
+      "landscapeEnabled": true,
+      "downloadSection": {
+        "title": "Digital downloads",
+        "etsyShopSectionId": 60449656
+      },
+      "imageTemplates": [
+        {
+          "id": "78",
+          "name": "Listing Image",
+          "position": 0,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "79",
+          "name": "Bedroom",
+          "position": 1,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "80",
+          "name": "Playroom Image",
+          "position": 2,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "81",
+          "name": "Perfect Gift Image",
+          "position": 3,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "82",
+          "name": "Frame Types",
+          "position": 4,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "83",
+          "name": "Customised Nunito Font",
+          "position": 5,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "84",
+          "name": "Customised Fredoka Font",
+          "position": 6,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "85",
+          "name": "Customised Quicksand Font",
+          "position": 7,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "86",
+          "name": "Customised Patrick Hand Font",
+          "position": 8,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "87",
+          "name": "Customised Caveat Font",
+          "position": 9,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "88",
+          "name": "Customised Sacramento Font",
+          "position": 10,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "89",
+          "name": "Aspect Ratio",
+          "position": 11,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "90",
+          "name": "No Frames Included",
+          "position": 12,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "91",
+          "name": "Digital Download",
+          "position": 13,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "92",
+          "name": "How to Print Guide",
+          "position": 14,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        },
+        {
+          "id": "93",
+          "name": "Personal Use Only",
+          "position": 15,
+          "enabled": true,
+          "disabledReason": null,
+          "generated": true
+        }
+      ]
+    },
+    "groupCandidates": [],
+    "groupItems": [],
+    "sales": {
+      "itemsSold": 0,
+      "orderCount": 0,
+      "lastSoldAt": null
+    },
+    "thumbnail": {
+      "fileName": "thumbnail.png",
+      "originalFileName": "Tiny tractor with meadow flowers.png",
+      "updatedAt": "2026-10-29T13:40:14.309Z",
+      "widthPixels": 1120,
+      "heightPixels": 1400,
+      "ratio": "4x5"
+    },
+    "pendingChanges": [],
+    "readyToUpload": true,
+    "missingUploadFields": [],
+    "todoItems": [],
+    "tags": [
+      {
+        "id": "7755",
+        "value": "scarecrow print"
+      },
+      {
+        "id": "7756",
+        "value": "tractor nursery art"
+      },
+      {
+        "id": "7757",
+        "value": "farm nursery print"
+      },
+      {
+        "id": "7758",
+        "value": "kids wall art"
+      },
+      {
+        "id": "7759",
+        "value": "nursery wall art"
+      },
+      {
+        "id": "7760",
+        "value": "farmyard print"
+      },
+      {
+        "id": "7761",
+        "value": "children's art"
+      },
+      {
+        "id": "7762",
+        "value": "farm animal print"
+      },
+      {
+        "id": "7763",
+        "value": "tractor wall art"
+      },
+      {
+        "id": "7764",
+        "value": "nursery decor"
+      },
+      {
+        "id": "7765",
+        "value": "baby shower gift"
+      },
+      {
+        "id": "7766",
+        "value": "framed kids print"
+      },
+      {
+        "id": "7767",
+        "value": "printable farm art"
+      }
+    ],
+    "materials": [],
+    "styles": [],
+    "images": [
+      {
+        "id": "9194",
+        "fileName": "template-78.png",
+        "originalFileName": "Listing Image.png",
+        "rank": 1,
+        "updatedAt": "2026-11-08T22:35:34.093Z",
+        "ourCategoryImageTemplateId": "78"
+      },
+      {
+        "id": "9195",
+        "fileName": "template-79.png",
+        "originalFileName": "Bedroom.png",
+        "rank": 2,
+        "updatedAt": "2026-11-08T22:35:36.833Z",
+        "ourCategoryImageTemplateId": "79"
+      },
+      {
+        "id": "9196",
+        "fileName": "template-80.png",
+        "originalFileName": "Playroom Image.png",
+        "rank": 3,
+        "updatedAt": "2026-11-08T22:35:38.792Z",
+        "ourCategoryImageTemplateId": "80"
+      },
+      {
+        "id": "9197",
+        "fileName": "template-81.png",
+        "originalFileName": "Perfect Gift Image.png",
+        "rank": 4,
+        "updatedAt": "2026-11-08T22:35:40.443Z",
+        "ourCategoryImageTemplateId": "81"
+      },
+      {
+        "id": "9198",
+        "fileName": "template-82.png",
+        "originalFileName": "Frame Types.png",
+        "rank": 5,
+        "updatedAt": "2026-11-08T22:35:42.702Z",
+        "ourCategoryImageTemplateId": "82"
+      },
+      {
+        "id": "9199",
+        "fileName": "template-83.png",
+        "originalFileName": "Customised Nunito Font.png",
+        "rank": 6,
+        "updatedAt": "2026-11-08T22:35:44.889Z",
+        "ourCategoryImageTemplateId": "83"
+      },
+      {
+        "id": "9200",
+        "fileName": "template-84.png",
+        "originalFileName": "Customised Fredoka Font.png",
+        "rank": 7,
+        "updatedAt": "2026-11-08T22:35:46.570Z",
+        "ourCategoryImageTemplateId": "84"
+      },
+      {
+        "id": "9201",
+        "fileName": "template-85.png",
+        "originalFileName": "Customised Quicksand Font.png",
+        "rank": 8,
+        "updatedAt": "2026-11-08T22:35:48.406Z",
+        "ourCategoryImageTemplateId": "85"
+      },
+      {
+        "id": "9202",
+        "fileName": "template-86.png",
+        "originalFileName": "Customised Patrick Hand Font.png",
+        "rank": 9,
+        "updatedAt": "2026-11-08T22:35:50.095Z",
+        "ourCategoryImageTemplateId": "86"
+      },
+      {
+        "id": "9203",
+        "fileName": "template-87.png",
+        "originalFileName": "Customised Caveat Font.png",
+        "rank": 10,
+        "updatedAt": "2026-11-08T22:35:52.099Z",
+        "ourCategoryImageTemplateId": "87"
+      },
+      {
+        "id": "9204",
+        "fileName": "template-88.png",
+        "originalFileName": "Customised Sacramento Font.png",
+        "rank": 11,
+        "updatedAt": "2026-11-08T22:35:53.806Z",
+        "ourCategoryImageTemplateId": "88"
+      },
+      {
+        "id": "9205",
+        "fileName": "template-89.png",
+        "originalFileName": "Aspect Ratio.png",
+        "rank": 12,
+        "updatedAt": "2026-11-08T22:35:55.309Z",
+        "ourCategoryImageTemplateId": "89"
+      },
+      {
+        "id": "9206",
+        "fileName": "template-90.png",
+        "originalFileName": "No Frames Included.png",
+        "rank": 13,
+        "updatedAt": "2026-11-07T22:23:39.069Z",
+        "ourCategoryImageTemplateId": "90"
+      },
+      {
+        "id": "9207",
+        "fileName": "template-91.png",
+        "originalFileName": "Digital Download.png",
+        "rank": 14,
+        "updatedAt": "2026-11-07T22:23:40.689Z",
+        "ourCategoryImageTemplateId": "91"
+      },
+      {
+        "id": "9208",
+        "fileName": "template-92.png",
+        "originalFileName": "How to Print Guide.png",
+        "rank": 15,
+        "updatedAt": "2026-11-07T22:23:42.240Z",
+        "ourCategoryImageTemplateId": "92"
+      },
+      {
+        "id": "9209",
+        "fileName": "template-93.png",
+        "originalFileName": "Personal Use Only.png",
+        "rank": 16,
+        "updatedAt": "2026-11-07T22:23:43.802Z",
+        "ourCategoryImageTemplateId": "93"
+      }
+    ],
+    "files": [
+      {
+        "id": "3102",
+        "fileName": "MrScarecrowonaRedTractor_ISO_A1.jpg",
+        "originalFileName": "MrScarecrowonaRedTractor_ISO_A1.jpg",
+        "rank": null,
+        "sizeBytes": 5991324,
+        "widthPixels": 7016,
+        "heightPixels": 9933,
+        "jpegQuality": 95,
+        "zipNumber": null
+      },
+      {
+        "id": "3103",
+        "fileName": "MrScarecrowonaRedTractor_2x3.jpg",
+        "originalFileName": "MrScarecrowonaRedTractor_2x3.jpg",
+        "rank": null,
+        "sizeBytes": 6662914,
+        "widthPixels": 7200,
+        "heightPixels": 10800,
+        "jpegQuality": 95,
+        "zipNumber": null
+      },
+      {
+        "id": "3104",
+        "fileName": "MrScarecrowonaRedTractor_3x4.jpg",
+        "originalFileName": "MrScarecrowonaRedTractor_3x4.jpg",
+        "rank": null,
+        "sizeBytes": 3662456,
+        "widthPixels": 5400,
+        "heightPixels": 7200,
+        "jpegQuality": 95,
+        "zipNumber": null
+      },
+      {
+        "id": "3105",
+        "fileName": "MrScarecrowonaRedTractor_4x5.jpg",
+        "originalFileName": "MrScarecrowonaRedTractor_4x5.jpg",
+        "rank": null,
+        "sizeBytes": 2801361,
+        "widthPixels": 4800,
+        "heightPixels": 6000,
+        "jpegQuality": 95,
+        "zipNumber": null
+      },
+      {
+        "id": "3106",
+        "fileName": "MrScarecrowonaRedTractor_11x14.jpg",
+        "originalFileName": "MrScarecrowonaRedTractor_11x14.jpg",
+        "rank": null,
+        "sizeBytes": 1660531,
+        "widthPixels": 3300,
+        "heightPixels": 4200,
+        "jpegQuality": 95,
+        "zipNumber": null
+      },
+      {
+        "id": "3107",
+        "fileName": "MrScarecrowonaRedTractor_5x7.jpg",
+        "originalFileName": "MrScarecrowonaRedTractor_5x7.jpg",
+        "rank": null,
+        "sizeBytes": 4666380,
+        "widthPixels": 6000,
+        "heightPixels": 8400,
+        "jpegQuality": 95,
+        "zipNumber": null
+      },
+      {
+        "id": "3108",
+        "fileName": "MrScarecrowonaRedTractor_HowToPrintGuide.pdf",
+        "originalFileName": "MrScarecrowonaRedTractor_HowToPrintGuide.pdf",
+        "rank": null,
+        "sizeBytes": 1931451,
+        "widthPixels": null,
+        "heightPixels": null,
+        "jpegQuality": 100,
+        "zipNumber": null
+      },
+      {
+        "id": "3109",
+        "fileName": "MrScarecrowonaRedTractor_DownloadInstructions.pdf",
+        "originalFileName": "MrScarecrowonaRedTractor_DownloadInstructions.pdf",
+        "rank": 1,
+        "sizeBytes": 1931911,
+        "widthPixels": null,
+        "heightPixels": null,
+        "jpegQuality": 100,
+        "zipNumber": null
+      }
+    ],
+    "zippedFiles": [],
+    "videos": [],
+    "translations": [],
+    "inventory": [],
+    "personalization": [],
+    "buyerPrices": [],
+    "etsyProducts": {
+      "config": {
+        "listOnEtsy": true,
+        "digitalDownload": false,
+        "printsFrames": true,
+        "printsFramesOverride": null,
+        "digitalDownloadOverride": false,
+        "customTop": true,
+        "customBottom": true,
+        "customisePrints": true,
+        "giftMessageEnabled": false,
+        "downloadSectionId": 60449656,
+        "returnPolicyId": "1513888026402"
+      },
+      "sizes": [
+        {
+          "key": "a5",
+          "label": "A5",
+          "enabled": true
+        },
+        {
+          "key": "a4",
+          "label": "A4",
+          "enabled": true
+        },
+        {
+          "key": "a3",
+          "label": "A3",
+          "enabled": true
+        },
+        {
+          "key": "a2",
+          "label": "A2",
+          "enabled": true
+        },
+        {
+          "key": "a1",
+          "label": "A1",
+          "enabled": true
+        },
+        {
+          "key": "5x7",
+          "label": "5 × 7",
+          "enabled": true
+        },
+        {
+          "key": "6x8",
+          "label": "6 × 8",
+          "enabled": true
+        },
+        {
+          "key": "8x10",
+          "label": "8 × 10",
+          "enabled": true
+        },
+        {
+          "key": "11x14",
+          "label": "11 × 14",
+          "enabled": true
+        },
+        {
+          "key": "12x16",
+          "label": "12 × 16",
+          "enabled": true
+        },
+        {
+          "key": "12x18",
+          "label": "12 × 18",
+          "enabled": true
+        },
+        {
+          "key": "16x20",
+          "label": "16 × 20",
+          "enabled": true
+        },
+        {
+          "key": "16x24",
+          "label": "16 × 24",
+          "enabled": true
+        },
+        {
+          "key": "18x24",
+          "label": "18 × 24",
+          "enabled": true
+        },
+        {
+          "key": "20x28",
+          "label": "20 × 28",
+          "enabled": true
+        },
+        {
+          "key": "20x30",
+          "label": "20 × 30",
+          "enabled": true
+        },
+        {
+          "key": "24x36",
+          "label": "24 × 36",
+          "enabled": true
+        },
+        {
+          "key": "30x40cm",
+          "label": "30 × 40 cm",
+          "enabled": true
+        },
+        {
+          "key": "50x70cm",
+          "label": "50 × 70 cm",
+          "enabled": true
+        }
+      ],
+      "frames": [
+        {
+          "key": "no_frame",
+          "label": "No Frame",
+          "enabled": true
+        },
+        {
+          "key": "black",
+          "label": "Black",
+          "enabled": true
+        },
+        {
+          "key": "white",
+          "label": "White",
+          "enabled": true
+        },
+        {
+          "key": "oak",
+          "label": "Oak",
+          "enabled": true
+        }
+      ],
+      "products": [
+        {
+          "id": "12002",
+          "key": "unframed_a5",
+          "type": "physical",
+          "sizeKey": "a5",
+          "sizeLabel": "A5",
+          "frame": "no_frame",
+          "sku": "UF-A5-SKU-000457-512",
+          "priceKey": "unframed_a5",
+          "priceAmountPence": 1099,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794560",
+          "etsyOfferingId": "35762800903"
+        },
+        {
+          "id": "12003",
+          "key": "framed_a5",
+          "type": "physical",
+          "sizeKey": "a5",
+          "sizeLabel": "A5",
+          "frame": "frame",
+          "sku": "FR-A5-SKU-000457-512",
+          "priceKey": "framed_a5",
+          "priceAmountPence": 3499,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794556",
+          "etsyOfferingId": "35762800899"
+        },
+        {
+          "id": "12004",
+          "key": "unframed_a4",
+          "type": "physical",
+          "sizeKey": "a4",
+          "sizeLabel": "A4",
+          "frame": "no_frame",
+          "sku": "UF-A4-SKU-000457-512",
+          "priceKey": "unframed_a4",
+          "priceAmountPence": 1299,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794544",
+          "etsyOfferingId": "35762800887"
+        },
+        {
+          "id": "12005",
+          "key": "framed_a4",
+          "type": "physical",
+          "sizeKey": "a4",
+          "sizeLabel": "A4",
+          "frame": "frame",
+          "sku": "FR-A4-SKU-000457-512",
+          "priceKey": "framed_a4",
+          "priceAmountPence": 3999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794540",
+          "etsyOfferingId": "35762800883"
+        },
+        {
+          "id": "12006",
+          "key": "unframed_a3",
+          "type": "physical",
+          "sizeKey": "a3",
+          "sizeLabel": "A3",
+          "frame": "no_frame",
+          "sku": "UF-A3-SKU-000457-512",
+          "priceKey": "unframed_a3",
+          "priceAmountPence": 1799,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794528",
+          "etsyOfferingId": "35762800871"
+        },
+        {
+          "id": "12007",
+          "key": "framed_a3",
+          "type": "physical",
+          "sizeKey": "a3",
+          "sizeLabel": "A3",
+          "frame": "frame",
+          "sku": "FR-A3-SKU-000457-512",
+          "priceKey": "framed_a3",
+          "priceAmountPence": 4999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794524",
+          "etsyOfferingId": "35762800867"
+        },
+        {
+          "id": "12008",
+          "key": "unframed_a2",
+          "type": "physical",
+          "sizeKey": "a2",
+          "sizeLabel": "A2",
+          "frame": "no_frame",
+          "sku": "UF-A2-SKU-000457-512",
+          "priceKey": "unframed_a2",
+          "priceAmountPence": 2199,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794512",
+          "etsyOfferingId": "35762800855"
+        },
+        {
+          "id": "12009",
+          "key": "framed_a2",
+          "type": "physical",
+          "sizeKey": "a2",
+          "sizeLabel": "A2",
+          "frame": "frame",
+          "sku": "FR-A2-SKU-000457-512",
+          "priceKey": "framed_a2",
+          "priceAmountPence": 6999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794508",
+          "etsyOfferingId": "35762800851"
+        },
+        {
+          "id": "12010",
+          "key": "unframed_a1",
+          "type": "physical",
+          "sizeKey": "a1",
+          "sizeLabel": "A1",
+          "frame": "no_frame",
+          "sku": "UF-A1-SKU-000457-512",
+          "priceKey": "unframed_a1",
+          "priceAmountPence": 2999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794496",
+          "etsyOfferingId": "35762800839"
+        },
+        {
+          "id": "12011",
+          "key": "framed_a1",
+          "type": "physical",
+          "sizeKey": "a1",
+          "sizeLabel": "A1",
+          "frame": "frame",
+          "sku": "FR-A1-SKU-000457-512",
+          "priceKey": "framed_a1",
+          "priceAmountPence": 9999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794492",
+          "etsyOfferingId": "35762800835"
+        },
+        {
+          "id": "12012",
+          "key": "unframed_5x7",
+          "type": "physical",
+          "sizeKey": "5x7",
+          "sizeLabel": "5 × 7",
+          "frame": "no_frame",
+          "sku": "UF-5X7-SKU-000457-512",
+          "priceKey": "unframed_5x7",
+          "priceAmountPence": 1099,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794480",
+          "etsyOfferingId": "35762800823"
+        },
+        {
+          "id": "12013",
+          "key": "framed_5x7",
+          "type": "physical",
+          "sizeKey": "5x7",
+          "sizeLabel": "5 × 7",
+          "frame": "frame",
+          "sku": "FR-5X7-SKU-000457-512",
+          "priceKey": "framed_5x7",
+          "priceAmountPence": 10999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794476",
+          "etsyOfferingId": "35762800819"
+        },
+        {
+          "id": "12014",
+          "key": "unframed_6x8",
+          "type": "physical",
+          "sizeKey": "6x8",
+          "sizeLabel": "6 × 8",
+          "frame": "no_frame",
+          "sku": "UF-6X8-SKU-000457-512",
+          "priceKey": "unframed_6x8",
+          "priceAmountPence": 1199,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794464",
+          "etsyOfferingId": "35762800807"
+        },
+        {
+          "id": "12015",
+          "key": "framed_6x8",
+          "type": "physical",
+          "sizeKey": "6x8",
+          "sizeLabel": "6 × 8",
+          "frame": "frame",
+          "sku": "FR-6X8-SKU-000457-512",
+          "priceKey": "framed_6x8",
+          "priceAmountPence": 3499,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794460",
+          "etsyOfferingId": "35762800803"
+        },
+        {
+          "id": "12016",
+          "key": "unframed_8x10",
+          "type": "physical",
+          "sizeKey": "8x10",
+          "sizeLabel": "8 × 10",
+          "frame": "no_frame",
+          "sku": "UF-8X10-SKU-000457-512",
+          "priceKey": "unframed_8x10",
+          "priceAmountPence": 1299,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794448",
+          "etsyOfferingId": "35762800791"
+        },
+        {
+          "id": "12017",
+          "key": "framed_8x10",
+          "type": "physical",
+          "sizeKey": "8x10",
+          "sizeLabel": "8 × 10",
+          "frame": "frame",
+          "sku": "FR-8X10-SKU-000457-512",
+          "priceKey": "framed_8x10",
+          "priceAmountPence": 4499,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794444",
+          "etsyOfferingId": "35762800787"
+        },
+        {
+          "id": "12018",
+          "key": "unframed_11x14",
+          "type": "physical",
+          "sizeKey": "11x14",
+          "sizeLabel": "11 × 14",
+          "frame": "no_frame",
+          "sku": "UF-11X14-SKU-000457-512",
+          "priceKey": "unframed_11x14",
+          "priceAmountPence": 1899,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794432",
+          "etsyOfferingId": "35762800775"
+        },
+        {
+          "id": "12019",
+          "key": "framed_11x14",
+          "type": "physical",
+          "sizeKey": "11x14",
+          "sizeLabel": "11 × 14",
+          "frame": "frame",
+          "sku": "FR-11X14-SKU-000457-512",
+          "priceKey": "framed_11x14",
+          "priceAmountPence": 4499,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794428",
+          "etsyOfferingId": "35762800771"
+        },
+        {
+          "id": "12020",
+          "key": "unframed_12x16",
+          "type": "physical",
+          "sizeKey": "12x16",
+          "sizeLabel": "12 × 16",
+          "frame": "no_frame",
+          "sku": "UF-12X16-SKU-000457-512",
+          "priceKey": "unframed_12x16",
+          "priceAmountPence": 1999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794416",
+          "etsyOfferingId": "35762800759"
+        },
+        {
+          "id": "12021",
+          "key": "framed_12x16",
+          "type": "physical",
+          "sizeKey": "12x16",
+          "sizeLabel": "12 × 16",
+          "frame": "frame",
+          "sku": "FR-12X16-SKU-000457-512",
+          "priceKey": "framed_12x16",
+          "priceAmountPence": 4799,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794412",
+          "etsyOfferingId": "35762800755"
+        },
+        {
+          "id": "12022",
+          "key": "unframed_12x18",
+          "type": "physical",
+          "sizeKey": "12x18",
+          "sizeLabel": "12 × 18",
+          "frame": "no_frame",
+          "sku": "UF-12X18-SKU-000457-512",
+          "priceKey": "unframed_12x18",
+          "priceAmountPence": 2099,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794400",
+          "etsyOfferingId": "35762800743"
+        },
+        {
+          "id": "12023",
+          "key": "framed_12x18",
+          "type": "physical",
+          "sizeKey": "12x18",
+          "sizeLabel": "12 × 18",
+          "frame": "frame",
+          "sku": "FR-12X18-SKU-000457-512",
+          "priceKey": "framed_12x18",
+          "priceAmountPence": 4999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794396",
+          "etsyOfferingId": "35762800739"
+        },
+        {
+          "id": "12024",
+          "key": "unframed_16x20",
+          "type": "physical",
+          "sizeKey": "16x20",
+          "sizeLabel": "16 × 20",
+          "frame": "no_frame",
+          "sku": "UF-16X20-SKU-000457-512",
+          "priceKey": "unframed_16x20",
+          "priceAmountPence": 2399,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794384",
+          "etsyOfferingId": "35762800727"
+        },
+        {
+          "id": "12025",
+          "key": "framed_16x20",
+          "type": "physical",
+          "sizeKey": "16x20",
+          "sizeLabel": "16 × 20",
+          "frame": "frame",
+          "sku": "FR-16X20-SKU-000457-512",
+          "priceKey": "framed_16x20",
+          "priceAmountPence": 6999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794380",
+          "etsyOfferingId": "35762800723"
+        },
+        {
+          "id": "12026",
+          "key": "unframed_16x24",
+          "type": "physical",
+          "sizeKey": "16x24",
+          "sizeLabel": "16 × 24",
+          "frame": "no_frame",
+          "sku": "UF-16X24-SKU-000457-512",
+          "priceKey": "unframed_16x24",
+          "priceAmountPence": 2499,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794368",
+          "etsyOfferingId": "35762800711"
+        },
+        {
+          "id": "12027",
+          "key": "framed_16x24",
+          "type": "physical",
+          "sizeKey": "16x24",
+          "sizeLabel": "16 × 24",
+          "frame": "frame",
+          "sku": "FR-16X24-SKU-000457-512",
+          "priceKey": "framed_16x24",
+          "priceAmountPence": 6999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794364",
+          "etsyOfferingId": "35762800707"
+        },
+        {
+          "id": "12028",
+          "key": "unframed_18x24",
+          "type": "physical",
+          "sizeKey": "18x24",
+          "sizeLabel": "18 × 24",
+          "frame": "no_frame",
+          "sku": "UF-18X24-SKU-000457-512",
+          "priceKey": "unframed_18x24",
+          "priceAmountPence": 2599,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794352",
+          "etsyOfferingId": "35762800695"
+        },
+        {
+          "id": "12029",
+          "key": "framed_18x24",
+          "type": "physical",
+          "sizeKey": "18x24",
+          "sizeLabel": "18 × 24",
+          "frame": "frame",
+          "sku": "FR-18X24-SKU-000457-512",
+          "priceKey": "framed_18x24",
+          "priceAmountPence": 7499,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794348",
+          "etsyOfferingId": "35762800691"
+        },
+        {
+          "id": "12030",
+          "key": "unframed_20x28",
+          "type": "physical",
+          "sizeKey": "20x28",
+          "sizeLabel": "20 × 28",
+          "frame": "no_frame",
+          "sku": "UF-20X28-SKU-000457-512",
+          "priceKey": "unframed_20x28",
+          "priceAmountPence": 2799,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794336",
+          "etsyOfferingId": "35762800679"
+        },
+        {
+          "id": "12031",
+          "key": "framed_20x28",
+          "type": "physical",
+          "sizeKey": "20x28",
+          "sizeLabel": "20 × 28",
+          "frame": "frame",
+          "sku": "FR-20X28-SKU-000457-512",
+          "priceKey": "framed_20x28",
+          "priceAmountPence": 8499,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794332",
+          "etsyOfferingId": "35762800675"
+        },
+        {
+          "id": "12032",
+          "key": "unframed_20x30",
+          "type": "physical",
+          "sizeKey": "20x30",
+          "sizeLabel": "20 × 30",
+          "frame": "no_frame",
+          "sku": "UF-20X30-SKU-000457-512",
+          "priceKey": "unframed_20x30",
+          "priceAmountPence": 2899,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794320",
+          "etsyOfferingId": "35762800663"
+        },
+        {
+          "id": "12033",
+          "key": "framed_20x30",
+          "type": "physical",
+          "sizeKey": "20x30",
+          "sizeLabel": "20 × 30",
+          "frame": "frame",
+          "sku": "FR-20X30-SKU-000457-512",
+          "priceKey": "framed_20x30",
+          "priceAmountPence": 9499,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794316",
+          "etsyOfferingId": "35762800659"
+        },
+        {
+          "id": "12034",
+          "key": "unframed_24x36",
+          "type": "physical",
+          "sizeKey": "24x36",
+          "sizeLabel": "24 × 36",
+          "frame": "no_frame",
+          "sku": "UF-24X36-SKU-000457-512",
+          "priceKey": "unframed_24x36",
+          "priceAmountPence": 3299,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794304",
+          "etsyOfferingId": "35762800647"
+        },
+        {
+          "id": "12035",
+          "key": "framed_24x36",
+          "type": "physical",
+          "sizeKey": "24x36",
+          "sizeLabel": "24 × 36",
+          "frame": "frame",
+          "sku": "FR-24X36-SKU-000457-512",
+          "priceKey": "framed_24x36",
+          "priceAmountPence": 11999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794300",
+          "etsyOfferingId": "35762800643"
+        },
+        {
+          "id": "12036",
+          "key": "unframed_30x40cm",
+          "type": "physical",
+          "sizeKey": "30x40cm",
+          "sizeLabel": "30 × 40 cm",
+          "frame": "no_frame",
+          "sku": "UF-30X40CM-SKU-000457-512",
+          "priceKey": "unframed_30x40cm",
+          "priceAmountPence": 1999,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794288",
+          "etsyOfferingId": "35762800631"
+        },
+        {
+          "id": "12037",
+          "key": "framed_30x40cm",
+          "type": "physical",
+          "sizeKey": "30x40cm",
+          "sizeLabel": "30 × 40 cm",
+          "frame": "frame",
+          "sku": "FR-30X40CM-SKU-000457-512",
+          "priceKey": "framed_30x40cm",
+          "priceAmountPence": 4799,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794284",
+          "etsyOfferingId": "35762800627"
+        },
+        {
+          "id": "12038",
+          "key": "unframed_50x70cm",
+          "type": "physical",
+          "sizeKey": "50x70cm",
+          "sizeLabel": "50 × 70 cm",
+          "frame": "no_frame",
+          "sku": "UF-50X70CM-SKU-000457-512",
+          "priceKey": "unframed_50x70cm",
+          "priceAmountPence": 2799,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794272",
+          "etsyOfferingId": "35762800615"
+        },
+        {
+          "id": "12039",
+          "key": "framed_50x70cm",
+          "type": "physical",
+          "sizeKey": "50x70cm",
+          "sizeLabel": "50 × 70 cm",
+          "frame": "frame",
+          "sku": "FR-50X70CM-SKU-000457-512",
+          "priceKey": "framed_50x70cm",
+          "priceAmountPence": 8499,
+          "currencyCode": "GBP",
+          "etsyListingId": "4612843983",
+          "etsyProductId": "35987794268",
+          "etsyOfferingId": "35762800611"
+        }
+      ],
+      "prices": [
+        {
+          "key": "digital_1",
+          "label": "1 Image Download",
+          "category": "digital",
+          "amountPence": 349,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "digital_3",
+          "label": "3 Downloads",
+          "category": "digital",
+          "amountPence": 499,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "digital_6",
+          "label": "6 Downloads",
+          "category": "digital",
+          "amountPence": 749,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "digital_12",
+          "label": "12 Downloads",
+          "category": "digital",
+          "amountPence": 999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "digital_complete",
+          "label": "Complete Set",
+          "category": "digital",
+          "amountPence": 1999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_a5",
+          "label": "A5",
+          "category": "unframed",
+          "amountPence": 1099,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_a4",
+          "label": "A4",
+          "category": "unframed",
+          "amountPence": 1299,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_a3",
+          "label": "A3",
+          "category": "unframed",
+          "amountPence": 1799,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_a2",
+          "label": "A2",
+          "category": "unframed",
+          "amountPence": 2199,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_a1",
+          "label": "A1",
+          "category": "unframed",
+          "amountPence": 2999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_5x7",
+          "label": "5 × 7 inches",
+          "category": "unframed",
+          "amountPence": 1099,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_6x8",
+          "label": "6 × 8 inches",
+          "category": "unframed",
+          "amountPence": 1199,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_8x10",
+          "label": "8 × 10 inches",
+          "category": "unframed",
+          "amountPence": 1299,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_11x14",
+          "label": "11 × 14 inches",
+          "category": "unframed",
+          "amountPence": 1899,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_12x16",
+          "label": "12 × 16 inches",
+          "category": "unframed",
+          "amountPence": 1999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_12x18",
+          "label": "12 × 18 inches",
+          "category": "unframed",
+          "amountPence": 2099,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_16x20",
+          "label": "16 × 20 inches",
+          "category": "unframed",
+          "amountPence": 2399,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_16x24",
+          "label": "16 × 24 inches",
+          "category": "unframed",
+          "amountPence": 2499,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_18x24",
+          "label": "18 × 24 inches",
+          "category": "unframed",
+          "amountPence": 2599,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_20x28",
+          "label": "20 × 28 inches",
+          "category": "unframed",
+          "amountPence": 2799,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_20x30",
+          "label": "20 × 30 inches",
+          "category": "unframed",
+          "amountPence": 2899,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_24x36",
+          "label": "24 × 36 inches",
+          "category": "unframed",
+          "amountPence": 3299,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_30x40cm",
+          "label": "30 × 40 cm",
+          "category": "unframed",
+          "amountPence": 1999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "unframed_50x70cm",
+          "label": "50 × 70 cm",
+          "category": "unframed",
+          "amountPence": 2799,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_a5",
+          "label": "A5",
+          "category": "framed",
+          "amountPence": 3499,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_a4",
+          "label": "A4",
+          "category": "framed",
+          "amountPence": 3999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_a3",
+          "label": "A3",
+          "category": "framed",
+          "amountPence": 4999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_a2",
+          "label": "A2",
+          "category": "framed",
+          "amountPence": 6999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_a1",
+          "label": "A1",
+          "category": "framed",
+          "amountPence": 9999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_5x7",
+          "label": "5 × 7 inches",
+          "category": "framed",
+          "amountPence": 10999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_6x8",
+          "label": "6 × 8 inches",
+          "category": "framed",
+          "amountPence": 3499,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_8x10",
+          "label": "8 × 10 inches",
+          "category": "framed",
+          "amountPence": 4499,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_11x14",
+          "label": "11 × 14 inches",
+          "category": "framed",
+          "amountPence": 4499,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_12x16",
+          "label": "12 × 16 inches",
+          "category": "framed",
+          "amountPence": 4799,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_12x18",
+          "label": "12 × 18 inches",
+          "category": "framed",
+          "amountPence": 4999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_16x20",
+          "label": "16 × 20 inches",
+          "category": "framed",
+          "amountPence": 6999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_16x24",
+          "label": "16 × 24 inches",
+          "category": "framed",
+          "amountPence": 6999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_18x24",
+          "label": "18 × 24 inches",
+          "category": "framed",
+          "amountPence": 7499,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_20x28",
+          "label": "20 × 28 inches",
+          "category": "framed",
+          "amountPence": 8499,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_20x30",
+          "label": "20 × 30 inches",
+          "category": "framed",
+          "amountPence": 9499,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_24x36",
+          "label": "24 × 36 inches",
+          "category": "framed",
+          "amountPence": 11999,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_30x40cm",
+          "label": "30 × 40 cm",
+          "category": "framed",
+          "amountPence": 4799,
+          "currencyCode": "GBP"
+        },
+        {
+          "key": "framed_50x70cm",
+          "label": "50 × 70 cm",
+          "category": "framed",
+          "amountPence": 8499,
+          "currencyCode": "GBP"
+        }
+      ]
+    },
+    "dropbox": {
+      "bundle": {
+        "folderPath": "/Mr-Scarecrow-on-a-Red-Tractor-9aa07c0a-e534-424a-93f3-b35d02c34508",
+        "sharedUrl": "https://www.dropbox.com/scl/fo/ux5pro41p3k8cp1kfpxb7/AEGfzkjdxpnwicp3tcGRsPM?rlkey=rf6og0s5bctqjrut3c69bw61t&dl=0",
+        "updatedAt": "2026-11-07T22:24:52.256Z"
+      },
+      "current": true,
+      "canCreateZips": false,
+      "zipsCurrent": false,
+      "message": "Dropbox is only needed for listings sold as digital downloads.",
+      "action": null
+    }
+  },
+  "baselineValues": {
+    "sectionName": "Scarecrows",
+    "listingName": "Mr Scarecrow on a Red Tractor",
+    "animalName": "Mr Scarecrow on a Red Tractor",
+    "animalDescription": "Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.",
+    "roomTheme": "Soft farm animals nursery / kid wall art",
+    "digitalDownload": false,
+    "paperDetails": "Heavyweight matte art paper, at least 200gsm",
+    "printSizes": "A5 — 14.8 × 21 cm, A4 — 21 × 29.7 cm, A3 — 29.7 × 42 cm, A2 — 42 × 59.4 cm, A1 — 59.4 × 84.1 cm, 5 × 7 in, 6 × 8 in, 8 × 10 in, 11 × 14 in, 12 × 16 in, 12 × 18 in, 16 × 20 in, 16 × 24 in, 18 × 24 in, 20 × 28 in, 20 × 30 in, 24 × 36 in, 30 × 40 cm, 50 × 70 cm",
+    "frameColours": "Black, White, Natural Oak",
+    "personalisationDetails": "Optional top and bottom text personalisation is available.",
+    "giftMessageEnabled": false,
+    "digitalFilesIncluded": "A-SERIES FILE\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\nFile dimensions: 7016 × 9933 px\nMaximum listed print size: A1\n\n2:3 RATIO FILE\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\nFile dimensions: 7200 × 10800 px\nMaximum listed print size: 24 × 36 in\n\n3:4 RATIO FILE\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\nCentimetres: 30 × 40 cm\nFile dimensions: 5400 × 7200 px\nMaximum listed print size: 18 × 24 in\n\n4:5 RATIO FILE\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\nFile dimensions: 4800 × 6000 px\nMaximum listed print size: 16 × 20 in\n\n11:14 RATIO FILE\nInches: 11 × 14 in\nFile dimensions: 3300 × 4200 px\nMaximum listed print size: 11 × 14 in\n\n5:7 RATIO FILE\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\nCentimetres: 50 × 70 cm\nFile dimensions: 6000 × 8400 px\nMaximum listed print size: 20 × 28 in",
+    "orientation": "portrait",
+    "fileType": "jpeg",
+    "recommendedPaper": "Good-quality matte photo or art paper around 200–250 gsm",
+    "licenceType": "Personal use only: printing for the buyer’s own home décor or one personal printed gift is permitted. File sharing, redistribution, digital resale, commercial reproduction, selling printed copies, and modifying the artwork for resale are prohibited. A printing service may receive the relevant file only to produce the permitted personal print or gift."
+  },
+  "baselinePrompt": "COMBINED ETSY PRINT AND DIGITAL DOWNLOAD LISTING TASK\n\nAUTHORITATIVE LISTING VARIABLES\nSECTION_NAME = \"Scarecrows\"\nLISTING_NAME = \"Mr Scarecrow on a Red Tractor\"\nANIMAL = \"Mr Scarecrow on a Red Tractor – Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.\"\nROOM_THEME = \"Soft farm animals nursery / kid wall art\"\nDIGITAL_DOWNLOAD = \"N\"\nPAPER_DETAILS = \"Heavyweight matte art paper, at least 200gsm\"\nPRINT_SIZES = \"A5 — 14.8 × 21 cm, A4 — 21 × 29.7 cm, A3 — 29.7 × 42 cm, A2 — 42 × 59.4 cm, A1 — 59.4 × 84.1 cm, 5 × 7 in, 6 × 8 in, 8 × 10 in, 11 × 14 in, 12 × 16 in, 12 × 18 in, 16 × 20 in, 16 × 24 in, 18 × 24 in, 20 × 28 in, 20 × 30 in, 24 × 36 in, 30 × 40 cm, 50 × 70 cm\"\nFRAME_COLOURS = \"Black, White, Natural Oak\"\nFRAME_COLOUR = \"Black\"\nPERSONALISATION_DETAILS = \"Optional top and bottom text personalisation is available.\"\nGIFT_MESSAGE_ENABLED = \"N\"\nDIGITAL_FILES_INCLUDED = \"A-SERIES FILE\\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\\nFile dimensions: 7016 × 9933 px\\nMaximum listed print size: A1\\n\\n2:3 RATIO FILE\\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\\nFile dimensions: 7200 × 10800 px\\nMaximum listed print size: 24 × 36 in\\n\\n3:4 RATIO FILE\\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\\nCentimetres: 30 × 40 cm\\nFile dimensions: 5400 × 7200 px\\nMaximum listed print size: 18 × 24 in\\n\\n4:5 RATIO FILE\\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\\nFile dimensions: 4800 × 6000 px\\nMaximum listed print size: 16 × 20 in\\n\\n11:14 RATIO FILE\\nInches: 11 × 14 in\\nFile dimensions: 3300 × 4200 px\\nMaximum listed print size: 11 × 14 in\\n\\n5:7 RATIO FILE\\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\\nCentimetres: 50 × 70 cm\\nFile dimensions: 6000 × 8400 px\\nMaximum listed print size: 20 × 28 in\"\nFILES_INCLUDED = \"A-SERIES FILE\\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\\nFile dimensions: 7016 × 9933 px\\nMaximum listed print size: A1\\n\\n2:3 RATIO FILE\\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\\nFile dimensions: 7200 × 10800 px\\nMaximum listed print size: 24 × 36 in\\n\\n3:4 RATIO FILE\\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\\nCentimetres: 30 × 40 cm\\nFile dimensions: 5400 × 7200 px\\nMaximum listed print size: 18 × 24 in\\n\\n4:5 RATIO FILE\\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\\nFile dimensions: 4800 × 6000 px\\nMaximum listed print size: 16 × 20 in\\n\\n11:14 RATIO FILE\\nInches: 11 × 14 in\\nFile dimensions: 3300 × 4200 px\\nMaximum listed print size: 11 × 14 in\\n\\n5:7 RATIO FILE\\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\\nCentimetres: 50 × 70 cm\\nFile dimensions: 6000 × 8400 px\\nMaximum listed print size: 20 × 28 in\"\nORIENTATION = \"portrait\"\nFILE_TYPE = \"jpeg\"\nRECOMMENDED_PAPER = \"Good-quality matte photo or art paper around 200–250 gsm\"\nLICENCE_TYPE = \"Personal use only: printing for the buyer’s own home décor or one personal printed gift is permitted. File sharing, redistribution, digital resale, commercial reproduction, selling printed copies, and modifying the artwork for resale are prohibited. A printing service may receive the relevant file only to produce the permitted personal print or gift.\"\n\nThe authoritative variables above apply to both rule sets below and override any repeated input block.\nPRINT_SIZES contains only the enabled Etsy Product sizes, with explicit A-series dimensions and units supplied by the application.\nFRAME_COLOURS contains only enabled framed-print colours and never includes the No Frame option.\nDo not include a gift-message section in either listing description.\nNever include the gift-message section in the digital-download description.\n\nCreate two distinct Etsy listings for the same artwork:\n1. A physical print/framed-print listing using PHYSICAL PRINT RULES.\n2. A digital-download listing using DIGITAL DOWNLOAD RULES.\n\nUse the complete copywriting, accuracy, title, description and tag rules in both supplied rule sets. The application has one shared Tags tab, so return one set of exactly 13 distinct tags suitable for the artwork and both listing formats. Every tag must be 20 characters or fewer.\n\nTAG LENGTH CHECK (MANDATORY)\nEach Etsy tag must contain at most 20 characters, counting every letter, number, space and punctuation mark. Check each tag before returning it.\nIf a subject name or search phrase is too long, rewrite it as a shorter relevant phrase or cover it with separate distinct tags. Do not copy a long subject name into a tag unchanged, and do not cut words in half.\nFor example, \"blue morpho butterfly\" has 21 characters and is invalid. Use shorter phrases such as \"blue morpho\" and \"butterfly art\" instead.\nReturn only distinct tags that pass this check.\n\nPHYSICAL PRINT RULES\n====================\nSECTION_NAME = \"Scarecrows\"\nLISTING_NAME = \"Mr Scarecrow on a Red Tractor\"\nANIMAL = \"Mr Scarecrow on a Red Tractor – Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.\"\nROOM_THEME = \"Soft farm animals nursery / kid wall art\"\nDIGITAL_DOWNLOAD = \"N\"\n\nORIENTATION = \"portrait\"\nPAPER_DETAILS = \"Heavyweight matte art paper, at least 200gsm\"\nPRINT_SIZES = \"A5 — 14.8 × 21 cm, A4 — 21 × 29.7 cm, A3 — 29.7 × 42 cm, A2 — 42 × 59.4 cm, A1 — 59.4 × 84.1 cm, 5 × 7 in, 6 × 8 in, 8 × 10 in, 11 × 14 in, 12 × 16 in, 12 × 18 in, 16 × 20 in, 16 × 24 in, 18 × 24 in, 20 × 28 in, 20 × 30 in, 24 × 36 in, 30 × 40 cm, 50 × 70 cm\"\nFRAME_COLOURS = \"Black, White, Natural Oak\"\nFRAME_DETAILS = \"Durable wooden frame with protective, shatter-resistant acrylic glazing; artwork supplied already fitted; hanging hardware included.\"\nBORDER_DETAILS = \"\"\nPERSONALISATION_DETAILS = \"Optional top and bottom text personalisation is available.\"\nDELIVERY_DETAILS = \"\"\n\nDIGITAL_LISTING_URL = \"\"\nDIGITAL_FILES_INCLUDED = \"A-SERIES FILE\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\nFile dimensions: 7016 × 9933 px\nMaximum listed print size: A1\n\n2:3 RATIO FILE\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\nFile dimensions: 7200 × 10800 px\nMaximum listed print size: 24 × 36 in\n\n3:4 RATIO FILE\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\nCentimetres: 30 × 40 cm\nFile dimensions: 5400 × 7200 px\nMaximum listed print size: 18 × 24 in\n\n4:5 RATIO FILE\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\nFile dimensions: 4800 × 6000 px\nMaximum listed print size: 16 × 20 in\n\n11:14 RATIO FILE\nInches: 11 × 14 in\nFile dimensions: 3300 × 4200 px\nMaximum listed print size: 11 × 14 in\n\n5:7 RATIO FILE\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\nCentimetres: 50 × 70 cm\nFile dimensions: 6000 × 8400 px\nMaximum listed print size: 20 × 28 in\"\nDIGITAL_DELIVERY_DETAILS = \"\"\n\nSHOP_URL = \"https://www.etsy.com/shop/CosyHousePrints\"\n\nETSY_TAG = AUTO\n\nETSY LISTING COPY — PRINTS AND FRAMED PRINTS\n\nCreate Etsy listing copy for one individual children’s wall-art design supplied as a physical unframed print or framed print.\n\nUse only the values at the top of this prompt. Do not depend on an earlier variable setup prompt.\n\nThis task creates listing copy and text files. Do not generate or edit images, request an image upload, publish listings, or modify an Etsy account.\n\nDEFAULTS AND VALIDATION\n\nRequired:\n\n* SECTION_NAME\n* LISTING_NAME\n* ANIMAL\n* ROOM_THEME\n\nDefaults:\n\n* DIGITAL_DOWNLOAD: N\n* ORIENTATION: portrait\n* PAPER_DETAILS: Heavyweight matte art paper, at least 200gsm\n* SHOP_URL: https://www.etsy.com/shop/CosyHousePrints\n\nOptional fields may remain empty. Omit unsupported details rather than inventing them.\n\nNormalise DIGITAL_DOWNLOAD to uppercase. Accept only Y or N. If missing or blank, use N. If another value is supplied, stop and explain that it must be Y or N.\n\nIf a required field is missing, blank or unresolved, stop and identify the field that needs completing.\n\nDo not treat an unresolved placeholder as usable product information.\n\nDERIVED VALUES\n\nANIMAL may contain a name alone or a name followed by a description.\n\nWhen present, split on the first spaced en dash “ – ” or spaced em dash “ — ”:\n\n* ANIMAL_NAME: text before the separator.\n* ANIMAL_DESCRIPTION: text after the separator.\n\nIf no separator exists:\n\n* Use ANIMAL as ANIMAL_NAME.\n* Leave ANIMAL_DESCRIPTION empty.\n* Do not invent visual details.\n\nDo not split ordinary hyphens within animal names.\n\nUse LISTING_NAME as the short product identifier, not the generated SEO title.\n\nDerive LISTING_FILENAME from LISTING_NAME:\n\n* Convert to lowercase.\n* Replace whitespace with hyphens.\n* Remove apostrophes.\n* Remove characters other than a–z, 0–9 and hyphens.\n* Collapse repeated hyphens.\n* Remove leading and trailing hyphens.\n* If the result is empty, stop and request a usable LISTING_NAME.\n\nETSY_TAG RULES\n\nSet ETSY_TAG automatically using:\n\nNORMALISED_SECTION_NAME_NORMALISED_LISTING_NAME\n\nNormalise each component separately:\n\n* Convert to uppercase.\n* Replace spaces and hyphens with underscores.\n* Remove apostrophes.\n* Replace other punctuation with underscores.\n* Keep only A–Z, 0–9 and underscores.\n* Collapse repeated underscores.\n* Remove leading and trailing underscores.\n\nJoin the two components with one underscore.\n\nExample:\nSECTION_NAME = \"Bugs Wall Art\"\nLISTING_NAME = \"Caterpillar\"\n\nETSY_TAG = \"BUGS_WALL_ART_CATERPILLAR\"\n\nETSY_TAG is an internal listing identifier:\n\n* Do not include it in the buyer-facing title or description.\n* Do not insert it into the 13 Etsy search tags.\n* Do not truncate it to fit a search-tag character limit.\n* Do not describe it as a unique SKU for every size and frame variation.\n* Save its resolved value in its own text file.\n\nPRODUCT POSITIONING\n\nLead with the physical artwork we supply.\n\nClearly distinguish:\n\n* Unframed print: one physical paper print in the selected size, without a frame.\n* Framed print: one physical print supplied in the selected frame and size.\n\nA frame is included when the framed option is ordered.\n\nDo not use a blanket “frames not included” statement.\n\nState that decorative props and other artwork shown in styling photographs are not included.\n\nDo not imply that the buyer receives every size, every frame colour or multiple prints.\n\nDo not describe this individual design as a set or bundle.\n\nUse warm, clear British English suitable for nursery, bedroom and playroom décor.\n\nKeep the writing useful, scannable and natural. Avoid keyword stuffing, exaggerated claims and repeated warnings.\n\nPRODUCTION AND MATERIALS\n\nDo not mention supplier names, PrintShrimp, outsourcing, fulfilment routing, home printing, or switching between production methods in the buyer-facing physical-product copy.\n\nDo not falsely claim that every print is handmade, printed in our own studio, inspected personally, or produced in a particular country.\n\nDescribe only product characteristics supported by the supplied information.\n\nUse PAPER_DETAILS as the source for paper claims.\n\nDo not invent:\n\n* Exact paper brands\n* Ink technology\n* Archival or museum-grade certification\n* Fade resistance or lifespan\n* Sustainability certifications\n* Frame wood species\n* Solid-wood construction\n* Mounts\n* Gift wrapping\n\nUse FRAME_DETAILS and BORDER_DETAILS only when supplied.\n\nDo not describe frames as identical to mockups unless that is confirmed.\n\nThis task concerns description copy only. It must not change, remove or contradict production-partner disclosures or delivery-origin information elsewhere in the Etsy listing.\n\nPHYSICAL OPTIONS\n\nMention ORIENTATION only where it reads naturally and adds useful information. Do not imply that landscape or other orientations are available unless supplied.\n\nIf PRINT_SIZES contains confirmed sizes:\n\n* List only those sizes.\n* Include accurate dimensions where supplied.\n* Distinguish paper/print dimensions from external frame dimensions.\n* Do not infer external frame dimensions.\n\nIf PRINT_SIZES is empty, write:\n“Choose your preferred print size from the available listing options.”\n\nIf FRAME_COLOURS contains confirmed colours:\n\n* List only those colours.\n* Do not imply that every colour is available in every size unless confirmed.\n\nIf FRAME_COLOURS is empty, write:\n“For framed prints, choose from the frame finishes available in the listing options.”\n\nDo not invent dropdown names or option combinations.\n\nIf PERSONALISATION_DETAILS is blank:\n\n* Do not advertise personalisation.\n* Do not use personalised-product keywords.\n\nIf it contains confirmed instructions:\n\n* Explain the available personalisation and ordering steps.\n* Do not invent fees, proofs, turnaround times or unlimited revisions.\n\nDIGITAL_DOWNLOAD SWITCH\n\nWhen DIGITAL_DOWNLOAD = N:\n\n* Write exclusively about physical prints and framed prints.\n* Do not mention digital downloads, JPEGs, PDFs, download links, file ratios, DPI, printing at home or digital licences.\n* Do not use “printable,” “instant download,” “digital art file” or similar search terms.\n* Do not include a digital-only warning.\n* Do not say that no physical item is shipped.\n\nWhen DIGITAL_DOWNLOAD = Y:\n\n* Keep physical prints and framed prints as the main subject.\n* Add one clearly separated digital section near the end.\n* Explain that the digital version is a separate purchase and is not automatically included with a physical order.\n* Do not assume that a physical listing provides automatic Etsy downloads.\n* Do not tell buyers to choose a digital dropdown option unless an actual purchase arrangement has been supplied.\n\nIf DIGITAL_LISTING_URL is supplied:\n\n* Include the exact URL as plain text.\n* Direct buyers there to purchase the digital version.\n\nIf DIGITAL_LISTING_URL is empty:\n\n* Invite buyers to message the shop for the digital listing link.\n* Do not invent a listing URL.\n\nKeep the physical listing's digital promotion concise:\n\n* Use no more than two short paragraphs.\n* Explain that the digital version is a separate purchase for buyers who want to arrange their own printing.\n* State that the digital purchase does not include a physical print or frame.\n* Do not include pixel dimensions, ratios, file inventories, DPI, licence terms or detailed digital-delivery instructions.\n\nTITLE\n\nCreate one Etsy title:\n\nETSY TITLE CHARACTER RULES\nUse each of &, %, :, and + at most once per title. Prefer the word \"and\" when another ampersand would be needed.\nUse letters, numbers, punctuation, mathematical symbols, spaces, and the marks ™, ©, or ®. Do not include emojis or other decorative symbols in titles.\nKeep each complete title at 140 characters or fewer, including spaces and punctuation.\n\n* Fewer than 15 words.\n* No more than 140 characters.\n* Include ANIMAL_NAME or the relevant subject in LISTING_NAME.\n* Include “nursery wall art” or “nursery print” where appropriate.\n* Make the physical product clear.\n* Mention framed and unframed options naturally where space permits.\n* Use vertical bars to separate phrases.\n* Do not use commas.\n* Do not add unsupported style, colour, material or personalisation claims.\n* Do not keyword-stuff.\n* Do not include emojis.\n\nKeep the title focused on physical prints even when DIGITAL_DOWNLOAD = Y. Mention digital availability in the description instead.\n\nDESCRIPTION FORMATTING AND STYLE\n\nWrite approximately 350–550 words. Avoid padding, repetitive adjectives, exaggerated claims and repeated product information.\n\nWrite in warm, natural British English. Mention baby-shower, new-baby and children's birthday gifting naturally only when appropriate to the artwork and room theme.\n\nUse only the sizes, frame finishes, personalisation options and product specifications supplied in the variables. Never invent missing details.\n\nUse the exact section headings specified below, including matching emojis on both sides. Place each heading on its own line with a blank line before and after it. Use emojis only in section headings.\n\nStart with one warm, listing-specific sentence before the first heading:\n\n* Lead with ANIMAL_NAME and supported visual details from ANIMAL_DESCRIPTION.\n* Connect the design naturally to ROOM_THEME or a suitable child's room.\n* State that it is available as an unframed print or a framed print ready to hang.\n* Vary the wording naturally between listings rather than reusing a fixed opening sentence.\n\nThen include the following sections in this exact order.\n\n✨ ABOUT THIS PRINT ✨\n\nWrite exactly two short paragraphs:\n\n* First paragraph: describe the subject's verified appearance, character or pose from ANIMAL_DESCRIPTION and explain how it suits ROOM_THEME, a nursery, child's bedroom or playroom. Mention complementary décor only when it follows naturally from supplied colours.\n* Second paragraph: mention suitable baby-shower, new-baby, birthday or Christmas gifting naturally where appropriate. If PERSONALISATION_DETAILS is supplied, finish by explaining the available name or short-text personalisation. Omit every reference to personalisation when it is blank.\n\n🖼️ PRINT OPTIONS AND SIZES 🖼️\n\nExplain that buyers can choose an unframed print for their own frame or a framed print in one of the finishes supplied by FRAME_COLOURS.\n\nState: “All measurements below are width × height and refer to the print size.”\n\nGroup only the supplied PRINT_SIZES beneath these plain-text subheadings, omitting any empty group:\n\nA-SERIES SIZES\nSIZES IN INCHES\nSIZES IN CENTIMETRES\n\nFormatting rules for sizes:\n\n* Include the supplied metric dimensions beside every A-series size.\n* Include an explicit “in” or “cm” unit with every numerical size.\n* Use “×” between dimensions.\n* Preserve supplied units; never treat similar metric and imperial sizes as interchangeable.\n* Use clear bullet points. The inch sizes may be grouped into readable rows of no more than three sizes.\n* If framed and unframed size availability differs in the supplied data, show separate lists and never imply every size is available in both formats.\n* Do not add, remove, convert or infer sizes.\n\nTell the buyer to select an available size and print option from the combinations shown in the listing. Explain that the measurements refer to the paper print and a framed print's overall outside dimensions will be larger.\n\nMention ORIENTATION only where it reads naturally and adds useful information.\n\n🎨 PAPER, FINISH AND FRAMING 🎨\n\nWrite exactly two short paragraphs:\n\n* First paragraph: state that both unframed and framed prints are professionally printed on premium heavyweight paper using PAPER_DETAILS, with a smooth matte finish. Relate verified colours or illustrated details from ANIMAL_DESCRIPTION without claiming the finish is reflection-free or perfect in every lighting condition.\n* Second paragraph: state that framed prints use a durable wooden frame with protective, shatter-resistant acrylic glazing, arrive with the artwork already fitted, and include hanging hardware.\n\nDescribe oak only as a frame finish. Never claim that an oak-finish frame is made from oak or name any frame wood species.\n\n📦 WHAT YOU WILL RECEIVE 📦\n\nClearly explain using two bullets tailored with ANIMAL_NAME:\n\n* Unframed option: one physical paper print in the selected size, without a frame.\n* Framed option: one physical print supplied already fitted in the selected frame and size.\n\nThen state that decorative props and additional artwork shown in styling photographs are not included. Make clear that this is a physical-product listing. When DIGITAL_DOWNLOAD = Y, also clarify that digital files are not included with the physical purchase.\n\nDo not imply that all displayed sizes, frame options or multiple prints are included.\n\n🛒 HOW TO ORDER 🛒\n\nExplain:\n\n1. Choose the available size.\n2. Choose the unframed or framed option and applicable frame finish.\n3. When PERSONALISATION_DETAILS is supplied, tell the buyer to enter their wording in the listing's personalisation box and clearly identify the top and bottom text that are enabled.\n4. Check the selections, personalisation spelling and delivery address before checkout.\n\nOmit the personalisation step when it is not offered and renumber the steps accordingly.\n\nDo not invent variation names, prices or customisation options.\n\n🚚 DELIVERY AND ORDER HELP 🚚\n\nUse DELIVERY_DETAILS when supplied.\n\nOtherwise direct buyers to the delivery information shown on the listing for the current estimated arrival date and applicable charges.\n\nDo not invent:\n\n* Dispatch deadlines\n* Guaranteed arrival dates\n* Free delivery\n* Tracking\n* Worldwide availability\n* Courier names\n* Packaging formats\n* Returns exclusions\n* Replacement guarantees\n\nInvite buyers to contact the shop through Etsy if they need help with an order or an item arrives damaged.\n\n💡 GOOD TO KNOW 💡\n\nState concisely that colours may vary slightly between screens and the finished print. Mention size or cropping variation only when confirmed. Do not repeat the framing, paper or contents sections.\n\nDo not include a digital-file licence or prohibit resale of the purchased physical object.\n\n💻 PREFER A DIGITAL DOWNLOAD? 💻\n\nInclude this section only when DIGITAL_DOWNLOAD = Y.\n\nWrite no more than two short paragraphs. Explain that the same design is available through a separate digital listing for buyers arranging their own printing. If DIGITAL_LISTING_URL is empty, invite buyers to message the shop through Etsy for the link.\n\nState that the digital download is purchased separately and does not include a physical print or frame. Do not include pixel dimensions, ratios, files, DPI or licence details here.\n\nWhen DIGITAL_DOWNLOAD = N, omit this entire section and heading.\n\n✨ EXPLORE MORE DESIGNS ✨\n\nWrite one warm sentence inviting buyers to browse coordinating nursery prints, children's room designs or gallery-wall ideas related to ROOM_THEME.\n\nThen write exactly:\n\nBrowse CosyHousePrints:\nSHOP_URL\n\nETSY SEARCH TAGS\n\nCreate exactly 13 distinct, relevant search tags unless fewer are genuinely relevant.\n\nPreserve the original stricter limit:\n\n* Each tag must contain fewer than 20 characters, including spaces.\n* Output one comma-separated line.\n* Do not include duplicate tags.\n* Do not include ETSY_TAG.\n* Do not include emojis.\n* Do not use unsupported colours, styles, materials or personalisation terms.\n* Focus on the subject, nursery décor, children’s rooms, framed art, art prints, theme and relevant gifting searches.\n* Keep search tags focused on the physical listing even when a separate digital version is advertised.\n\nDo not claim that particular tags have proven high search volume without evidence.\n\nOUTPUT FILES\n\nCreate four UTF-8 plain-text files:\n\nLISTING_FILENAME_title.txt\nLISTING_FILENAME_desc.txt\nLISTING_FILENAME_tags.txt\nLISTING_FILENAME_etsy_tag.txt\n\nReplace LISTING_FILENAME with its resolved value.\n\nContents:\n\n* title.txt: only the finished title.\n* desc.txt: only the finished description, including its required emoji headings.\n* tags.txt: only the comma-separated search tags on one line.\n* etsy_tag.txt: only the resolved capitalised ETSY_TAG on one line.\n\nDo not include output labels such as TITLE:, DESCRIPTION:, TAGS: or ETSY_TAG: inside the files.\n\nThe specified emoji headings, plain-text bullets and URLs are allowed in the description.\n\nDo not include emojis in the title, search tags, ETSY_TAG or filenames.\n\nDo not include Markdown links, HTML, code fences, unresolved placeholders, competitor references or research notes in any file.\n\nCreate one ZIP named:\n\nLISTING_FILENAME_info.zip\n\nThe ZIP must contain exactly the four text files directly at its root, without folders or additional files.\n\nKeep the four original text files available as separate downloads.\n\nVALIDATION\n\nReopen all four saved text files and check:\n\n* The title meets both length limits.\n* Physical prints and framed prints are described accurately.\n* The copy says a frame is included with the framed option.\n* No supplier names or home-production arrangements appear.\n* No unsupported materials, sizes, frame features or delivery promises appear.\n* Optional blank values have not created invented details.\n* DIGITAL_DOWNLOAD = N produces no digital references.\n* DIGITAL_DOWNLOAD = Y produces the short separate-purchase digital section without file specifications.\n* The digital version is not represented as automatically included with a physical order.\n* Every search tag contains fewer than 20 characters.\n* Search tags are distinct and relevant.\n* ETSY_TAG matches the section and listing names using the required capitalisation and underscores.\n* ETSY_TAG does not appear in the description or search tags.\n* All filenames use the resolved LISTING_FILENAME.\n* No placeholders, HTML or output labels remain.\n* UTF-8 encoding preserves all required emojis and punctuation.\n* The title, search tags, ETSY_TAG and filenames contain no emojis.\n\nCheck that these headings appear exactly, in order:\n\n✨ ABOUT THIS PRINT ✨\n🖼️ PRINT OPTIONS AND SIZES 🖼️\n🎨 PAPER, FINISH AND FRAMING 🎨\n📦 WHAT YOU WILL RECEIVE 📦\n🛒 HOW TO ORDER 🛒\n🚚 DELIVERY AND ORDER HELP 🚚\n💡 GOOD TO KNOW 💡\n\nIf DIGITAL_DOWNLOAD = Y, the next heading must be:\n\n💻 PREFER A DIGITAL DOWNLOAD? 💻\n\nThe final heading must be:\n\n✨ EXPLORE MORE DESIGNS ✨\n\nCheck that every heading has a blank line before and after it.\n\nReopen the ZIP and verify:\n\n* Exactly four files.\n* All files at the root.\n* No directories, duplicates or additional files.\n* Its contents match the validated original text files.\n\nCorrect any failed checks before delivery.\n\nFINAL RESPONSE\n\nReturn five download links only:\n\n1. The title text file.\n2. The description text file.\n3. The search-tags text file.\n4. The ETSY_TAG text file.\n5. The ZIP containing all four files.\n\nIf file creation or validation fails, explain the actual problem rather than claiming successful delivery.\n\nDIGITAL DOWNLOAD RULES\n======================\nETSY DIGITAL DOWNLOAD LISTING COPY\n\nAUTHORITATIVE INPUTS\nANIMAL: Mr Scarecrow on a Red Tractor – Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.\nROOM_THEME: Soft farm animals nursery / kid wall art\nFRAME_COLOUR: Black\nORIENTATION: portrait\nFILE_TYPE: jpeg\nFRAME_COLOURS: Black, White, Natural Oak\nRECOMMENDED_PAPER: Good-quality matte photo or art paper around 200–250 gsm\nLICENCE_TYPE: Personal use only: printing for the buyer’s own home décor or one personal printed gift is permitted. File sharing, redistribution, digital resale, commercial reproduction, selling printed copies, and modifying the artwork for resale are prohibited. A printing service may receive the relevant file only to produce the permitted personal print or gift.\n\nAPPLICATION-SUPPLIED FILE AND PRINT GUIDE\nA-SERIES FILE\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\nFile dimensions: 7016 × 9933 px\nMaximum listed print size: A1\n\n2:3 RATIO FILE\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\nFile dimensions: 7200 × 10800 px\nMaximum listed print size: 24 × 36 in\n\n3:4 RATIO FILE\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\nCentimetres: 30 × 40 cm\nFile dimensions: 5400 × 7200 px\nMaximum listed print size: 18 × 24 in\n\n4:5 RATIO FILE\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\nFile dimensions: 4800 × 6000 px\nMaximum listed print size: 16 × 20 in\n\n11:14 RATIO FILE\nInches: 11 × 14 in\nFile dimensions: 3300 × 4200 px\nMaximum listed print size: 11 × 14 in\n\n5:7 RATIO FILE\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\nCentimetres: 50 × 70 cm\nFile dimensions: 6000 × 8400 px\nMaximum listed print size: 20 × 28 in\n\nTASK\n\nWrite the title, complete description and Etsy tags for one individual digital nursery or children's wall-art listing.\n\nUse only the authoritative inputs and file guide above. Do not invent colours, visual details, sizes, ratios, pixel dimensions, delivery promises, licence permissions or product specifications.\n\nDerive ANIMAL_NAME from the text before the first spaced en dash or em dash in ANIMAL. Derive ANIMAL_DESCRIPTION from the text after it. Use ANIMAL_NAME as the subject and ANIMAL_DESCRIPTION only for supported colours, appearance, pose and character.\n\nWrite in warm, natural British English. Avoid repetitive adjectives, exaggerated claims, keyword lists and repeated product information.\n\nTITLE\n\nWrite a human-readable Etsy title of fewer than 15 words and no more than 140 characters.\n\nETSY TITLE CHARACTER RULES\nUse each of &, %, :, and + at most once per title. Prefer the word \"and\" when another ampersand would be needed.\nUse letters, numbers, punctuation, mathematical symbols, spaces, and the marks ™, ©, or ®. Do not include emojis or other decorative symbols in titles.\nKeep each complete title at 140 characters or fewer, including spaces and punctuation.\n\n* Front-load ANIMAL_NAME and a supported colour, style or nursery-placement phrase where natural.\n* Make clear that this is printable nursery wall art.\n* Use vertical bars to separate phrases and do not use commas or emojis.\n* Use ROOM_THEME naturally without keyword stuffing.\n\nDIGITAL DOWNLOAD DESCRIPTION RULES\n\n* Clearly identify the product as a digital download at the beginning. Never imply that printing, framing, mounts, props, postage or delivery of a physical item is included.\n* Explain that the six JPEG files contain different size formats of the same artwork, not six different designs.\n* Include a short, natural gift section with occasions appropriate to ANIMAL_NAME and ROOM_THEME, such as a baby shower, new baby celebration, children's birthday, Christmas, christening or naming day. Explain that the buyer arranges printing and framing.\n* Group print sizes by the application-supplied file or aspect ratio. Within each group, separate inches and centimetres.\n* Write dimensions consistently using “×”, “in” and “cm”. Include the supplied physical dimensions beside every A-series size.\n* Preserve every supplied pixel dimension, unit, supported size and maximum print size exactly. Never invent sizes, convert units or treat similar imperial and metric sizes as interchangeable.\n* Use the maximum print sizes calculated and supplied by the application. Do not assume that a generic “300 DPI” label guarantees sufficient resolution at every size.\n* Describe the actual delivery method: an Etsy PDF containing a link to the JPEG files. Never call the link secure, permanent or unlimited.\n* Do not promise that the customer can download, print or frame the artwork within a particular time.\n* Recommend exactly the supplied RECOMMENDED_PAPER range and mention home-printer compatibility.\n* Use one concise colour-variation note without defensive language or guarantees of perfect matching.\n* Reproduce LICENCE_TYPE accurately. Never add gift limits, print limits, commercial rights, refund policies or other restrictions that it does not contain.\n\nDESCRIPTION FORMAT\n\nUse the following headings exactly and in this order. Put every heading on its own line with a blank line before and after it.\n\n📥 DIGITAL DOWNLOAD ONLY — NO PHYSICAL ITEM WILL BE SENT\n\nBegin with one short paragraph explaining that the listing supplies downloadable artwork for the buyer to print. State that printing, frames, mounts and decorative props are not included.\n\n✨ ABOUT THIS ARTWORK ✨\n\nWrite one or two warm paragraphs tailored to ANIMAL_NAME, ANIMAL_DESCRIPTION and ROOM_THEME. Describe appropriate nursery, child's bedroom, playroom, reading-corner or gallery-wall uses without inventing visual details. Mention coordinating designs naturally where relevant.\n\n🎁 A THOUGHTFUL GIFT TO PRINT AND FRAME 🎁\n\nExplain that the buyer can create a personal gift by arranging the printing and choosing a frame. Include a concise bullet list of appropriate gifting occasions. Do not force an occasion that is unsuitable for the artwork. Finish by explaining that the buyer chooses the final size and presentation.\n\n📦 WHAT YOU WILL RECEIVE 📦\n\nState that the buyer receives an Etsy-delivered PDF containing a download link to six high-resolution artwork files. Name their format using the uppercase form of FILE_TYPE, for example JPEG.\n\nExplain that every file contains the same ANIMAL_NAME artwork in a different proportion for the supported sizes. Make clear that this is one artwork in six size formats, not six different designs.\n\n📐 PRINT SIZES AND FILE GUIDE 📐\n\nState that all measurements are width × height and that the buyer should choose the file matching the intended print size.\n\nReproduce every group from APPLICATION-SUPPLIED FILE AND PRINT GUIDE. Use its file name as a subheading, list A-series, inch and centimetre sizes as supplied, and reproduce its pixel dimensions and maximum listed print size exactly. Do not add or omit anything.\n\nAfter the guide, explain that the files provide approximately 300 pixels per inch at their supplied maximum listed sizes and a higher pixel density when printed smaller. Do not describe this as a blanket 300-DPI guarantee for every possible print size.\n\n📥 HOW TO DOWNLOAD AND PRINT 📥\n\nGive these practical steps clearly:\n\n1. After Etsy confirms payment, download the supplied PDF from Etsy purchases; guest buyers can use the link in their Etsy receipt email.\n2. Open the PDF and follow its link to download the JPEG files.\n3. Use the size guide to select the correct file.\n4. Print at home, through a local print shop or with an online printing service.\n5. Place the finished print in the buyer's chosen frame.\n\nState that buyers should use a computer or mobile web browser because Etsy digital downloads are not available through the Etsy app. Do not claim delivery by email except for Etsy's guest receipt.\n\n🖨️ PAPER AND PRINTING TIPS 🖨️\n\nRecommend RECOMMENDED_PAPER. Tell home-printing buyers to check that their printer supports the chosen paper type, weight and size. Advise setting the intended dimensions, checking print preview, and avoiding stretch or crop settings. Suggest a professional printing service for larger sizes without claiming it is required.\n\n🎨 COLOUR NOTE 🎨\n\nUse one concise paragraph explaining that printed colours may vary slightly because screens, printers, inks and papers differ.\n\n💬 NEED HELP? 💬\n\nInvite buyers who have difficulty downloading the files or choosing a size to contact the shop through Etsy.\n\n✨ EXPLORE MORE DESIGNS ✨\n\nWrite one warm sentence inviting buyers to browse coordinating designs and children's wall art related to ROOM_THEME.\n\nThen write exactly:\n\nBrowse CosyHousePrints:\nhttps://www.etsy.com/shop/CosyHousePrints\n\n📄 PERSONAL USE LICENCE 📄\n\nExpress LICENCE_TYPE clearly in short paragraphs. State only its supplied permissions and restrictions. Keep permission to provide a relevant file to a printing service when LICENCE_TYPE supplies it. Do not invent refund terms or additional limits.\n\nTAGS\n\nReturn exactly 13 distinct, relevant Etsy tags unless fewer are genuinely relevant. Each tag must be fewer than 20 characters including spaces. Return one comma-separated line without bullets. Use ANIMAL_NAME, ROOM_THEME, nursery printable art, children's rooms and appropriate gifting searches without unsupported details or duplicates.\n\nAPPLICATION OUTPUT REQUIREMENT — THIS OVERRIDES ONLY THE FILE, ZIP, DOWNLOAD-LINK AND FINAL-RESPONSE INSTRUCTIONS ABOVE\n\nDo not create files, ZIP archives, images or download links for this combined run.\nReturn the completed listing data exactly once between these markers:\n\n<ETSY_LISTING_DATA>\n{\"printTitle\":\"physical listing title\",\"printDescription\":\"complete physical listing description\",\"digitalTitle\":\"digital listing title\",\"digitalDescription\":\"complete digital listing description\",\"tags\":[\"tag 1\",\"tag 2\",\"tag 3\",\"tag 4\",\"tag 5\",\"tag 6\",\"tag 7\",\"tag 8\",\"tag 9\",\"tag 10\",\"tag 11\",\"tag 12\",\"tag 13\"]}\n</ETSY_LISTING_DATA>\n\nReturn valid JSON with JSON-escaped newlines inside descriptions. Do not use Markdown or code fences. Do not add text before or after the markers.",
+  "baselineCorrectionExample": "COMBINED ETSY PRINT AND DIGITAL DOWNLOAD LISTING TASK\n\nAUTHORITATIVE LISTING VARIABLES\nSECTION_NAME = \"Scarecrows\"\nLISTING_NAME = \"Mr Scarecrow on a Red Tractor\"\nANIMAL = \"Mr Scarecrow on a Red Tractor – Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.\"\nROOM_THEME = \"Soft farm animals nursery / kid wall art\"\nDIGITAL_DOWNLOAD = \"N\"\nPAPER_DETAILS = \"Heavyweight matte art paper, at least 200gsm\"\nPRINT_SIZES = \"A5 — 14.8 × 21 cm, A4 — 21 × 29.7 cm, A3 — 29.7 × 42 cm, A2 — 42 × 59.4 cm, A1 — 59.4 × 84.1 cm, 5 × 7 in, 6 × 8 in, 8 × 10 in, 11 × 14 in, 12 × 16 in, 12 × 18 in, 16 × 20 in, 16 × 24 in, 18 × 24 in, 20 × 28 in, 20 × 30 in, 24 × 36 in, 30 × 40 cm, 50 × 70 cm\"\nFRAME_COLOURS = \"Black, White, Natural Oak\"\nFRAME_COLOUR = \"Black\"\nPERSONALISATION_DETAILS = \"Optional top and bottom text personalisation is available.\"\nGIFT_MESSAGE_ENABLED = \"N\"\nDIGITAL_FILES_INCLUDED = \"A-SERIES FILE\\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\\nFile dimensions: 7016 × 9933 px\\nMaximum listed print size: A1\\n\\n2:3 RATIO FILE\\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\\nFile dimensions: 7200 × 10800 px\\nMaximum listed print size: 24 × 36 in\\n\\n3:4 RATIO FILE\\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\\nCentimetres: 30 × 40 cm\\nFile dimensions: 5400 × 7200 px\\nMaximum listed print size: 18 × 24 in\\n\\n4:5 RATIO FILE\\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\\nFile dimensions: 4800 × 6000 px\\nMaximum listed print size: 16 × 20 in\\n\\n11:14 RATIO FILE\\nInches: 11 × 14 in\\nFile dimensions: 3300 × 4200 px\\nMaximum listed print size: 11 × 14 in\\n\\n5:7 RATIO FILE\\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\\nCentimetres: 50 × 70 cm\\nFile dimensions: 6000 × 8400 px\\nMaximum listed print size: 20 × 28 in\"\nFILES_INCLUDED = \"A-SERIES FILE\\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\\nFile dimensions: 7016 × 9933 px\\nMaximum listed print size: A1\\n\\n2:3 RATIO FILE\\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\\nFile dimensions: 7200 × 10800 px\\nMaximum listed print size: 24 × 36 in\\n\\n3:4 RATIO FILE\\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\\nCentimetres: 30 × 40 cm\\nFile dimensions: 5400 × 7200 px\\nMaximum listed print size: 18 × 24 in\\n\\n4:5 RATIO FILE\\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\\nFile dimensions: 4800 × 6000 px\\nMaximum listed print size: 16 × 20 in\\n\\n11:14 RATIO FILE\\nInches: 11 × 14 in\\nFile dimensions: 3300 × 4200 px\\nMaximum listed print size: 11 × 14 in\\n\\n5:7 RATIO FILE\\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\\nCentimetres: 50 × 70 cm\\nFile dimensions: 6000 × 8400 px\\nMaximum listed print size: 20 × 28 in\"\nORIENTATION = \"portrait\"\nFILE_TYPE = \"jpeg\"\nRECOMMENDED_PAPER = \"Good-quality matte photo or art paper around 200–250 gsm\"\nLICENCE_TYPE = \"Personal use only: printing for the buyer’s own home décor or one personal printed gift is permitted. File sharing, redistribution, digital resale, commercial reproduction, selling printed copies, and modifying the artwork for resale are prohibited. A printing service may receive the relevant file only to produce the permitted personal print or gift.\"\n\nThe authoritative variables above apply to both rule sets below and override any repeated input block.\nPRINT_SIZES contains only the enabled Etsy Product sizes, with explicit A-series dimensions and units supplied by the application.\nFRAME_COLOURS contains only enabled framed-print colours and never includes the No Frame option.\nDo not include a gift-message section in either listing description.\nNever include the gift-message section in the digital-download description.\n\nCreate two distinct Etsy listings for the same artwork:\n1. A physical print/framed-print listing using PHYSICAL PRINT RULES.\n2. A digital-download listing using DIGITAL DOWNLOAD RULES.\n\nUse the complete copywriting, accuracy, title, description and tag rules in both supplied rule sets. The application has one shared Tags tab, so return one set of exactly 13 distinct tags suitable for the artwork and both listing formats. Every tag must be 20 characters or fewer.\n\nTAG LENGTH CHECK (MANDATORY)\nEach Etsy tag must contain at most 20 characters, counting every letter, number, space and punctuation mark. Check each tag before returning it.\nIf a subject name or search phrase is too long, rewrite it as a shorter relevant phrase or cover it with separate distinct tags. Do not copy a long subject name into a tag unchanged, and do not cut words in half.\nFor example, \"blue morpho butterfly\" has 21 characters and is invalid. Use shorter phrases such as \"blue morpho\" and \"butterfly art\" instead.\nReturn only distinct tags that pass this check.\n\nPHYSICAL PRINT RULES\n====================\nSECTION_NAME = \"Scarecrows\"\nLISTING_NAME = \"Mr Scarecrow on a Red Tractor\"\nANIMAL = \"Mr Scarecrow on a Red Tractor – Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.\"\nROOM_THEME = \"Soft farm animals nursery / kid wall art\"\nDIGITAL_DOWNLOAD = \"N\"\n\nORIENTATION = \"portrait\"\nPAPER_DETAILS = \"Heavyweight matte art paper, at least 200gsm\"\nPRINT_SIZES = \"A5 — 14.8 × 21 cm, A4 — 21 × 29.7 cm, A3 — 29.7 × 42 cm, A2 — 42 × 59.4 cm, A1 — 59.4 × 84.1 cm, 5 × 7 in, 6 × 8 in, 8 × 10 in, 11 × 14 in, 12 × 16 in, 12 × 18 in, 16 × 20 in, 16 × 24 in, 18 × 24 in, 20 × 28 in, 20 × 30 in, 24 × 36 in, 30 × 40 cm, 50 × 70 cm\"\nFRAME_COLOURS = \"Black, White, Natural Oak\"\nFRAME_DETAILS = \"Durable wooden frame with protective, shatter-resistant acrylic glazing; artwork supplied already fitted; hanging hardware included.\"\nBORDER_DETAILS = \"\"\nPERSONALISATION_DETAILS = \"Optional top and bottom text personalisation is available.\"\nDELIVERY_DETAILS = \"\"\n\nDIGITAL_LISTING_URL = \"\"\nDIGITAL_FILES_INCLUDED = \"A-SERIES FILE\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\nFile dimensions: 7016 × 9933 px\nMaximum listed print size: A1\n\n2:3 RATIO FILE\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\nFile dimensions: 7200 × 10800 px\nMaximum listed print size: 24 × 36 in\n\n3:4 RATIO FILE\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\nCentimetres: 30 × 40 cm\nFile dimensions: 5400 × 7200 px\nMaximum listed print size: 18 × 24 in\n\n4:5 RATIO FILE\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\nFile dimensions: 4800 × 6000 px\nMaximum listed print size: 16 × 20 in\n\n11:14 RATIO FILE\nInches: 11 × 14 in\nFile dimensions: 3300 × 4200 px\nMaximum listed print size: 11 × 14 in\n\n5:7 RATIO FILE\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\nCentimetres: 50 × 70 cm\nFile dimensions: 6000 × 8400 px\nMaximum listed print size: 20 × 28 in\"\nDIGITAL_DELIVERY_DETAILS = \"\"\n\nSHOP_URL = \"https://www.etsy.com/shop/CosyHousePrints\"\n\nETSY_TAG = AUTO\n\nETSY LISTING COPY — PRINTS AND FRAMED PRINTS\n\nCreate Etsy listing copy for one individual children’s wall-art design supplied as a physical unframed print or framed print.\n\nUse only the values at the top of this prompt. Do not depend on an earlier variable setup prompt.\n\nThis task creates listing copy and text files. Do not generate or edit images, request an image upload, publish listings, or modify an Etsy account.\n\nDEFAULTS AND VALIDATION\n\nRequired:\n\n* SECTION_NAME\n* LISTING_NAME\n* ANIMAL\n* ROOM_THEME\n\nDefaults:\n\n* DIGITAL_DOWNLOAD: N\n* ORIENTATION: portrait\n* PAPER_DETAILS: Heavyweight matte art paper, at least 200gsm\n* SHOP_URL: https://www.etsy.com/shop/CosyHousePrints\n\nOptional fields may remain empty. Omit unsupported details rather than inventing them.\n\nNormalise DIGITAL_DOWNLOAD to uppercase. Accept only Y or N. If missing or blank, use N. If another value is supplied, stop and explain that it must be Y or N.\n\nIf a required field is missing, blank or unresolved, stop and identify the field that needs completing.\n\nDo not treat an unresolved placeholder as usable product information.\n\nDERIVED VALUES\n\nANIMAL may contain a name alone or a name followed by a description.\n\nWhen present, split on the first spaced en dash “ – ” or spaced em dash “ — ”:\n\n* ANIMAL_NAME: text before the separator.\n* ANIMAL_DESCRIPTION: text after the separator.\n\nIf no separator exists:\n\n* Use ANIMAL as ANIMAL_NAME.\n* Leave ANIMAL_DESCRIPTION empty.\n* Do not invent visual details.\n\nDo not split ordinary hyphens within animal names.\n\nUse LISTING_NAME as the short product identifier, not the generated SEO title.\n\nDerive LISTING_FILENAME from LISTING_NAME:\n\n* Convert to lowercase.\n* Replace whitespace with hyphens.\n* Remove apostrophes.\n* Remove characters other than a–z, 0–9 and hyphens.\n* Collapse repeated hyphens.\n* Remove leading and trailing hyphens.\n* If the result is empty, stop and request a usable LISTING_NAME.\n\nETSY_TAG RULES\n\nSet ETSY_TAG automatically using:\n\nNORMALISED_SECTION_NAME_NORMALISED_LISTING_NAME\n\nNormalise each component separately:\n\n* Convert to uppercase.\n* Replace spaces and hyphens with underscores.\n* Remove apostrophes.\n* Replace other punctuation with underscores.\n* Keep only A–Z, 0–9 and underscores.\n* Collapse repeated underscores.\n* Remove leading and trailing underscores.\n\nJoin the two components with one underscore.\n\nExample:\nSECTION_NAME = \"Bugs Wall Art\"\nLISTING_NAME = \"Caterpillar\"\n\nETSY_TAG = \"BUGS_WALL_ART_CATERPILLAR\"\n\nETSY_TAG is an internal listing identifier:\n\n* Do not include it in the buyer-facing title or description.\n* Do not insert it into the 13 Etsy search tags.\n* Do not truncate it to fit a search-tag character limit.\n* Do not describe it as a unique SKU for every size and frame variation.\n* Save its resolved value in its own text file.\n\nPRODUCT POSITIONING\n\nLead with the physical artwork we supply.\n\nClearly distinguish:\n\n* Unframed print: one physical paper print in the selected size, without a frame.\n* Framed print: one physical print supplied in the selected frame and size.\n\nA frame is included when the framed option is ordered.\n\nDo not use a blanket “frames not included” statement.\n\nState that decorative props and other artwork shown in styling photographs are not included.\n\nDo not imply that the buyer receives every size, every frame colour or multiple prints.\n\nDo not describe this individual design as a set or bundle.\n\nUse warm, clear British English suitable for nursery, bedroom and playroom décor.\n\nKeep the writing useful, scannable and natural. Avoid keyword stuffing, exaggerated claims and repeated warnings.\n\nPRODUCTION AND MATERIALS\n\nDo not mention supplier names, PrintShrimp, outsourcing, fulfilment routing, home printing, or switching between production methods in the buyer-facing physical-product copy.\n\nDo not falsely claim that every print is handmade, printed in our own studio, inspected personally, or produced in a particular country.\n\nDescribe only product characteristics supported by the supplied information.\n\nUse PAPER_DETAILS as the source for paper claims.\n\nDo not invent:\n\n* Exact paper brands\n* Ink technology\n* Archival or museum-grade certification\n* Fade resistance or lifespan\n* Sustainability certifications\n* Frame wood species\n* Solid-wood construction\n* Mounts\n* Gift wrapping\n\nUse FRAME_DETAILS and BORDER_DETAILS only when supplied.\n\nDo not describe frames as identical to mockups unless that is confirmed.\n\nThis task concerns description copy only. It must not change, remove or contradict production-partner disclosures or delivery-origin information elsewhere in the Etsy listing.\n\nPHYSICAL OPTIONS\n\nMention ORIENTATION only where it reads naturally and adds useful information. Do not imply that landscape or other orientations are available unless supplied.\n\nIf PRINT_SIZES contains confirmed sizes:\n\n* List only those sizes.\n* Include accurate dimensions where supplied.\n* Distinguish paper/print dimensions from external frame dimensions.\n* Do not infer external frame dimensions.\n\nIf PRINT_SIZES is empty, write:\n“Choose your preferred print size from the available listing options.”\n\nIf FRAME_COLOURS contains confirmed colours:\n\n* List only those colours.\n* Do not imply that every colour is available in every size unless confirmed.\n\nIf FRAME_COLOURS is empty, write:\n“For framed prints, choose from the frame finishes available in the listing options.”\n\nDo not invent dropdown names or option combinations.\n\nIf PERSONALISATION_DETAILS is blank:\n\n* Do not advertise personalisation.\n* Do not use personalised-product keywords.\n\nIf it contains confirmed instructions:\n\n* Explain the available personalisation and ordering steps.\n* Do not invent fees, proofs, turnaround times or unlimited revisions.\n\nDIGITAL_DOWNLOAD SWITCH\n\nWhen DIGITAL_DOWNLOAD = N:\n\n* Write exclusively about physical prints and framed prints.\n* Do not mention digital downloads, JPEGs, PDFs, download links, file ratios, DPI, printing at home or digital licences.\n* Do not use “printable,” “instant download,” “digital art file” or similar search terms.\n* Do not include a digital-only warning.\n* Do not say that no physical item is shipped.\n\nWhen DIGITAL_DOWNLOAD = Y:\n\n* Keep physical prints and framed prints as the main subject.\n* Add one clearly separated digital section near the end.\n* Explain that the digital version is a separate purchase and is not automatically included with a physical order.\n* Do not assume that a physical listing provides automatic Etsy downloads.\n* Do not tell buyers to choose a digital dropdown option unless an actual purchase arrangement has been supplied.\n\nIf DIGITAL_LISTING_URL is supplied:\n\n* Include the exact URL as plain text.\n* Direct buyers there to purchase the digital version.\n\nIf DIGITAL_LISTING_URL is empty:\n\n* Invite buyers to message the shop for the digital listing link.\n* Do not invent a listing URL.\n\nKeep the physical listing's digital promotion concise:\n\n* Use no more than two short paragraphs.\n* Explain that the digital version is a separate purchase for buyers who want to arrange their own printing.\n* State that the digital purchase does not include a physical print or frame.\n* Do not include pixel dimensions, ratios, file inventories, DPI, licence terms or detailed digital-delivery instructions.\n\nTITLE\n\nCreate one Etsy title:\n\nETSY TITLE CHARACTER RULES\nUse each of &, %, :, and + at most once per title. Prefer the word \"and\" when another ampersand would be needed.\nUse letters, numbers, punctuation, mathematical symbols, spaces, and the marks ™, ©, or ®. Do not include emojis or other decorative symbols in titles.\nKeep each complete title at 140 characters or fewer, including spaces and punctuation.\n\n* Fewer than 15 words.\n* No more than 140 characters.\n* Include ANIMAL_NAME or the relevant subject in LISTING_NAME.\n* Include “nursery wall art” or “nursery print” where appropriate.\n* Make the physical product clear.\n* Mention framed and unframed options naturally where space permits.\n* Use vertical bars to separate phrases.\n* Do not use commas.\n* Do not add unsupported style, colour, material or personalisation claims.\n* Do not keyword-stuff.\n* Do not include emojis.\n\nKeep the title focused on physical prints even when DIGITAL_DOWNLOAD = Y. Mention digital availability in the description instead.\n\nDESCRIPTION FORMATTING AND STYLE\n\nWrite approximately 350–550 words. Avoid padding, repetitive adjectives, exaggerated claims and repeated product information.\n\nWrite in warm, natural British English. Mention baby-shower, new-baby and children's birthday gifting naturally only when appropriate to the artwork and room theme.\n\nUse only the sizes, frame finishes, personalisation options and product specifications supplied in the variables. Never invent missing details.\n\nUse the exact section headings specified below, including matching emojis on both sides. Place each heading on its own line with a blank line before and after it. Use emojis only in section headings.\n\nStart with one warm, listing-specific sentence before the first heading:\n\n* Lead with ANIMAL_NAME and supported visual details from ANIMAL_DESCRIPTION.\n* Connect the design naturally to ROOM_THEME or a suitable child's room.\n* State that it is available as an unframed print or a framed print ready to hang.\n* Vary the wording naturally between listings rather than reusing a fixed opening sentence.\n\nThen include the following sections in this exact order.\n\n✨ ABOUT THIS PRINT ✨\n\nWrite exactly two short paragraphs:\n\n* First paragraph: describe the subject's verified appearance, character or pose from ANIMAL_DESCRIPTION and explain how it suits ROOM_THEME, a nursery, child's bedroom or playroom. Mention complementary décor only when it follows naturally from supplied colours.\n* Second paragraph: mention suitable baby-shower, new-baby, birthday or Christmas gifting naturally where appropriate. If PERSONALISATION_DETAILS is supplied, finish by explaining the available name or short-text personalisation. Omit every reference to personalisation when it is blank.\n\n🖼️ PRINT OPTIONS AND SIZES 🖼️\n\nExplain that buyers can choose an unframed print for their own frame or a framed print in one of the finishes supplied by FRAME_COLOURS.\n\nState: “All measurements below are width × height and refer to the print size.”\n\nGroup only the supplied PRINT_SIZES beneath these plain-text subheadings, omitting any empty group:\n\nA-SERIES SIZES\nSIZES IN INCHES\nSIZES IN CENTIMETRES\n\nFormatting rules for sizes:\n\n* Include the supplied metric dimensions beside every A-series size.\n* Include an explicit “in” or “cm” unit with every numerical size.\n* Use “×” between dimensions.\n* Preserve supplied units; never treat similar metric and imperial sizes as interchangeable.\n* Use clear bullet points. The inch sizes may be grouped into readable rows of no more than three sizes.\n* If framed and unframed size availability differs in the supplied data, show separate lists and never imply every size is available in both formats.\n* Do not add, remove, convert or infer sizes.\n\nTell the buyer to select an available size and print option from the combinations shown in the listing. Explain that the measurements refer to the paper print and a framed print's overall outside dimensions will be larger.\n\nMention ORIENTATION only where it reads naturally and adds useful information.\n\n🎨 PAPER, FINISH AND FRAMING 🎨\n\nWrite exactly two short paragraphs:\n\n* First paragraph: state that both unframed and framed prints are professionally printed on premium heavyweight paper using PAPER_DETAILS, with a smooth matte finish. Relate verified colours or illustrated details from ANIMAL_DESCRIPTION without claiming the finish is reflection-free or perfect in every lighting condition.\n* Second paragraph: state that framed prints use a durable wooden frame with protective, shatter-resistant acrylic glazing, arrive with the artwork already fitted, and include hanging hardware.\n\nDescribe oak only as a frame finish. Never claim that an oak-finish frame is made from oak or name any frame wood species.\n\n📦 WHAT YOU WILL RECEIVE 📦\n\nClearly explain using two bullets tailored with ANIMAL_NAME:\n\n* Unframed option: one physical paper print in the selected size, without a frame.\n* Framed option: one physical print supplied already fitted in the selected frame and size.\n\nThen state that decorative props and additional artwork shown in styling photographs are not included. Make clear that this is a physical-product listing. When DIGITAL_DOWNLOAD = Y, also clarify that digital files are not included with the physical purchase.\n\nDo not imply that all displayed sizes, frame options or multiple prints are included.\n\n🛒 HOW TO ORDER 🛒\n\nExplain:\n\n1. Choose the available size.\n2. Choose the unframed or framed option and applicable frame finish.\n3. When PERSONALISATION_DETAILS is supplied, tell the buyer to enter their wording in the listing's personalisation box and clearly identify the top and bottom text that are enabled.\n4. Check the selections, personalisation spelling and delivery address before checkout.\n\nOmit the personalisation step when it is not offered and renumber the steps accordingly.\n\nDo not invent variation names, prices or customisation options.\n\n🚚 DELIVERY AND ORDER HELP 🚚\n\nUse DELIVERY_DETAILS when supplied.\n\nOtherwise direct buyers to the delivery information shown on the listing for the current estimated arrival date and applicable charges.\n\nDo not invent:\n\n* Dispatch deadlines\n* Guaranteed arrival dates\n* Free delivery\n* Tracking\n* Worldwide availability\n* Courier names\n* Packaging formats\n* Returns exclusions\n* Replacement guarantees\n\nInvite buyers to contact the shop through Etsy if they need help with an order or an item arrives damaged.\n\n💡 GOOD TO KNOW 💡\n\nState concisely that colours may vary slightly between screens and the finished print. Mention size or cropping variation only when confirmed. Do not repeat the framing, paper or contents sections.\n\nDo not include a digital-file licence or prohibit resale of the purchased physical object.\n\n💻 PREFER A DIGITAL DOWNLOAD? 💻\n\nInclude this section only when DIGITAL_DOWNLOAD = Y.\n\nWrite no more than two short paragraphs. Explain that the same design is available through a separate digital listing for buyers arranging their own printing. If DIGITAL_LISTING_URL is empty, invite buyers to message the shop through Etsy for the link.\n\nState that the digital download is purchased separately and does not include a physical print or frame. Do not include pixel dimensions, ratios, files, DPI or licence details here.\n\nWhen DIGITAL_DOWNLOAD = N, omit this entire section and heading.\n\n✨ EXPLORE MORE DESIGNS ✨\n\nWrite one warm sentence inviting buyers to browse coordinating nursery prints, children's room designs or gallery-wall ideas related to ROOM_THEME.\n\nThen write exactly:\n\nBrowse CosyHousePrints:\nSHOP_URL\n\nETSY SEARCH TAGS\n\nCreate exactly 13 distinct, relevant search tags unless fewer are genuinely relevant.\n\nPreserve the original stricter limit:\n\n* Each tag must contain fewer than 20 characters, including spaces.\n* Output one comma-separated line.\n* Do not include duplicate tags.\n* Do not include ETSY_TAG.\n* Do not include emojis.\n* Do not use unsupported colours, styles, materials or personalisation terms.\n* Focus on the subject, nursery décor, children’s rooms, framed art, art prints, theme and relevant gifting searches.\n* Keep search tags focused on the physical listing even when a separate digital version is advertised.\n\nDo not claim that particular tags have proven high search volume without evidence.\n\nOUTPUT FILES\n\nCreate four UTF-8 plain-text files:\n\nLISTING_FILENAME_title.txt\nLISTING_FILENAME_desc.txt\nLISTING_FILENAME_tags.txt\nLISTING_FILENAME_etsy_tag.txt\n\nReplace LISTING_FILENAME with its resolved value.\n\nContents:\n\n* title.txt: only the finished title.\n* desc.txt: only the finished description, including its required emoji headings.\n* tags.txt: only the comma-separated search tags on one line.\n* etsy_tag.txt: only the resolved capitalised ETSY_TAG on one line.\n\nDo not include output labels such as TITLE:, DESCRIPTION:, TAGS: or ETSY_TAG: inside the files.\n\nThe specified emoji headings, plain-text bullets and URLs are allowed in the description.\n\nDo not include emojis in the title, search tags, ETSY_TAG or filenames.\n\nDo not include Markdown links, HTML, code fences, unresolved placeholders, competitor references or research notes in any file.\n\nCreate one ZIP named:\n\nLISTING_FILENAME_info.zip\n\nThe ZIP must contain exactly the four text files directly at its root, without folders or additional files.\n\nKeep the four original text files available as separate downloads.\n\nVALIDATION\n\nReopen all four saved text files and check:\n\n* The title meets both length limits.\n* Physical prints and framed prints are described accurately.\n* The copy says a frame is included with the framed option.\n* No supplier names or home-production arrangements appear.\n* No unsupported materials, sizes, frame features or delivery promises appear.\n* Optional blank values have not created invented details.\n* DIGITAL_DOWNLOAD = N produces no digital references.\n* DIGITAL_DOWNLOAD = Y produces the short separate-purchase digital section without file specifications.\n* The digital version is not represented as automatically included with a physical order.\n* Every search tag contains fewer than 20 characters.\n* Search tags are distinct and relevant.\n* ETSY_TAG matches the section and listing names using the required capitalisation and underscores.\n* ETSY_TAG does not appear in the description or search tags.\n* All filenames use the resolved LISTING_FILENAME.\n* No placeholders, HTML or output labels remain.\n* UTF-8 encoding preserves all required emojis and punctuation.\n* The title, search tags, ETSY_TAG and filenames contain no emojis.\n\nCheck that these headings appear exactly, in order:\n\n✨ ABOUT THIS PRINT ✨\n🖼️ PRINT OPTIONS AND SIZES 🖼️\n🎨 PAPER, FINISH AND FRAMING 🎨\n📦 WHAT YOU WILL RECEIVE 📦\n🛒 HOW TO ORDER 🛒\n🚚 DELIVERY AND ORDER HELP 🚚\n💡 GOOD TO KNOW 💡\n\nIf DIGITAL_DOWNLOAD = Y, the next heading must be:\n\n💻 PREFER A DIGITAL DOWNLOAD? 💻\n\nThe final heading must be:\n\n✨ EXPLORE MORE DESIGNS ✨\n\nCheck that every heading has a blank line before and after it.\n\nReopen the ZIP and verify:\n\n* Exactly four files.\n* All files at the root.\n* No directories, duplicates or additional files.\n* Its contents match the validated original text files.\n\nCorrect any failed checks before delivery.\n\nFINAL RESPONSE\n\nReturn five download links only:\n\n1. The title text file.\n2. The description text file.\n3. The search-tags text file.\n4. The ETSY_TAG text file.\n5. The ZIP containing all four files.\n\nIf file creation or validation fails, explain the actual problem rather than claiming successful delivery.\n\nDIGITAL DOWNLOAD RULES\n======================\nETSY DIGITAL DOWNLOAD LISTING COPY\n\nAUTHORITATIVE INPUTS\nANIMAL: Mr Scarecrow on a Red Tractor – Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.\nROOM_THEME: Soft farm animals nursery / kid wall art\nFRAME_COLOUR: Black\nORIENTATION: portrait\nFILE_TYPE: jpeg\nFRAME_COLOURS: Black, White, Natural Oak\nRECOMMENDED_PAPER: Good-quality matte photo or art paper around 200–250 gsm\nLICENCE_TYPE: Personal use only: printing for the buyer’s own home décor or one personal printed gift is permitted. File sharing, redistribution, digital resale, commercial reproduction, selling printed copies, and modifying the artwork for resale are prohibited. A printing service may receive the relevant file only to produce the permitted personal print or gift.\n\nAPPLICATION-SUPPLIED FILE AND PRINT GUIDE\nA-SERIES FILE\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\nFile dimensions: 7016 × 9933 px\nMaximum listed print size: A1\n\n2:3 RATIO FILE\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\nFile dimensions: 7200 × 10800 px\nMaximum listed print size: 24 × 36 in\n\n3:4 RATIO FILE\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\nCentimetres: 30 × 40 cm\nFile dimensions: 5400 × 7200 px\nMaximum listed print size: 18 × 24 in\n\n4:5 RATIO FILE\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\nFile dimensions: 4800 × 6000 px\nMaximum listed print size: 16 × 20 in\n\n11:14 RATIO FILE\nInches: 11 × 14 in\nFile dimensions: 3300 × 4200 px\nMaximum listed print size: 11 × 14 in\n\n5:7 RATIO FILE\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\nCentimetres: 50 × 70 cm\nFile dimensions: 6000 × 8400 px\nMaximum listed print size: 20 × 28 in\n\nTASK\n\nWrite the title, complete description and Etsy tags for one individual digital nursery or children's wall-art listing.\n\nUse only the authoritative inputs and file guide above. Do not invent colours, visual details, sizes, ratios, pixel dimensions, delivery promises, licence permissions or product specifications.\n\nDerive ANIMAL_NAME from the text before the first spaced en dash or em dash in ANIMAL. Derive ANIMAL_DESCRIPTION from the text after it. Use ANIMAL_NAME as the subject and ANIMAL_DESCRIPTION only for supported colours, appearance, pose and character.\n\nWrite in warm, natural British English. Avoid repetitive adjectives, exaggerated claims, keyword lists and repeated product information.\n\nTITLE\n\nWrite a human-readable Etsy title of fewer than 15 words and no more than 140 characters.\n\nETSY TITLE CHARACTER RULES\nUse each of &, %, :, and + at most once per title. Prefer the word \"and\" when another ampersand would be needed.\nUse letters, numbers, punctuation, mathematical symbols, spaces, and the marks ™, ©, or ®. Do not include emojis or other decorative symbols in titles.\nKeep each complete title at 140 characters or fewer, including spaces and punctuation.\n\n* Front-load ANIMAL_NAME and a supported colour, style or nursery-placement phrase where natural.\n* Make clear that this is printable nursery wall art.\n* Use vertical bars to separate phrases and do not use commas or emojis.\n* Use ROOM_THEME naturally without keyword stuffing.\n\nDIGITAL DOWNLOAD DESCRIPTION RULES\n\n* Clearly identify the product as a digital download at the beginning. Never imply that printing, framing, mounts, props, postage or delivery of a physical item is included.\n* Explain that the six JPEG files contain different size formats of the same artwork, not six different designs.\n* Include a short, natural gift section with occasions appropriate to ANIMAL_NAME and ROOM_THEME, such as a baby shower, new baby celebration, children's birthday, Christmas, christening or naming day. Explain that the buyer arranges printing and framing.\n* Group print sizes by the application-supplied file or aspect ratio. Within each group, separate inches and centimetres.\n* Write dimensions consistently using “×”, “in” and “cm”. Include the supplied physical dimensions beside every A-series size.\n* Preserve every supplied pixel dimension, unit, supported size and maximum print size exactly. Never invent sizes, convert units or treat similar imperial and metric sizes as interchangeable.\n* Use the maximum print sizes calculated and supplied by the application. Do not assume that a generic “300 DPI” label guarantees sufficient resolution at every size.\n* Describe the actual delivery method: an Etsy PDF containing a link to the JPEG files. Never call the link secure, permanent or unlimited.\n* Do not promise that the customer can download, print or frame the artwork within a particular time.\n* Recommend exactly the supplied RECOMMENDED_PAPER range and mention home-printer compatibility.\n* Use one concise colour-variation note without defensive language or guarantees of perfect matching.\n* Reproduce LICENCE_TYPE accurately. Never add gift limits, print limits, commercial rights, refund policies or other restrictions that it does not contain.\n\nDESCRIPTION FORMAT\n\nUse the following headings exactly and in this order. Put every heading on its own line with a blank line before and after it.\n\n📥 DIGITAL DOWNLOAD ONLY — NO PHYSICAL ITEM WILL BE SENT\n\nBegin with one short paragraph explaining that the listing supplies downloadable artwork for the buyer to print. State that printing, frames, mounts and decorative props are not included.\n\n✨ ABOUT THIS ARTWORK ✨\n\nWrite one or two warm paragraphs tailored to ANIMAL_NAME, ANIMAL_DESCRIPTION and ROOM_THEME. Describe appropriate nursery, child's bedroom, playroom, reading-corner or gallery-wall uses without inventing visual details. Mention coordinating designs naturally where relevant.\n\n🎁 A THOUGHTFUL GIFT TO PRINT AND FRAME 🎁\n\nExplain that the buyer can create a personal gift by arranging the printing and choosing a frame. Include a concise bullet list of appropriate gifting occasions. Do not force an occasion that is unsuitable for the artwork. Finish by explaining that the buyer chooses the final size and presentation.\n\n📦 WHAT YOU WILL RECEIVE 📦\n\nState that the buyer receives an Etsy-delivered PDF containing a download link to six high-resolution artwork files. Name their format using the uppercase form of FILE_TYPE, for example JPEG.\n\nExplain that every file contains the same ANIMAL_NAME artwork in a different proportion for the supported sizes. Make clear that this is one artwork in six size formats, not six different designs.\n\n📐 PRINT SIZES AND FILE GUIDE 📐\n\nState that all measurements are width × height and that the buyer should choose the file matching the intended print size.\n\nReproduce every group from APPLICATION-SUPPLIED FILE AND PRINT GUIDE. Use its file name as a subheading, list A-series, inch and centimetre sizes as supplied, and reproduce its pixel dimensions and maximum listed print size exactly. Do not add or omit anything.\n\nAfter the guide, explain that the files provide approximately 300 pixels per inch at their supplied maximum listed sizes and a higher pixel density when printed smaller. Do not describe this as a blanket 300-DPI guarantee for every possible print size.\n\n📥 HOW TO DOWNLOAD AND PRINT 📥\n\nGive these practical steps clearly:\n\n1. After Etsy confirms payment, download the supplied PDF from Etsy purchases; guest buyers can use the link in their Etsy receipt email.\n2. Open the PDF and follow its link to download the JPEG files.\n3. Use the size guide to select the correct file.\n4. Print at home, through a local print shop or with an online printing service.\n5. Place the finished print in the buyer's chosen frame.\n\nState that buyers should use a computer or mobile web browser because Etsy digital downloads are not available through the Etsy app. Do not claim delivery by email except for Etsy's guest receipt.\n\n🖨️ PAPER AND PRINTING TIPS 🖨️\n\nRecommend RECOMMENDED_PAPER. Tell home-printing buyers to check that their printer supports the chosen paper type, weight and size. Advise setting the intended dimensions, checking print preview, and avoiding stretch or crop settings. Suggest a professional printing service for larger sizes without claiming it is required.\n\n🎨 COLOUR NOTE 🎨\n\nUse one concise paragraph explaining that printed colours may vary slightly because screens, printers, inks and papers differ.\n\n💬 NEED HELP? 💬\n\nInvite buyers who have difficulty downloading the files or choosing a size to contact the shop through Etsy.\n\n✨ EXPLORE MORE DESIGNS ✨\n\nWrite one warm sentence inviting buyers to browse coordinating designs and children's wall art related to ROOM_THEME.\n\nThen write exactly:\n\nBrowse CosyHousePrints:\nhttps://www.etsy.com/shop/CosyHousePrints\n\n📄 PERSONAL USE LICENCE 📄\n\nExpress LICENCE_TYPE clearly in short paragraphs. State only its supplied permissions and restrictions. Keep permission to provide a relevant file to a printing service when LICENCE_TYPE supplies it. Do not invent refund terms or additional limits.\n\nTAGS\n\nReturn exactly 13 distinct, relevant Etsy tags unless fewer are genuinely relevant. Each tag must be fewer than 20 characters including spaces. Return one comma-separated line without bullets. Use ANIMAL_NAME, ROOM_THEME, nursery printable art, children's rooms and appropriate gifting searches without unsupported details or duplicates.\n\nAPPLICATION OUTPUT REQUIREMENT — THIS OVERRIDES ONLY THE FILE, ZIP, DOWNLOAD-LINK AND FINAL-RESPONSE INSTRUCTIONS ABOVE\n\nDo not create files, ZIP archives, images or download links for this combined run.\nReturn the completed listing data exactly once between these markers:\n\n<ETSY_LISTING_DATA>\n{\"printTitle\":\"physical listing title\",\"printDescription\":\"complete physical listing description\",\"digitalTitle\":\"digital listing title\",\"digitalDescription\":\"complete digital listing description\",\"tags\":[\"tag 1\",\"tag 2\",\"tag 3\",\"tag 4\",\"tag 5\",\"tag 6\",\"tag 7\",\"tag 8\",\"tag 9\",\"tag 10\",\"tag 11\",\"tag 12\",\"tag 13\"]}\n</ETSY_LISTING_DATA>\n\nReturn valid JSON with JSON-escaped newlines inside descriptions. Do not use Markdown or code fences. Do not add text before or after the markers.\n\nTAG VALIDATION CORRECTION\nYour previous response failed the application's Etsy tag validation:\n\"scarecrow nursery wall art\": 26 characters\nGenerate the complete listing response again using the required output markers and JSON structure. Rewrite these overlong phrases as shorter relevant tags. Keep every tag at 20 characters or fewer, including spaces. Check the count of every tag before returning your response.",
+  "baselineRequest": {
+    "modelId": "anthropic.claude-sonnet-4-6",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "text": "COMBINED ETSY PRINT AND DIGITAL DOWNLOAD LISTING TASK\n\nAUTHORITATIVE LISTING VARIABLES\nSECTION_NAME = \"Scarecrows\"\nLISTING_NAME = \"Mr Scarecrow on a Red Tractor\"\nANIMAL = \"Mr Scarecrow on a Red Tractor – Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.\"\nROOM_THEME = \"Soft farm animals nursery / kid wall art\"\nDIGITAL_DOWNLOAD = \"N\"\nPAPER_DETAILS = \"Heavyweight matte art paper, at least 200gsm\"\nPRINT_SIZES = \"A5 — 14.8 × 21 cm, A4 — 21 × 29.7 cm, A3 — 29.7 × 42 cm, A2 — 42 × 59.4 cm, A1 — 59.4 × 84.1 cm, 5 × 7 in, 6 × 8 in, 8 × 10 in, 11 × 14 in, 12 × 16 in, 12 × 18 in, 16 × 20 in, 16 × 24 in, 18 × 24 in, 20 × 28 in, 20 × 30 in, 24 × 36 in, 30 × 40 cm, 50 × 70 cm\"\nFRAME_COLOURS = \"Black, White, Natural Oak\"\nFRAME_COLOUR = \"Black\"\nPERSONALISATION_DETAILS = \"Optional top and bottom text personalisation is available.\"\nGIFT_MESSAGE_ENABLED = \"N\"\nDIGITAL_FILES_INCLUDED = \"A-SERIES FILE\\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\\nFile dimensions: 7016 × 9933 px\\nMaximum listed print size: A1\\n\\n2:3 RATIO FILE\\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\\nFile dimensions: 7200 × 10800 px\\nMaximum listed print size: 24 × 36 in\\n\\n3:4 RATIO FILE\\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\\nCentimetres: 30 × 40 cm\\nFile dimensions: 5400 × 7200 px\\nMaximum listed print size: 18 × 24 in\\n\\n4:5 RATIO FILE\\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\\nFile dimensions: 4800 × 6000 px\\nMaximum listed print size: 16 × 20 in\\n\\n11:14 RATIO FILE\\nInches: 11 × 14 in\\nFile dimensions: 3300 × 4200 px\\nMaximum listed print size: 11 × 14 in\\n\\n5:7 RATIO FILE\\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\\nCentimetres: 50 × 70 cm\\nFile dimensions: 6000 × 8400 px\\nMaximum listed print size: 20 × 28 in\"\nFILES_INCLUDED = \"A-SERIES FILE\\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\\nFile dimensions: 7016 × 9933 px\\nMaximum listed print size: A1\\n\\n2:3 RATIO FILE\\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\\nFile dimensions: 7200 × 10800 px\\nMaximum listed print size: 24 × 36 in\\n\\n3:4 RATIO FILE\\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\\nCentimetres: 30 × 40 cm\\nFile dimensions: 5400 × 7200 px\\nMaximum listed print size: 18 × 24 in\\n\\n4:5 RATIO FILE\\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\\nFile dimensions: 4800 × 6000 px\\nMaximum listed print size: 16 × 20 in\\n\\n11:14 RATIO FILE\\nInches: 11 × 14 in\\nFile dimensions: 3300 × 4200 px\\nMaximum listed print size: 11 × 14 in\\n\\n5:7 RATIO FILE\\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\\nCentimetres: 50 × 70 cm\\nFile dimensions: 6000 × 8400 px\\nMaximum listed print size: 20 × 28 in\"\nORIENTATION = \"portrait\"\nFILE_TYPE = \"jpeg\"\nRECOMMENDED_PAPER = \"Good-quality matte photo or art paper around 200–250 gsm\"\nLICENCE_TYPE = \"Personal use only: printing for the buyer’s own home décor or one personal printed gift is permitted. File sharing, redistribution, digital resale, commercial reproduction, selling printed copies, and modifying the artwork for resale are prohibited. A printing service may receive the relevant file only to produce the permitted personal print or gift.\"\n\nThe authoritative variables above apply to both rule sets below and override any repeated input block.\nPRINT_SIZES contains only the enabled Etsy Product sizes, with explicit A-series dimensions and units supplied by the application.\nFRAME_COLOURS contains only enabled framed-print colours and never includes the No Frame option.\nDo not include a gift-message section in either listing description.\nNever include the gift-message section in the digital-download description.\n\nCreate two distinct Etsy listings for the same artwork:\n1. A physical print/framed-print listing using PHYSICAL PRINT RULES.\n2. A digital-download listing using DIGITAL DOWNLOAD RULES.\n\nUse the complete copywriting, accuracy, title, description and tag rules in both supplied rule sets. The application has one shared Tags tab, so return one set of exactly 13 distinct tags suitable for the artwork and both listing formats. Every tag must be 20 characters or fewer.\n\nTAG LENGTH CHECK (MANDATORY)\nEach Etsy tag must contain at most 20 characters, counting every letter, number, space and punctuation mark. Check each tag before returning it.\nIf a subject name or search phrase is too long, rewrite it as a shorter relevant phrase or cover it with separate distinct tags. Do not copy a long subject name into a tag unchanged, and do not cut words in half.\nFor example, \"blue morpho butterfly\" has 21 characters and is invalid. Use shorter phrases such as \"blue morpho\" and \"butterfly art\" instead.\nReturn only distinct tags that pass this check.\n\nPHYSICAL PRINT RULES\n====================\nSECTION_NAME = \"Scarecrows\"\nLISTING_NAME = \"Mr Scarecrow on a Red Tractor\"\nANIMAL = \"Mr Scarecrow on a Red Tractor – Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.\"\nROOM_THEME = \"Soft farm animals nursery / kid wall art\"\nDIGITAL_DOWNLOAD = \"N\"\n\nORIENTATION = \"portrait\"\nPAPER_DETAILS = \"Heavyweight matte art paper, at least 200gsm\"\nPRINT_SIZES = \"A5 — 14.8 × 21 cm, A4 — 21 × 29.7 cm, A3 — 29.7 × 42 cm, A2 — 42 × 59.4 cm, A1 — 59.4 × 84.1 cm, 5 × 7 in, 6 × 8 in, 8 × 10 in, 11 × 14 in, 12 × 16 in, 12 × 18 in, 16 × 20 in, 16 × 24 in, 18 × 24 in, 20 × 28 in, 20 × 30 in, 24 × 36 in, 30 × 40 cm, 50 × 70 cm\"\nFRAME_COLOURS = \"Black, White, Natural Oak\"\nFRAME_DETAILS = \"Durable wooden frame with protective, shatter-resistant acrylic glazing; artwork supplied already fitted; hanging hardware included.\"\nBORDER_DETAILS = \"\"\nPERSONALISATION_DETAILS = \"Optional top and bottom text personalisation is available.\"\nDELIVERY_DETAILS = \"\"\n\nDIGITAL_LISTING_URL = \"\"\nDIGITAL_FILES_INCLUDED = \"A-SERIES FILE\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\nFile dimensions: 7016 × 9933 px\nMaximum listed print size: A1\n\n2:3 RATIO FILE\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\nFile dimensions: 7200 × 10800 px\nMaximum listed print size: 24 × 36 in\n\n3:4 RATIO FILE\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\nCentimetres: 30 × 40 cm\nFile dimensions: 5400 × 7200 px\nMaximum listed print size: 18 × 24 in\n\n4:5 RATIO FILE\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\nFile dimensions: 4800 × 6000 px\nMaximum listed print size: 16 × 20 in\n\n11:14 RATIO FILE\nInches: 11 × 14 in\nFile dimensions: 3300 × 4200 px\nMaximum listed print size: 11 × 14 in\n\n5:7 RATIO FILE\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\nCentimetres: 50 × 70 cm\nFile dimensions: 6000 × 8400 px\nMaximum listed print size: 20 × 28 in\"\nDIGITAL_DELIVERY_DETAILS = \"\"\n\nSHOP_URL = \"https://www.etsy.com/shop/CosyHousePrints\"\n\nETSY_TAG = AUTO\n\nETSY LISTING COPY — PRINTS AND FRAMED PRINTS\n\nCreate Etsy listing copy for one individual children’s wall-art design supplied as a physical unframed print or framed print.\n\nUse only the values at the top of this prompt. Do not depend on an earlier variable setup prompt.\n\nThis task creates listing copy and text files. Do not generate or edit images, request an image upload, publish listings, or modify an Etsy account.\n\nDEFAULTS AND VALIDATION\n\nRequired:\n\n* SECTION_NAME\n* LISTING_NAME\n* ANIMAL\n* ROOM_THEME\n\nDefaults:\n\n* DIGITAL_DOWNLOAD: N\n* ORIENTATION: portrait\n* PAPER_DETAILS: Heavyweight matte art paper, at least 200gsm\n* SHOP_URL: https://www.etsy.com/shop/CosyHousePrints\n\nOptional fields may remain empty. Omit unsupported details rather than inventing them.\n\nNormalise DIGITAL_DOWNLOAD to uppercase. Accept only Y or N. If missing or blank, use N. If another value is supplied, stop and explain that it must be Y or N.\n\nIf a required field is missing, blank or unresolved, stop and identify the field that needs completing.\n\nDo not treat an unresolved placeholder as usable product information.\n\nDERIVED VALUES\n\nANIMAL may contain a name alone or a name followed by a description.\n\nWhen present, split on the first spaced en dash “ – ” or spaced em dash “ — ”:\n\n* ANIMAL_NAME: text before the separator.\n* ANIMAL_DESCRIPTION: text after the separator.\n\nIf no separator exists:\n\n* Use ANIMAL as ANIMAL_NAME.\n* Leave ANIMAL_DESCRIPTION empty.\n* Do not invent visual details.\n\nDo not split ordinary hyphens within animal names.\n\nUse LISTING_NAME as the short product identifier, not the generated SEO title.\n\nDerive LISTING_FILENAME from LISTING_NAME:\n\n* Convert to lowercase.\n* Replace whitespace with hyphens.\n* Remove apostrophes.\n* Remove characters other than a–z, 0–9 and hyphens.\n* Collapse repeated hyphens.\n* Remove leading and trailing hyphens.\n* If the result is empty, stop and request a usable LISTING_NAME.\n\nETSY_TAG RULES\n\nSet ETSY_TAG automatically using:\n\nNORMALISED_SECTION_NAME_NORMALISED_LISTING_NAME\n\nNormalise each component separately:\n\n* Convert to uppercase.\n* Replace spaces and hyphens with underscores.\n* Remove apostrophes.\n* Replace other punctuation with underscores.\n* Keep only A–Z, 0–9 and underscores.\n* Collapse repeated underscores.\n* Remove leading and trailing underscores.\n\nJoin the two components with one underscore.\n\nExample:\nSECTION_NAME = \"Bugs Wall Art\"\nLISTING_NAME = \"Caterpillar\"\n\nETSY_TAG = \"BUGS_WALL_ART_CATERPILLAR\"\n\nETSY_TAG is an internal listing identifier:\n\n* Do not include it in the buyer-facing title or description.\n* Do not insert it into the 13 Etsy search tags.\n* Do not truncate it to fit a search-tag character limit.\n* Do not describe it as a unique SKU for every size and frame variation.\n* Save its resolved value in its own text file.\n\nPRODUCT POSITIONING\n\nLead with the physical artwork we supply.\n\nClearly distinguish:\n\n* Unframed print: one physical paper print in the selected size, without a frame.\n* Framed print: one physical print supplied in the selected frame and size.\n\nA frame is included when the framed option is ordered.\n\nDo not use a blanket “frames not included” statement.\n\nState that decorative props and other artwork shown in styling photographs are not included.\n\nDo not imply that the buyer receives every size, every frame colour or multiple prints.\n\nDo not describe this individual design as a set or bundle.\n\nUse warm, clear British English suitable for nursery, bedroom and playroom décor.\n\nKeep the writing useful, scannable and natural. Avoid keyword stuffing, exaggerated claims and repeated warnings.\n\nPRODUCTION AND MATERIALS\n\nDo not mention supplier names, PrintShrimp, outsourcing, fulfilment routing, home printing, or switching between production methods in the buyer-facing physical-product copy.\n\nDo not falsely claim that every print is handmade, printed in our own studio, inspected personally, or produced in a particular country.\n\nDescribe only product characteristics supported by the supplied information.\n\nUse PAPER_DETAILS as the source for paper claims.\n\nDo not invent:\n\n* Exact paper brands\n* Ink technology\n* Archival or museum-grade certification\n* Fade resistance or lifespan\n* Sustainability certifications\n* Frame wood species\n* Solid-wood construction\n* Mounts\n* Gift wrapping\n\nUse FRAME_DETAILS and BORDER_DETAILS only when supplied.\n\nDo not describe frames as identical to mockups unless that is confirmed.\n\nThis task concerns description copy only. It must not change, remove or contradict production-partner disclosures or delivery-origin information elsewhere in the Etsy listing.\n\nPHYSICAL OPTIONS\n\nMention ORIENTATION only where it reads naturally and adds useful information. Do not imply that landscape or other orientations are available unless supplied.\n\nIf PRINT_SIZES contains confirmed sizes:\n\n* List only those sizes.\n* Include accurate dimensions where supplied.\n* Distinguish paper/print dimensions from external frame dimensions.\n* Do not infer external frame dimensions.\n\nIf PRINT_SIZES is empty, write:\n“Choose your preferred print size from the available listing options.”\n\nIf FRAME_COLOURS contains confirmed colours:\n\n* List only those colours.\n* Do not imply that every colour is available in every size unless confirmed.\n\nIf FRAME_COLOURS is empty, write:\n“For framed prints, choose from the frame finishes available in the listing options.”\n\nDo not invent dropdown names or option combinations.\n\nIf PERSONALISATION_DETAILS is blank:\n\n* Do not advertise personalisation.\n* Do not use personalised-product keywords.\n\nIf it contains confirmed instructions:\n\n* Explain the available personalisation and ordering steps.\n* Do not invent fees, proofs, turnaround times or unlimited revisions.\n\nDIGITAL_DOWNLOAD SWITCH\n\nWhen DIGITAL_DOWNLOAD = N:\n\n* Write exclusively about physical prints and framed prints.\n* Do not mention digital downloads, JPEGs, PDFs, download links, file ratios, DPI, printing at home or digital licences.\n* Do not use “printable,” “instant download,” “digital art file” or similar search terms.\n* Do not include a digital-only warning.\n* Do not say that no physical item is shipped.\n\nWhen DIGITAL_DOWNLOAD = Y:\n\n* Keep physical prints and framed prints as the main subject.\n* Add one clearly separated digital section near the end.\n* Explain that the digital version is a separate purchase and is not automatically included with a physical order.\n* Do not assume that a physical listing provides automatic Etsy downloads.\n* Do not tell buyers to choose a digital dropdown option unless an actual purchase arrangement has been supplied.\n\nIf DIGITAL_LISTING_URL is supplied:\n\n* Include the exact URL as plain text.\n* Direct buyers there to purchase the digital version.\n\nIf DIGITAL_LISTING_URL is empty:\n\n* Invite buyers to message the shop for the digital listing link.\n* Do not invent a listing URL.\n\nKeep the physical listing's digital promotion concise:\n\n* Use no more than two short paragraphs.\n* Explain that the digital version is a separate purchase for buyers who want to arrange their own printing.\n* State that the digital purchase does not include a physical print or frame.\n* Do not include pixel dimensions, ratios, file inventories, DPI, licence terms or detailed digital-delivery instructions.\n\nTITLE\n\nCreate one Etsy title:\n\nETSY TITLE CHARACTER RULES\nUse each of &, %, :, and + at most once per title. Prefer the word \"and\" when another ampersand would be needed.\nUse letters, numbers, punctuation, mathematical symbols, spaces, and the marks ™, ©, or ®. Do not include emojis or other decorative symbols in titles.\nKeep each complete title at 140 characters or fewer, including spaces and punctuation.\n\n* Fewer than 15 words.\n* No more than 140 characters.\n* Include ANIMAL_NAME or the relevant subject in LISTING_NAME.\n* Include “nursery wall art” or “nursery print” where appropriate.\n* Make the physical product clear.\n* Mention framed and unframed options naturally where space permits.\n* Use vertical bars to separate phrases.\n* Do not use commas.\n* Do not add unsupported style, colour, material or personalisation claims.\n* Do not keyword-stuff.\n* Do not include emojis.\n\nKeep the title focused on physical prints even when DIGITAL_DOWNLOAD = Y. Mention digital availability in the description instead.\n\nDESCRIPTION FORMATTING AND STYLE\n\nWrite approximately 350–550 words. Avoid padding, repetitive adjectives, exaggerated claims and repeated product information.\n\nWrite in warm, natural British English. Mention baby-shower, new-baby and children's birthday gifting naturally only when appropriate to the artwork and room theme.\n\nUse only the sizes, frame finishes, personalisation options and product specifications supplied in the variables. Never invent missing details.\n\nUse the exact section headings specified below, including matching emojis on both sides. Place each heading on its own line with a blank line before and after it. Use emojis only in section headings.\n\nStart with one warm, listing-specific sentence before the first heading:\n\n* Lead with ANIMAL_NAME and supported visual details from ANIMAL_DESCRIPTION.\n* Connect the design naturally to ROOM_THEME or a suitable child's room.\n* State that it is available as an unframed print or a framed print ready to hang.\n* Vary the wording naturally between listings rather than reusing a fixed opening sentence.\n\nThen include the following sections in this exact order.\n\n✨ ABOUT THIS PRINT ✨\n\nWrite exactly two short paragraphs:\n\n* First paragraph: describe the subject's verified appearance, character or pose from ANIMAL_DESCRIPTION and explain how it suits ROOM_THEME, a nursery, child's bedroom or playroom. Mention complementary décor only when it follows naturally from supplied colours.\n* Second paragraph: mention suitable baby-shower, new-baby, birthday or Christmas gifting naturally where appropriate. If PERSONALISATION_DETAILS is supplied, finish by explaining the available name or short-text personalisation. Omit every reference to personalisation when it is blank.\n\n🖼️ PRINT OPTIONS AND SIZES 🖼️\n\nExplain that buyers can choose an unframed print for their own frame or a framed print in one of the finishes supplied by FRAME_COLOURS.\n\nState: “All measurements below are width × height and refer to the print size.”\n\nGroup only the supplied PRINT_SIZES beneath these plain-text subheadings, omitting any empty group:\n\nA-SERIES SIZES\nSIZES IN INCHES\nSIZES IN CENTIMETRES\n\nFormatting rules for sizes:\n\n* Include the supplied metric dimensions beside every A-series size.\n* Include an explicit “in” or “cm” unit with every numerical size.\n* Use “×” between dimensions.\n* Preserve supplied units; never treat similar metric and imperial sizes as interchangeable.\n* Use clear bullet points. The inch sizes may be grouped into readable rows of no more than three sizes.\n* If framed and unframed size availability differs in the supplied data, show separate lists and never imply every size is available in both formats.\n* Do not add, remove, convert or infer sizes.\n\nTell the buyer to select an available size and print option from the combinations shown in the listing. Explain that the measurements refer to the paper print and a framed print's overall outside dimensions will be larger.\n\nMention ORIENTATION only where it reads naturally and adds useful information.\n\n🎨 PAPER, FINISH AND FRAMING 🎨\n\nWrite exactly two short paragraphs:\n\n* First paragraph: state that both unframed and framed prints are professionally printed on premium heavyweight paper using PAPER_DETAILS, with a smooth matte finish. Relate verified colours or illustrated details from ANIMAL_DESCRIPTION without claiming the finish is reflection-free or perfect in every lighting condition.\n* Second paragraph: state that framed prints use a durable wooden frame with protective, shatter-resistant acrylic glazing, arrive with the artwork already fitted, and include hanging hardware.\n\nDescribe oak only as a frame finish. Never claim that an oak-finish frame is made from oak or name any frame wood species.\n\n📦 WHAT YOU WILL RECEIVE 📦\n\nClearly explain using two bullets tailored with ANIMAL_NAME:\n\n* Unframed option: one physical paper print in the selected size, without a frame.\n* Framed option: one physical print supplied already fitted in the selected frame and size.\n\nThen state that decorative props and additional artwork shown in styling photographs are not included. Make clear that this is a physical-product listing. When DIGITAL_DOWNLOAD = Y, also clarify that digital files are not included with the physical purchase.\n\nDo not imply that all displayed sizes, frame options or multiple prints are included.\n\n🛒 HOW TO ORDER 🛒\n\nExplain:\n\n1. Choose the available size.\n2. Choose the unframed or framed option and applicable frame finish.\n3. When PERSONALISATION_DETAILS is supplied, tell the buyer to enter their wording in the listing's personalisation box and clearly identify the top and bottom text that are enabled.\n4. Check the selections, personalisation spelling and delivery address before checkout.\n\nOmit the personalisation step when it is not offered and renumber the steps accordingly.\n\nDo not invent variation names, prices or customisation options.\n\n🚚 DELIVERY AND ORDER HELP 🚚\n\nUse DELIVERY_DETAILS when supplied.\n\nOtherwise direct buyers to the delivery information shown on the listing for the current estimated arrival date and applicable charges.\n\nDo not invent:\n\n* Dispatch deadlines\n* Guaranteed arrival dates\n* Free delivery\n* Tracking\n* Worldwide availability\n* Courier names\n* Packaging formats\n* Returns exclusions\n* Replacement guarantees\n\nInvite buyers to contact the shop through Etsy if they need help with an order or an item arrives damaged.\n\n💡 GOOD TO KNOW 💡\n\nState concisely that colours may vary slightly between screens and the finished print. Mention size or cropping variation only when confirmed. Do not repeat the framing, paper or contents sections.\n\nDo not include a digital-file licence or prohibit resale of the purchased physical object.\n\n💻 PREFER A DIGITAL DOWNLOAD? 💻\n\nInclude this section only when DIGITAL_DOWNLOAD = Y.\n\nWrite no more than two short paragraphs. Explain that the same design is available through a separate digital listing for buyers arranging their own printing. If DIGITAL_LISTING_URL is empty, invite buyers to message the shop through Etsy for the link.\n\nState that the digital download is purchased separately and does not include a physical print or frame. Do not include pixel dimensions, ratios, files, DPI or licence details here.\n\nWhen DIGITAL_DOWNLOAD = N, omit this entire section and heading.\n\n✨ EXPLORE MORE DESIGNS ✨\n\nWrite one warm sentence inviting buyers to browse coordinating nursery prints, children's room designs or gallery-wall ideas related to ROOM_THEME.\n\nThen write exactly:\n\nBrowse CosyHousePrints:\nSHOP_URL\n\nETSY SEARCH TAGS\n\nCreate exactly 13 distinct, relevant search tags unless fewer are genuinely relevant.\n\nPreserve the original stricter limit:\n\n* Each tag must contain fewer than 20 characters, including spaces.\n* Output one comma-separated line.\n* Do not include duplicate tags.\n* Do not include ETSY_TAG.\n* Do not include emojis.\n* Do not use unsupported colours, styles, materials or personalisation terms.\n* Focus on the subject, nursery décor, children’s rooms, framed art, art prints, theme and relevant gifting searches.\n* Keep search tags focused on the physical listing even when a separate digital version is advertised.\n\nDo not claim that particular tags have proven high search volume without evidence.\n\nOUTPUT FILES\n\nCreate four UTF-8 plain-text files:\n\nLISTING_FILENAME_title.txt\nLISTING_FILENAME_desc.txt\nLISTING_FILENAME_tags.txt\nLISTING_FILENAME_etsy_tag.txt\n\nReplace LISTING_FILENAME with its resolved value.\n\nContents:\n\n* title.txt: only the finished title.\n* desc.txt: only the finished description, including its required emoji headings.\n* tags.txt: only the comma-separated search tags on one line.\n* etsy_tag.txt: only the resolved capitalised ETSY_TAG on one line.\n\nDo not include output labels such as TITLE:, DESCRIPTION:, TAGS: or ETSY_TAG: inside the files.\n\nThe specified emoji headings, plain-text bullets and URLs are allowed in the description.\n\nDo not include emojis in the title, search tags, ETSY_TAG or filenames.\n\nDo not include Markdown links, HTML, code fences, unresolved placeholders, competitor references or research notes in any file.\n\nCreate one ZIP named:\n\nLISTING_FILENAME_info.zip\n\nThe ZIP must contain exactly the four text files directly at its root, without folders or additional files.\n\nKeep the four original text files available as separate downloads.\n\nVALIDATION\n\nReopen all four saved text files and check:\n\n* The title meets both length limits.\n* Physical prints and framed prints are described accurately.\n* The copy says a frame is included with the framed option.\n* No supplier names or home-production arrangements appear.\n* No unsupported materials, sizes, frame features or delivery promises appear.\n* Optional blank values have not created invented details.\n* DIGITAL_DOWNLOAD = N produces no digital references.\n* DIGITAL_DOWNLOAD = Y produces the short separate-purchase digital section without file specifications.\n* The digital version is not represented as automatically included with a physical order.\n* Every search tag contains fewer than 20 characters.\n* Search tags are distinct and relevant.\n* ETSY_TAG matches the section and listing names using the required capitalisation and underscores.\n* ETSY_TAG does not appear in the description or search tags.\n* All filenames use the resolved LISTING_FILENAME.\n* No placeholders, HTML or output labels remain.\n* UTF-8 encoding preserves all required emojis and punctuation.\n* The title, search tags, ETSY_TAG and filenames contain no emojis.\n\nCheck that these headings appear exactly, in order:\n\n✨ ABOUT THIS PRINT ✨\n🖼️ PRINT OPTIONS AND SIZES 🖼️\n🎨 PAPER, FINISH AND FRAMING 🎨\n📦 WHAT YOU WILL RECEIVE 📦\n🛒 HOW TO ORDER 🛒\n🚚 DELIVERY AND ORDER HELP 🚚\n💡 GOOD TO KNOW 💡\n\nIf DIGITAL_DOWNLOAD = Y, the next heading must be:\n\n💻 PREFER A DIGITAL DOWNLOAD? 💻\n\nThe final heading must be:\n\n✨ EXPLORE MORE DESIGNS ✨\n\nCheck that every heading has a blank line before and after it.\n\nReopen the ZIP and verify:\n\n* Exactly four files.\n* All files at the root.\n* No directories, duplicates or additional files.\n* Its contents match the validated original text files.\n\nCorrect any failed checks before delivery.\n\nFINAL RESPONSE\n\nReturn five download links only:\n\n1. The title text file.\n2. The description text file.\n3. The search-tags text file.\n4. The ETSY_TAG text file.\n5. The ZIP containing all four files.\n\nIf file creation or validation fails, explain the actual problem rather than claiming successful delivery.\n\nDIGITAL DOWNLOAD RULES\n======================\nETSY DIGITAL DOWNLOAD LISTING COPY\n\nAUTHORITATIVE INPUTS\nANIMAL: Mr Scarecrow on a Red Tractor – Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.\nROOM_THEME: Soft farm animals nursery / kid wall art\nFRAME_COLOUR: Black\nORIENTATION: portrait\nFILE_TYPE: jpeg\nFRAME_COLOURS: Black, White, Natural Oak\nRECOMMENDED_PAPER: Good-quality matte photo or art paper around 200–250 gsm\nLICENCE_TYPE: Personal use only: printing for the buyer’s own home décor or one personal printed gift is permitted. File sharing, redistribution, digital resale, commercial reproduction, selling printed copies, and modifying the artwork for resale are prohibited. A printing service may receive the relevant file only to produce the permitted personal print or gift.\n\nAPPLICATION-SUPPLIED FILE AND PRINT GUIDE\nA-SERIES FILE\nA-series sizes: A5 — 14.8 × 21 cm; A4 — 21 × 29.7 cm; A3 — 29.7 × 42 cm; A2 — 42 × 59.4 cm; A1 — 59.4 × 84.1 cm\nFile dimensions: 7016 × 9933 px\nMaximum listed print size: A1\n\n2:3 RATIO FILE\nInches: 4 × 6 in, 6 × 9 in, 8 × 12 in, 10 × 15 in, 12 × 18 in, 16 × 24 in, 20 × 30 in, 24 × 36 in\nFile dimensions: 7200 × 10800 px\nMaximum listed print size: 24 × 36 in\n\n3:4 RATIO FILE\nInches: 6 × 8 in, 9 × 12 in, 12 × 16 in, 15 × 20 in, 18 × 24 in\nCentimetres: 30 × 40 cm\nFile dimensions: 5400 × 7200 px\nMaximum listed print size: 18 × 24 in\n\n4:5 RATIO FILE\nInches: 4 × 5 in, 8 × 10 in, 12 × 15 in, 16 × 20 in\nFile dimensions: 4800 × 6000 px\nMaximum listed print size: 16 × 20 in\n\n11:14 RATIO FILE\nInches: 11 × 14 in\nFile dimensions: 3300 × 4200 px\nMaximum listed print size: 11 × 14 in\n\n5:7 RATIO FILE\nInches: 5 × 7 in, 10 × 14 in, 15 × 21 in, 20 × 28 in\nCentimetres: 50 × 70 cm\nFile dimensions: 6000 × 8400 px\nMaximum listed print size: 20 × 28 in\n\nTASK\n\nWrite the title, complete description and Etsy tags for one individual digital nursery or children's wall-art listing.\n\nUse only the authoritative inputs and file guide above. Do not invent colours, visual details, sizes, ratios, pixel dimensions, delivery promises, licence permissions or product specifications.\n\nDerive ANIMAL_NAME from the text before the first spaced en dash or em dash in ANIMAL. Derive ANIMAL_DESCRIPTION from the text after it. Use ANIMAL_NAME as the subject and ANIMAL_DESCRIPTION only for supported colours, appearance, pose and character.\n\nWrite in warm, natural British English. Avoid repetitive adjectives, exaggerated claims, keyword lists and repeated product information.\n\nTITLE\n\nWrite a human-readable Etsy title of fewer than 15 words and no more than 140 characters.\n\nETSY TITLE CHARACTER RULES\nUse each of &, %, :, and + at most once per title. Prefer the word \"and\" when another ampersand would be needed.\nUse letters, numbers, punctuation, mathematical symbols, spaces, and the marks ™, ©, or ®. Do not include emojis or other decorative symbols in titles.\nKeep each complete title at 140 characters or fewer, including spaces and punctuation.\n\n* Front-load ANIMAL_NAME and a supported colour, style or nursery-placement phrase where natural.\n* Make clear that this is printable nursery wall art.\n* Use vertical bars to separate phrases and do not use commas or emojis.\n* Use ROOM_THEME naturally without keyword stuffing.\n\nDIGITAL DOWNLOAD DESCRIPTION RULES\n\n* Clearly identify the product as a digital download at the beginning. Never imply that printing, framing, mounts, props, postage or delivery of a physical item is included.\n* Explain that the six JPEG files contain different size formats of the same artwork, not six different designs.\n* Include a short, natural gift section with occasions appropriate to ANIMAL_NAME and ROOM_THEME, such as a baby shower, new baby celebration, children's birthday, Christmas, christening or naming day. Explain that the buyer arranges printing and framing.\n* Group print sizes by the application-supplied file or aspect ratio. Within each group, separate inches and centimetres.\n* Write dimensions consistently using “×”, “in” and “cm”. Include the supplied physical dimensions beside every A-series size.\n* Preserve every supplied pixel dimension, unit, supported size and maximum print size exactly. Never invent sizes, convert units or treat similar imperial and metric sizes as interchangeable.\n* Use the maximum print sizes calculated and supplied by the application. Do not assume that a generic “300 DPI” label guarantees sufficient resolution at every size.\n* Describe the actual delivery method: an Etsy PDF containing a link to the JPEG files. Never call the link secure, permanent or unlimited.\n* Do not promise that the customer can download, print or frame the artwork within a particular time.\n* Recommend exactly the supplied RECOMMENDED_PAPER range and mention home-printer compatibility.\n* Use one concise colour-variation note without defensive language or guarantees of perfect matching.\n* Reproduce LICENCE_TYPE accurately. Never add gift limits, print limits, commercial rights, refund policies or other restrictions that it does not contain.\n\nDESCRIPTION FORMAT\n\nUse the following headings exactly and in this order. Put every heading on its own line with a blank line before and after it.\n\n📥 DIGITAL DOWNLOAD ONLY — NO PHYSICAL ITEM WILL BE SENT\n\nBegin with one short paragraph explaining that the listing supplies downloadable artwork for the buyer to print. State that printing, frames, mounts and decorative props are not included.\n\n✨ ABOUT THIS ARTWORK ✨\n\nWrite one or two warm paragraphs tailored to ANIMAL_NAME, ANIMAL_DESCRIPTION and ROOM_THEME. Describe appropriate nursery, child's bedroom, playroom, reading-corner or gallery-wall uses without inventing visual details. Mention coordinating designs naturally where relevant.\n\n🎁 A THOUGHTFUL GIFT TO PRINT AND FRAME 🎁\n\nExplain that the buyer can create a personal gift by arranging the printing and choosing a frame. Include a concise bullet list of appropriate gifting occasions. Do not force an occasion that is unsuitable for the artwork. Finish by explaining that the buyer chooses the final size and presentation.\n\n📦 WHAT YOU WILL RECEIVE 📦\n\nState that the buyer receives an Etsy-delivered PDF containing a download link to six high-resolution artwork files. Name their format using the uppercase form of FILE_TYPE, for example JPEG.\n\nExplain that every file contains the same ANIMAL_NAME artwork in a different proportion for the supported sizes. Make clear that this is one artwork in six size formats, not six different designs.\n\n📐 PRINT SIZES AND FILE GUIDE 📐\n\nState that all measurements are width × height and that the buyer should choose the file matching the intended print size.\n\nReproduce every group from APPLICATION-SUPPLIED FILE AND PRINT GUIDE. Use its file name as a subheading, list A-series, inch and centimetre sizes as supplied, and reproduce its pixel dimensions and maximum listed print size exactly. Do not add or omit anything.\n\nAfter the guide, explain that the files provide approximately 300 pixels per inch at their supplied maximum listed sizes and a higher pixel density when printed smaller. Do not describe this as a blanket 300-DPI guarantee for every possible print size.\n\n📥 HOW TO DOWNLOAD AND PRINT 📥\n\nGive these practical steps clearly:\n\n1. After Etsy confirms payment, download the supplied PDF from Etsy purchases; guest buyers can use the link in their Etsy receipt email.\n2. Open the PDF and follow its link to download the JPEG files.\n3. Use the size guide to select the correct file.\n4. Print at home, through a local print shop or with an online printing service.\n5. Place the finished print in the buyer's chosen frame.\n\nState that buyers should use a computer or mobile web browser because Etsy digital downloads are not available through the Etsy app. Do not claim delivery by email except for Etsy's guest receipt.\n\n🖨️ PAPER AND PRINTING TIPS 🖨️\n\nRecommend RECOMMENDED_PAPER. Tell home-printing buyers to check that their printer supports the chosen paper type, weight and size. Advise setting the intended dimensions, checking print preview, and avoiding stretch or crop settings. Suggest a professional printing service for larger sizes without claiming it is required.\n\n🎨 COLOUR NOTE 🎨\n\nUse one concise paragraph explaining that printed colours may vary slightly because screens, printers, inks and papers differ.\n\n💬 NEED HELP? 💬\n\nInvite buyers who have difficulty downloading the files or choosing a size to contact the shop through Etsy.\n\n✨ EXPLORE MORE DESIGNS ✨\n\nWrite one warm sentence inviting buyers to browse coordinating designs and children's wall art related to ROOM_THEME.\n\nThen write exactly:\n\nBrowse CosyHousePrints:\nhttps://www.etsy.com/shop/CosyHousePrints\n\n📄 PERSONAL USE LICENCE 📄\n\nExpress LICENCE_TYPE clearly in short paragraphs. State only its supplied permissions and restrictions. Keep permission to provide a relevant file to a printing service when LICENCE_TYPE supplies it. Do not invent refund terms or additional limits.\n\nTAGS\n\nReturn exactly 13 distinct, relevant Etsy tags unless fewer are genuinely relevant. Each tag must be fewer than 20 characters including spaces. Return one comma-separated line without bullets. Use ANIMAL_NAME, ROOM_THEME, nursery printable art, children's rooms and appropriate gifting searches without unsupported details or duplicates.\n\nAPPLICATION OUTPUT REQUIREMENT — THIS OVERRIDES ONLY THE FILE, ZIP, DOWNLOAD-LINK AND FINAL-RESPONSE INSTRUCTIONS ABOVE\n\nDo not create files, ZIP archives, images or download links for this combined run.\nReturn the completed listing data exactly once between these markers:\n\n<ETSY_LISTING_DATA>\n{\"printTitle\":\"physical listing title\",\"printDescription\":\"complete physical listing description\",\"digitalTitle\":\"digital listing title\",\"digitalDescription\":\"complete digital listing description\",\"tags\":[\"tag 1\",\"tag 2\",\"tag 3\",\"tag 4\",\"tag 5\",\"tag 6\",\"tag 7\",\"tag 8\",\"tag 9\",\"tag 10\",\"tag 11\",\"tag 12\",\"tag 13\"]}\n</ETSY_LISTING_DATA>\n\nReturn valid JSON with JSON-escaped newlines inside descriptions. Do not use Markdown or code fences. Do not add text before or after the markers."
+          }
+        ]
+      }
+    ],
+    "inferenceConfig": {
+      "maxTokens": 10000,
+      "temperature": 0.3
+    }
+  },
+  "pinterest": {
+    "pinId": 707,
+    "context": {
+      "subject": "Mr Scarecrow on a Red Tractor",
+      "boardName": "Scarecrow & Autumn Wall Art",
+      "destinationType": "physical",
+      "listingTitle": "Mr Scarecrow on a Red Tractor | Nursery Wall Art | Unframed & Framed Print",
+      "creativeType": "product_detail",
+      "productDescription": "Scarecrow on a Red Tractor — cheerful, friendly, and ready to help, with a floppy straw hat, patched dungarees, and a sweet stitched smile. Seated on a rounded cherry-red tractor with chunky black tyres, this lovable farmyard character trundles through a field of grass and wildflowers, bringing a cosy, playful charm to a nursery or young child’s room.",
+      "physicalOptions": {
+        "framed": true,
+        "unframed": true
+      }
+    },
+    "destinationUrl": "https://www.etsy.com/listing/4612843983/mr-scarecrow-on-a-red-tractor-nursery",
+    "title": "Mr Scarecrow on a Red Tractor | Nursery Wall Art | Unframed & Framed Print"
+  }
+}

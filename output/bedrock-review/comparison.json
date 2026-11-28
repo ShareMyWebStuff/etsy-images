@@ -1,0 +1,15 @@
+{
+  "listingId": 512,
+  "name": "Mr Scarecrow on a Red Tractor",
+  "components": [
+    "physical",
+    "tags"
+  ],
+  "beforeCharacters": 36758,
+  "afterCharacters": 3720,
+  "inputCharacterReductionPercent": 89.9,
+  "beforeSha256": "fa4a1d29d535b3582f76488a6ab3ada34e16e2f558a8a3fb519be67bf1bd08b0",
+  "afterSha256": "b1e1db32f8f39511c518fd1c7747cf1da906f4866369ea0cc0c07f71bac5f9eb",
+  "inferenceCalls": 0,
+  "databaseWrites": 0
+}

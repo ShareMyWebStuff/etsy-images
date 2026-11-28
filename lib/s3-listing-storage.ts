@@ -11,7 +11,10 @@ import {
 } from '@aws-sdk/client-s3';
 import { NodeHttpHandler } from '@smithy/node-http-handler';
 import sharp from 'sharp';
+import { createHash } from 'node:crypto';
 import { ETSY_LISTINGS_DIRECTORY } from '@/lib/config';
+import { s3SourceCache } from '@/lib/s3-source-cache';
+import { recordS3Transfer } from '@/lib/s3-transfer-metrics';
 
 const bucket = process.env.ETSY_LISTINGS_S3_BUCKET ?? 'etsy-listings-216211142709-eu-west-2';
 const region = process.env.AWS_REGION ?? 'eu-west-2';
@@ -64,6 +67,7 @@ function keyFromPath(value: string) {
 
 async function objectExists(key: string) {
   try {
+    recordS3Transfer({ operation: 'HEAD' });
     const result = await runS3Operation(
       `checking the stored file "${key}"`,
       () => client.send(new HeadObjectCommand({ Bucket: bucket, Key: key })),
@@ -84,17 +88,21 @@ function previewKeyForKey(key: string) {
   return `${APP_PREVIEW_PREFIX}${key}.webp`;
 }
 
-async function readKey(key: string) {
+async function readKey(key: string, condition?: { ifMatch?: string; versionId?: string }) {
   try {
+    recordS3Transfer({ operation: 'GET' });
     const result = await runS3Operation(
       `reading the stored file "${key}"`,
-      () => client.send(new GetObjectCommand({ Bucket: bucket, Key: key })),
+      () => client.send(new GetObjectCommand({ Bucket: bucket, Key: key, ...(condition?.ifMatch ? { IfMatch: condition.ifMatch } : {}),
+        ...(condition?.versionId ? { VersionId: condition.versionId } : {}) })),
     );
     if (!result.Body) throw storageError('ENOENT', `S3 object not found: ${key}`);
-    return Buffer.from(await runS3Operation(
+    const contents = Buffer.from(await runS3Operation(
       `downloading the stored file "${key}"`,
       () => result.Body!.transformToByteArray(),
     ));
+    recordS3Transfer({ operation: 'GET_BYTES', bytes: contents.length });
+    return contents;
   } catch (error) {
     const status = (error as { $metadata?: { httpStatusCode?: number } }).$metadata?.httpStatusCode;
     if (status === 404 || (error as { name?: string }).name === 'NoSuchKey') {
@@ -105,10 +113,13 @@ async function readKey(key: string) {
 }
 
 async function putKey(key: string, body: Buffer | Uint8Array) {
+  recordS3Transfer({ operation: 'PUT' });
   await runS3Operation(
     `writing the stored file "${key}"`,
-    () => client.send(new PutObjectCommand({ Bucket: bucket, Key: key, Body: body })),
+    () => client.send(new PutObjectCommand({ Bucket: bucket, Key: key, Body: body,
+      ChecksumAlgorithm: 'SHA256', ChecksumSHA256: createHash('sha256').update(body).digest('base64') })),
   );
+  recordS3Transfer({ operation: 'PUT_BYTES', bytes: body.byteLength });
 }
 
 async function createAppPreview(contents: Buffer | Uint8Array) {
@@ -143,6 +154,58 @@ async function listKeys(prefix: string) {
 export async function readFile(filePath: string) {
   const key = keyFromPath(filePath);
   return readKey(key);
+}
+
+/** Source/scene reads may reuse local bytes only after S3 confirms the current object identity. */
+export async function readCachedFile(filePath: string): Promise<Buffer> {
+  const key = keyFromPath(filePath);
+  const head = await objectExists(key);
+  if (!head) throw storageError('ENOENT', `S3 object not found: ${key}`);
+  if (!head.ETag || head.ContentLength === undefined) {
+    recordS3Transfer({ operation: 'CACHE_MISS' });
+    return readKey(key);
+  }
+  const identity = JSON.stringify([bucket, region, key, head.ETag, head.VersionId,
+    head.ContentLength, head.LastModified?.toISOString()]);
+  try {
+    return await s3SourceCache.read(identity, head.ContentLength, () => readKey(key, {
+      ifMatch: head.ETag, versionId: head.VersionId,
+    }), (cached) => recordS3Transfer({ operation: cached ? 'CACHE_HIT' : 'CACHE_MISS' }));
+  } catch (error) {
+    if ((error as { $metadata?: { httpStatusCode?: number } }).$metadata?.httpStatusCode === 412) {
+      // The object changed between HEAD and GET; return fresh bytes without caching under the old version.
+      return readKey(key);
+    }
+    throw error;
+  }
+}
+
+/** Check S3's stored SHA-256, retaining a full independent read for legacy/unsupported objects. */
+export async function verifyFile(filePath: string, expected: Buffer | Uint8Array): Promise<void> {
+  const key = keyFromPath(filePath);
+  let head;
+  try {
+    recordS3Transfer({ operation: 'HEAD' });
+    head = await runS3Operation(`verifying the stored file "${key}"`, () => client.send(new HeadObjectCommand({
+      Bucket: bucket, Key: key, ChecksumMode: 'ENABLED',
+    })));
+  } catch (error) {
+    const status = (error as { $metadata?: { httpStatusCode?: number } }).$metadata?.httpStatusCode;
+    if (status !== 400 && status !== 403 && status !== 501) throw error;
+    // Some older objects or KMS permissions cannot return checksums; independent GET still verifies bytes.
+  }
+  if (head?.ContentLength !== undefined && head.ContentLength !== expected.byteLength) {
+    throw new Error(`S3 verification failed: the stored file size differs for "${key}".`);
+  }
+  if (head?.ChecksumSHA256 && head.ChecksumType !== 'COMPOSITE') {
+    if (head.ChecksumSHA256 !== createHash('sha256').update(expected).digest('base64')) {
+      throw new Error(`S3 verification failed: the stored checksum differs for "${key}".`);
+    }
+    return;
+  }
+  if (!(await readKey(key)).equals(Buffer.from(expected))) {
+    throw new Error(`S3 verification failed: the stored bytes differ for "${key}".`);
+  }
 }
 
 /**
@@ -211,7 +274,10 @@ export async function removeStagedListingThumbnail(filePath: string) {
 
 export async function mkdir(directoryPath: string, _options?: { recursive?: boolean }) {
   const key = keyFromPath(directoryPath);
-  if (key) await client.send(new PutObjectCommand({ Bucket: bucket, Key: `${key}/`, Body: Buffer.alloc(0) }));
+  if (key) {
+    recordS3Transfer({ operation: 'PUT' });
+    await client.send(new PutObjectCommand({ Bucket: bucket, Key: `${key}/`, Body: Buffer.alloc(0) }));
+  }
 }
 
 export async function stat(storagePath: string) {

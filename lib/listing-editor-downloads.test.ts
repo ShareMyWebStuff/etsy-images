@@ -74,6 +74,15 @@ vi.mock('@/lib/s3-listing-storage', () => ({
     if (!contents) throw missingObject(storagePath);
     return Buffer.from(contents);
   }),
+  readCachedFile: vi.fn(async (storagePath: string) => {
+    const contents = storage.objects.get(normalized(storagePath));
+    if (!contents) throw missingObject(storagePath);
+    return Buffer.from(contents);
+  }),
+  verifyFile: vi.fn(async (storagePath: string, expected: Buffer) => {
+    const contents = storage.objects.get(normalized(storagePath));
+    if (!contents || !contents.equals(expected)) throw new Error('Stored file integrity verification failed.');
+  }),
   writeFile: vi.fn(async (storagePath: string, contents: Buffer | Uint8Array | string) => {
     storage.objects.set(
       normalized(storagePath),

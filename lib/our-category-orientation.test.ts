@@ -10,7 +10,7 @@ vi.mock('@/lib/prisma', () => ({ prisma: { $queryRaw: mocks.query, $executeRaw: 
   etsyShop: { findUnique: vi.fn(async () => ({ id: 1, etsyShopId: 66n })) }, etsyListing: { findMany: mocks.listings },
   ourCategoryImageTemplate: { findUnique: mocks.image, findMany: mocks.images, findFirst: vi.fn(async () => null),
     create: mocks.create, update: mocks.update, updateMany: mocks.claim, delete: vi.fn() } } }));
-vi.mock('@/lib/s3-listing-storage', () => ({ readFile: mocks.read, readImagePreview: mocks.preview, writeFile: mocks.write,
+vi.mock('@/lib/s3-listing-storage', () => ({ readCachedFile: mocks.read, readFile: mocks.read, readImagePreview: mocks.preview, writeFile: mocks.write,
   mkdir: mocks.mkdir, copyFile: mocks.copy, unlink: mocks.unlink }));
 
 import { prisma } from '@/lib/prisma';

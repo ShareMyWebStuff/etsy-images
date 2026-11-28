@@ -15,7 +15,7 @@ vi.mock('@/lib/prisma', () => ({ prisma: {
   etsyListingImage: { upsert: mocks.upsert, findFirst: mocks.reference },
   adminProductPrice: { findMany: vi.fn().mockResolvedValue([]) }, $queryRaw: mocks.query, $transaction: mocks.transaction,
 } }));
-vi.mock('@/lib/s3-listing-storage', () => ({ readFile: mocks.read, mkdir: mocks.mkdir, writeFile: mocks.write, unlink: mocks.unlink,
+vi.mock('@/lib/s3-listing-storage', () => ({ readCachedFile: mocks.read, readFile: mocks.read, mkdir: mocks.mkdir, writeFile: mocks.write, unlink: mocks.unlink,
   listGeneratedListingImageFiles: mocks.discover }));
 vi.mock('@/lib/listing-template-orientation', () => ({ getListingTemplateOrientationPlans: mocks.orientationPlans }));
 vi.mock('@/lib/listing-template-artwork', () => ({ getListingTemplateArtworkPlan: mocks.artworkPlan }));

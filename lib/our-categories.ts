@@ -52,7 +52,7 @@ import type { ListingArtworkOrientation, ListingPrintCropSettings } from '@/lib/
 import { getSceneOrientationCompatibility } from '@/lib/template-orientation';
 import { getOurTemplateImageDefinition } from '@/lib/our-template-image-definitions';
 import type { TemplateImageDefinitionMode } from '@/lib/our-template-image-definition-types';
-import { copyFile, listGeneratedListingImageFiles, mkdir, readFile, readImagePreview, rm, unlink, writeFile } from '@/lib/s3-listing-storage';
+import { copyFile, listGeneratedListingImageFiles, mkdir, readCachedFile, readFile, readImagePreview, rm, unlink, writeFile } from '@/lib/s3-listing-storage';
 
 const TEMPLATE_DIRECTORY = 'EtsyListingTemplates';
 const MAX_TEMPLATE_BYTES = 25 * 1024 * 1024;
@@ -2682,7 +2682,7 @@ export async function renderOurCategoryImageTemplate(
   };
   try {
     if (resolvedView.displayFonts) return createFontShowcaseImage();
-    const templateImage = await readFile(storedTemplate.imagePath);
+    const templateImage = await readCachedFile(storedTemplate.imagePath);
     const singlePersonalisation = validateOurCategoryTemplatePersonalisation(
       resolvedView.topText,
       resolvedView.bottomText,

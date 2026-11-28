@@ -66,6 +66,7 @@ beforeEach(() => {
   mocks.readFingerprint.mockImplementation(async () => [{ overviewGenerationFingerprint: fingerprint }]);
   mocks.saveFingerprint.mockImplementation(async (query) => { fingerprint = query.values[0] as string; });
   mocks.generateDetails.mockImplementation(async()=>mocks.data());
+  mocks.singleDetails.mockImplementation(async()=>mocks.data());
   mocks.guide.mockImplementation(async()=>mocks.data());
 });
 
@@ -190,8 +191,10 @@ describe('Dropbox delivery follows the effective digital-download setting',()=>{
       {templateDigital:false,override:null},
       {templateDigital:false,override:true},
       {templateDigital:true,override:false},
-    ])(`${type}: skips Dropbox and instruction PDFs when digital delivery is disabled (%j)`,async({templateDigital,override})=>{
-      const {row}=await setup(type,templateDigital,override);
+    ])(`${type}: skips customer digital assets and accepts empty digital fields when disabled (%j)`,async({templateDigital,override})=>{
+      const {data,row}=await setup(type,templateDigital,override);
+      data.listing.digitalTitle=''; data.listing.digitalDescription=''; data.listing.digitalQuantity=0;
+      row.files=row.files.filter(file=>file.localFileName!=='How_To_Print_Guide.pdf');
       const originalFiles=structuredClone(row.files);
       const result=await generateListingOverview(context,'all');
       expect(result.generation.regenerated).toBe(true);
@@ -200,9 +203,19 @@ describe('Dropbox delivery follows the effective digital-download setting',()=>{
       expect(mocks.dropbox).not.toHaveBeenCalled();expect(mocks.singlePdf).not.toHaveBeenCalled();
       expect(mocks.groupedPdf).not.toHaveBeenCalled();expect(row.files).toEqual(originalFiles);
       expect(mocks.printable).toHaveBeenCalledTimes(type==='single'?PRINTABLE_DOWNLOAD_SPECS.length:0);
-      expect(mocks.guide).toHaveBeenCalledTimes(type==='single'?1:0);
+      expect(mocks.guide).not.toHaveBeenCalled();
       expect(fingerprint).toMatch(/^[a-f0-9]{64}$/);
       expect((await generateListingOverview(context,'changed')).generation.regenerated).toBe(false);
+    });
+
+    it(`${type}: does not require physical copy or quantity for a digital-only listing`,async()=>{
+      const {data,row}=await setup(type,true,null);
+      data.template.printsFrames=false;
+      data.listing.title='';data.listing.description='';data.listing.quantity=0;
+      data.dropbox.current=true;row.files.push({localFileName:'instructions.pdf'});
+      await expect(recordCurrentListingOverviewFingerprint(context)).resolves.toBe(data);
+      expect((await generateListingOverview(context,'changed')).generation.regenerated).toBe(false);
+      expect(mocks.generateDetails).not.toHaveBeenCalled();expect(mocks.singleDetails).not.toHaveBeenCalled();
     });
 
     it(`${type}: keeps digital delivery enabled when its override is inherited despite the legacy product flag`,async()=>{
@@ -256,5 +269,18 @@ describe('Dropbox delivery follows the effective digital-download setting',()=>{
     expect(mocks.findListing).toHaveBeenCalledWith(expect.objectContaining({select:expect.objectContaining({
       productConfig:expect.objectContaining({select:expect.objectContaining({digitalDownloadOverride:true})}),
     })}));
+  });
+
+  it.each(['missing artwork file','mixed orientations'])('requires valid physical fulfilment masters even without digital downloads (%s)',async problem=>{
+    const {data,row}=await setup('single',false,null);
+    data.listing.digitalTitle='';data.listing.digitalDescription='';data.listing.digitalQuantity=0;
+    row.files=row.files.filter(file=>file.localFileName!=='How_To_Print_Guide.pdf');
+    if(problem==='missing artwork file')row.files.shift();
+    else {
+      const file=row.files[0];const width=file.widthPixels;file.widthPixels=file.heightPixels;file.heightPixels=width;
+    }
+    await expect(recordCurrentListingOverviewFingerprint(context)).rejects.toThrow(
+      problem==='missing artwork file'?'artwork file':'one consistent orientation');
+    expect(mocks.saveFingerprint).not.toHaveBeenCalled();
   });
 });

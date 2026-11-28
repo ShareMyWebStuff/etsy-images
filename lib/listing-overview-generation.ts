@@ -251,7 +251,9 @@ async function loadGenerationSnapshot(context: ListingEditorContext) {
   ]);
 
   if (!data || !listing) throw new Error('Listing not found.');
-  const requiresDropbox = effectiveListingTemplateSettings(data.template, data.etsyProducts.config).digitalDownload;
+  const productSettings = effectiveListingTemplateSettings(data.template, data.etsyProducts.config);
+  const requiresDropbox = productSettings.digitalDownload;
+  const requiresPhysicalCopy = productSettings.printsFrames || productSettings.customisePrints;
 
   const fingerprint = createListingOverviewFingerprint({
     version: GENERATION_FINGERPRINT_VERSION,
@@ -281,26 +283,32 @@ async function loadGenerationSnapshot(context: ListingEditorContext) {
         .map((template) => `image "${template.name}"`));
     }
 
-    if (!data.listing.title.trim()) incompleteItems.push('print title');
-    if (!data.listing.description.trim()) incompleteItems.push('print description');
-    if (!data.listing.digitalTitle.trim()) incompleteItems.push('digital-download title');
-    if (!data.listing.digitalDescription.trim()) incompleteItems.push('digital-download description');
+    if (requiresPhysicalCopy) {
+      if (!data.listing.title.trim()) incompleteItems.push('print title');
+      if (!data.listing.description.trim()) incompleteItems.push('print description');
+      if ((data.listing.quantity ?? 0) <= 0) incompleteItems.push('print quantity');
+    }
+    if (productSettings.digitalDownload) {
+      if (!data.listing.digitalTitle.trim()) incompleteItems.push('digital-download title');
+      if (!data.listing.digitalDescription.trim()) incompleteItems.push('digital-download description');
+      if ((data.listing.digitalQuantity ?? 0) <= 0) incompleteItems.push('digital-download quantity');
+    }
     if (data.tags.length === 0) incompleteItems.push('Etsy tags');
-    if ((data.listing.quantity ?? 0) <= 0) incompleteItems.push('print quantity');
-    if ((data.listing.digitalQuantity ?? 0) <= 0) incompleteItems.push('digital-download quantity');
     if (!data.listing.primaryColour.trim()) incompleteItems.push('primary colour');
     if (!data.listing.secondaryColour.trim()) incompleteItems.push('secondary colour');
 
     if (data.template.templateType === 'multiple') {
       if (requiresDropbox && !hasInstructions) incompleteItems.push('grouped download instructions PDF');
-    } else {
+    } else if (requiresPhysicalCopy || productSettings.digitalDownload) {
       const downloads = getPrintableDownloadStatus(listing.files);
       incompleteItems.push(...downloads.items
         .filter((item) => !item.created)
-        .map((item) => `${item.label} digital download`));
-      if (!downloads.guideCreated) incompleteItems.push('How to Print guide');
-      if (!downloads.complete && downloads.items.every((item) => item.created) && downloads.guideCreated) {
-        incompleteItems.push('digital downloads with one consistent orientation');
+        .map((item) => `${item.label} artwork file`));
+      if (productSettings.digitalDownload && !downloads.guideCreated) incompleteItems.push('How to Print guide');
+      const orientations = new Set(downloads.items.flatMap(({ file }) => file
+        ? [file.widthPixels! > file.heightPixels! ? 'landscape' : 'portrait'] : []));
+      if (orientations.size > 1) {
+        incompleteItems.push('artwork files with one consistent orientation');
       }
       if (requiresDropbox && !hasInstructions) incompleteItems.push('Dropbox download instructions PDF');
       if (requiresDropbox && !data.dropbox.current) incompleteItems.push('current Dropbox upload');
@@ -350,12 +358,17 @@ async function regenerateListingOverview(context: ListingEditorContext) {
       await createGroupedDropboxInstructionPdf(context);
     }
   } else {
-    await generateListingDetailsWithBedrock(context);
-    for (const spec of PRINTABLE_DOWNLOAD_SPECS) await generateListingPrintableDownload(context, spec.key);
-    const refreshed = await generateListingHowToPrintGuide(context);
-    if (effectiveListingTemplateSettings(refreshed.template, refreshed.etsyProducts.config).digitalDownload) {
-      await createOrUpdateDropbox(context);
-      await createDropboxInstructionPdf(context);
+    const details = await generateListingDetailsWithBedrock(context);
+    const settings = effectiveListingTemplateSettings(details.template, details.etsyProducts.config);
+    if (settings.printsFrames || settings.customisePrints || settings.digitalDownload) {
+      for (const spec of PRINTABLE_DOWNLOAD_SPECS) await generateListingPrintableDownload(context, spec.key);
+    }
+    if (settings.digitalDownload) {
+      const refreshed = await generateListingHowToPrintGuide(context);
+      if (effectiveListingTemplateSettings(refreshed.template, refreshed.etsyProducts.config).digitalDownload) {
+        await createOrUpdateDropbox(context);
+        await createDropboxInstructionPdf(context);
+      }
     }
   }
 }

@@ -5,7 +5,7 @@ const db = vi.hoisted(() => ({ query: vi.fn(), execute: vi.fn(), transaction: vi
   read: vi.fn(), write: vi.fn(), mkdir: vi.fn(), unlink: vi.fn() }));
 vi.mock('@/lib/prisma', () => ({ prisma: { $queryRaw: db.query, $executeRaw: db.execute, $transaction: db.transaction,
   etsyListing: { findMany: db.listings } } }));
-vi.mock('@/lib/s3-listing-storage', () => ({ readFile: db.read, writeFile: db.write, mkdir: db.mkdir, unlink: db.unlink }));
+vi.mock('@/lib/s3-listing-storage', () => ({ readFile: db.read, readCachedFile: db.read, writeFile: db.write, mkdir: db.mkdir, unlink: db.unlink }));
 
 import { createOurTemplateImage, getOurTemplateImage, getOurTemplateImages, testOurTemplateImage, updateOurTemplateImage } from '@/lib/our-template-images';
 import type { OurTemplateImageDefinition } from '@/lib/our-template-image-types';

@@ -191,7 +191,7 @@ describe('strict template artwork generation controls', () => {
 });
 
 describe('guided generation after changing a listing template', () => {
-  it('uses a newly selected physical template for full Generate while retaining printable masters and the print guide', async () => {
+  it('uses a newly selected physical template and creates fulfilment artwork without a customer print guide', async () => {
     const initial = normalData(), changed = structuredClone(initial);
     changed.template = { ...changed.template!, id: 22, name: 'Night Sky', digitalDownload: false,
       imageTemplates: [{ id: '222', name: 'Night room', generated: false, position: 0 }] };
@@ -205,7 +205,8 @@ describe('guided generation after changing a listing template', () => {
     await screen.findByText('Generation complete');
     expect(overviewActions(fetchMock).map(request => request.action)).toEqual(['clear-images', 'images', 'details', 'mark-current']);
     expect(overviewActions(fetchMock).find(request => request.action === 'images')?.imageTemplateId).toBe(222);
-    expect(fetchMock.mock.calls.filter(([url]) => url === '/api/shops/listings/editor/downloads/generate').map(([, options]) => JSON.parse(String(options?.body)).ratio)).toEqual([...PRINTABLE_DOWNLOAD_SPECS.map(spec => spec.key), 'guide']);
+    expect(fetchMock.mock.calls.filter(([url])=>url==='/api/shops/listings/editor/downloads/generate')
+      .map(([,options])=>JSON.parse(String(options?.body)).ratio)).toEqual(PRINTABLE_DOWNLOAD_SPECS.map(spec=>spec.key));
     expect(fetchMock.mock.calls.some(([url]) => url === '/api/shops/listings/dropbox')).toBe(false);
     const stages = screen.getByRole('list', { name: 'Listing generation progress' });
     expect(within(stages).queryByText('Dropbox')).toBeNull();

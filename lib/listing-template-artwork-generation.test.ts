@@ -1,14 +1,14 @@
 import sharp from 'sharp';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 const mocks = vi.hoisted(() => ({ shop: vi.fn(), section: vi.fn(), subSection: vi.fn(), listing: vi.fn(), prices: vi.fn(), query: vi.fn(),
-  orientations: vi.fn(), artwork: vi.fn(), render: vi.fn(), read: vi.fn(), mkdir: vi.fn(), write: vi.fn(), remove: vi.fn(), listFiles: vi.fn() }));
+  orientations: vi.fn(), artwork: vi.fn(), render: vi.fn(), read: vi.fn(), cachedRead: vi.fn(), mkdir: vi.fn(), write: vi.fn(), remove: vi.fn(), listFiles: vi.fn() }));
 vi.mock('@/lib/prisma', () => ({ prisma: { etsyShop: { findUnique: mocks.shop }, etsyShopSection: { findFirst: mocks.section },
   etsyShopSubSection: { findFirst: mocks.subSection }, etsyListing: { findFirst: mocks.listing }, adminProductPrice: { findMany: mocks.prices }, $queryRaw: mocks.query } }));
 vi.mock('@/lib/listing-template-orientation', () => ({ getListingTemplateOrientationPlans: mocks.orientations }));
 vi.mock('@/lib/listing-template-artwork', () => ({ getListingTemplateArtworkPlan: mocks.artwork }));
 vi.mock('@/lib/our-categories', () => ({ renderOurCategoryImageTemplate: mocks.render }));
 vi.mock('@/lib/listing-image-reset', () => ({ removeListingImages: mocks.remove }));
-vi.mock('@/lib/s3-listing-storage', () => ({ mkdir: mocks.mkdir, readFile: mocks.read, writeFile: mocks.write, listGeneratedListingImageFiles: mocks.listFiles }));
+vi.mock('@/lib/s3-listing-storage', () => ({ mkdir: mocks.mkdir, readCachedFile: mocks.cachedRead, readFile: mocks.read, writeFile: mocks.write, listGeneratedListingImageFiles: mocks.listFiles }));
 import { deleteAllListingImages, generateListingTemplateImages } from '@/lib/listing-editor';
 import { createListingPrintCropSettings, defaultNativeListingPrintCropDraft, type ListingArtworkOrientation } from '@/lib/listing-print-crops';
 import { createTemplateOrientationPlan } from '@/lib/template-orientation';
@@ -54,6 +54,7 @@ beforeEach(() => {
     const name = filePath.replaceAll('\\', '/').split('/').at(-1)!, contents = files.get(name);
     if (!contents) throw new Error(`Source file missing: ${name}`); return contents;
   });
+  mocks.cachedRead.mockImplementation((filePath:string)=>mocks.read(filePath));
 });
 
 describe('whole-listing artwork preflight and per-definition renderer routing', () => {
@@ -108,5 +109,24 @@ describe('whole-listing artwork preflight and per-definition renderer routing', 
     await expect(generateListingTemplateImages(context, 95)).rejects.toBe(rendererReached);
     expect(mocks.render.mock.calls[0][0]).toBe(95); expect(mocks.render.mock.calls[0][1].get(3)).toBe(files.get('source-11.png'));
     expect(mocks.render.mock.calls[0][1].get(9)).toBe(files.get('current.png')); expect(mocks.read).toHaveBeenCalledTimes(2);
+  });
+
+  it('downloads only the artwork used by the requested role instead of every selected source',async()=>{
+    await addSource(266);await addSource(11);
+    plan.roles=[role(94,[[7,'266','portrait']]),role(95,[[7,'11','portrait']])];
+    const allSourceBytes=[...files.values()].reduce((total,buffer)=>total+buffer.length,0);
+    await expect(generateListingTemplateImages(context,94)).rejects.toBe(rendererReached);
+    expect(mocks.read).toHaveBeenCalledTimes(1);
+    expect(mocks.cachedRead).toHaveBeenCalledTimes(1);
+    expect(mocks.read.mock.calls[0][0]).toMatch(/current\.png$/);
+    const firstReadBytes=files.get('current.png')!.length;
+    expect(firstReadBytes).toBeLessThan(allSourceBytes);
+    mocks.render.mockClear();mocks.read.mockClear();
+    await expect(generateListingTemplateImages(context,95)).rejects.toBe(rendererReached);
+    expect(mocks.read).toHaveBeenCalledTimes(1);
+    expect(mocks.read.mock.calls[0][0]).toMatch(/source-11\.png$/);
+    // Previously each per-image request fetched both sources: twice these bytes.
+    expect(firstReadBytes+files.get('source-11.png')!.length).toBe(allSourceBytes);
+    expect(mocks.render.mock.calls[0][1].get(7)).toBe(files.get('source-11.png'));
   });
 });
